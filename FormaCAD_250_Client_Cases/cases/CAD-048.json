@@ -1,0 +1,209 @@
+{
+ "number": 48,
+ "product": "cad",
+ "family": "Insulated wall",
+ "client": "Fenwick Systems 048 (fictional)",
+ "country": "IR",
+ "sector": "Electrical cabinets",
+ "seed": 7048,
+ "brief": [
+  [
+   "Part",
+   "Insulated oven wall"
+  ],
+  [
+   "Area",
+   "15 m²"
+  ],
+  [
+   "Inside and outside",
+   "300 °C and 20 °C"
+  ],
+  [
+   "Largest heat loss",
+   "1350 W"
+  ]
+ ],
+ "runs": [
+  {
+   "op": "science.heat_wall",
+   "why": "heat loss",
+   "seconds": 0.0001,
+   "error": null,
+   "input_sha256": "20e839fd0e79b4b9c98b468a4af38c3a911b0728cc12876c6e99adb525f8c625"
+  },
+  {
+   "op": "science.heat_wall",
+   "why": "heat loss",
+   "seconds": 0.0001,
+   "error": null,
+   "input_sha256": "daa3f4aa513f6ea556636ef30c0ae9170e1ea98f50064ea28985ea2867cd7e9a"
+  },
+  {
+   "op": "science.heat_wall",
+   "why": "heat loss",
+   "seconds": 0.0001,
+   "error": null,
+   "input_sha256": "c071ba7440109f82a37f8cedc5ef17fdd403263af204f6361d1b2ab0bb616d56"
+  },
+  {
+   "op": "science.heat_wall",
+   "why": "heat loss",
+   "seconds": 0.0,
+   "error": null,
+   "input_sha256": "935b27f74fd8b819caaaad3cba2aef431bdd14f83a469d324d32a5c4e4b2a55f"
+  },
+  {
+   "op": "science.heat_wall",
+   "why": "heat loss",
+   "seconds": 0.0,
+   "error": null,
+   "input_sha256": "3486e4f007d41c9a7f211aceafd5d4b39ab2249d91a75a0fc918d4078d4d6575"
+  },
+  {
+   "op": "science.heat_wall",
+   "why": "heat loss",
+   "seconds": 0.0,
+   "error": null,
+   "input_sha256": "ef7a95424ed00eb9df1bfed58e8a09b5f12690bb93bf7ba8d0909512e06cdf16"
+  },
+  {
+   "op": "science.heat_wall",
+   "why": "heat loss",
+   "seconds": 0.0,
+   "error": null,
+   "input_sha256": "59ced88946873e2676736ee286704ca245b6cc23421d7fa8909a3253efd90a28"
+  },
+  {
+   "op": "science.heat_wall",
+   "why": "heat loss",
+   "seconds": 0.0001,
+   "error": null,
+   "input_sha256": "8b1f3db42daa63a05536f923c5d6429299d71cc97a7ae914d53a9a3e3a49d464"
+  },
+  {
+   "op": "science.heat_wall",
+   "why": "heat loss",
+   "seconds": 0.0,
+   "error": null,
+   "input_sha256": "a86519fb1aea746329d818e168931ca1afb0f7ebe1badf86e867a0384d04dc96"
+  },
+  {
+   "op": "science.heat_wall",
+   "why": "heat loss",
+   "seconds": 0.0,
+   "error": null,
+   "input_sha256": "c373da74536a23eb794626da7d9a72bcc5545d1be0fada3d3babca6d77df89d9"
+  },
+  {
+   "op": "science.thermal_expansion",
+   "why": "growth of the inner sheet",
+   "seconds": 0.0,
+   "error": null,
+   "input_sha256": "a1edf1ba7d15ba800eaa403fc1f60e87ed472d05b1d2d1a45d89be021db693e0"
+  }
+ ],
+ "checks": [
+  {
+   "kind": "independent",
+   "name": "Heat loss",
+   "value": 1269.6615195631518,
+   "target": 1269.661519563152,
+   "tol": 1e-09,
+   "unit": "W",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Heat loss",
+   "value": 1269.6615195631518,
+   "target": 1350.0,
+   "rule": "max",
+   "unit": "W",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Outside surface temperature",
+   "value": 30.58051266302624,
+   "target": 60.0,
+   "rule": "max",
+   "unit": "°C",
+   "ok": true
+  },
+  {
+   "kind": "independent",
+   "name": "Growth of a 2 m sheet",
+   "value": 6.720000000000001,
+   "target": 6.720000000000001,
+   "tol": 1e-09,
+   "unit": "mm",
+   "ok": true
+  }
+ ],
+ "changes": [
+  "Loss 5702 W with 20 mm: 30 mm",
+  "Loss 4109 W with 30 mm: 40 mm",
+  "Loss 3211 W with 40 mm: 50 mm",
+  "Loss 2635 W with 50 mm: 60 mm",
+  "Loss 2235 W with 60 mm: 70 mm",
+  "Loss 1940 W with 70 mm: 80 mm"
+ ],
+ "results": [
+  [
+   "Insulation",
+   110.0,
+   "mm"
+  ],
+  [
+   "Heat loss",
+   1269.66152,
+   "W"
+  ],
+  [
+   "Outside temperature",
+   30.580513,
+   "°C"
+  ]
+ ],
+ "pictures": [
+  {
+   "kind": "series",
+   "title": "Temperature through the wall",
+   "x": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "y": [
+    300.0,
+    296.6142359478316,
+    296.60671202771573,
+    30.582393643055354,
+    30.580512663026354,
+    20.000000000000114
+   ],
+   "xl": "Surface number from the inside",
+   "yl": "Temperature, °C"
+  }
+ ],
+ "errors": [],
+ "outcome": "MET AFTER CHANGES",
+ "reference": [
+  {
+   "op": "or.design_space",
+   "ok": true,
+   "fingerprint": "4bbc1ce9fab57bf2908359d95aa6e8dc0f4e8938d1491cfdbc315a06b2f58022",
+   "same": true
+  },
+  {
+   "op": "cad.entity_sketch",
+   "ok": true,
+   "fingerprint": "f51996601bbe1069afa4ae6efa879ddcdc313a9393438fe06f01399345c3631b",
+   "same": true
+  }
+ ]
+}

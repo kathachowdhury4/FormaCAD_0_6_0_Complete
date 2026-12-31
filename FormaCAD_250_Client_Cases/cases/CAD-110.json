@@ -1,0 +1,149 @@
+{
+ "number": 110,
+ "product": "cad",
+ "family": "Hopper",
+ "client": "Quarry Mobility 110 (fictional)",
+ "country": "AU",
+ "sector": "Process plant",
+ "seed": 7110,
+ "brief": [
+  [
+   "Part",
+   "Hopper, solid model of the content"
+  ],
+  [
+   "Top and bottom",
+   "400 mm and 120 mm square"
+  ],
+  [
+   "Height",
+   "600 mm"
+  ],
+  [
+   "Wall angle",
+   "at least 55 degrees"
+  ]
+ ],
+ "runs": [
+  {
+   "op": "cad.polygon_loft",
+   "why": "loft",
+   "seconds": 0.0163,
+   "error": null,
+   "input_sha256": "3c5135d0bbd5d954833028cc08366b00fafbaa740bce19f1d579051b33175ae1"
+  },
+  {
+   "op": "cad.topology_audit",
+   "why": "solid check",
+   "seconds": 0.0158,
+   "error": null,
+   "input_sha256": "b29c3b338b4ffc56f0d4d3efa9e949049da058a204b6d31105c31d722acc8a2f"
+  },
+  {
+   "op": "cad.draft_screen",
+   "why": "wall slope",
+   "seconds": 0.0164,
+   "error": null,
+   "input_sha256": "b29c3b338b4ffc56f0d4d3efa9e949049da058a204b6d31105c31d722acc8a2f"
+  }
+ ],
+ "checks": [
+  {
+   "kind": "independent",
+   "name": "Volume of a truncated pyramid",
+   "value": 44480000.0,
+   "target": 44480000.0,
+   "tol": 1e-06,
+   "unit": "mm³",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Wall angle",
+   "value": 76.86597769360368,
+   "target": 55.0,
+   "rule": "min",
+   "unit": "degrees",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Closed solid",
+   "text": "yes",
+   "ok": true
+  },
+  {
+   "kind": "independent",
+   "name": "Slope from the face normals",
+   "value": 76.86597769360368,
+   "target": 76.86597769360368,
+   "tol": 0.01,
+   "unit": "degrees",
+   "ok": true
+  }
+ ],
+ "changes": [],
+ "results": [
+  [
+   "Height",
+   600,
+   "mm"
+  ],
+  [
+   "Content",
+   44.48,
+   "litres"
+  ],
+  [
+   "Wall angle",
+   76.865978,
+   "degrees"
+  ]
+ ],
+ "pictures": [
+  {
+   "kind": "outline",
+   "title": "Side view, mm",
+   "paths": [
+    [
+     [
+      -60.0,
+      0
+     ],
+     [
+      60.0,
+      0
+     ],
+     [
+      200.0,
+      600
+     ],
+     [
+      -200.0,
+      600
+     ],
+     [
+      -60.0,
+      0
+     ]
+    ]
+   ]
+  }
+ ],
+ "errors": [],
+ "outcome": "MET FIRST TIME",
+ "reference": [
+  {
+   "op": "science.conservative_tet_remap",
+   "ok": true,
+   "fingerprint": "2140dd020cf1214578277ca91bac85b5a2cb4ee1c1cef21754967d12ee4862cc",
+   "same": true
+  },
+  {
+   "op": "science.hencky_j2",
+   "ok": true,
+   "fingerprint": "4d589afc8bf7915357e01ee1e3ea700a8b35830e13fc4a59bd71cbaaf253c9e8",
+   "same": true
+  }
+ ]
+}

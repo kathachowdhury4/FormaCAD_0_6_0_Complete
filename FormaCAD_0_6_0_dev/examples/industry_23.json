@@ -1,0 +1,40 @@
+{
+  "name": "process valve body synthetic fixture",
+  "industry": 23,
+  "features": [
+    {
+      "id": "base",
+      "op": "base",
+      "shape": {
+        "type": "box",
+        "width": 95,
+        "depth": 95,
+        "height": 24
+      }
+    },
+    {
+      "id": "bore",
+      "op": "cut",
+      "shape": {
+        "type": "cylinder",
+        "radius": 9.5,
+        "height": 24,
+        "at": [
+          47.5,
+          47.5,
+          0
+        ]
+      }
+    }
+  ],
+  "pmi": [
+    {
+      "id": "width",
+      "nominal_mm": 95,
+      "lower_mm": 94.9,
+      "upper_mm": 95.1,
+      "datum": "A"
+    }
+  ],
+  "mesh_tolerance": 0.25
+}

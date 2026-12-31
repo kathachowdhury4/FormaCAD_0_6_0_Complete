@@ -1,0 +1,195 @@
+{
+ "number": 225,
+ "product": "cad",
+ "family": "Stored model",
+ "client": "Birch Structures 225 (fictional)",
+ "country": "ID",
+ "sector": "Process plant",
+ "seed": 7225,
+ "brief": [
+  [
+   "Plant",
+   "Vessel with a living culture"
+  ],
+  [
+   "Feed",
+   "25 g/L sugar"
+  ],
+  [
+   "Growth",
+   "at most 0.6 per hour"
+  ],
+  [
+   "Yield",
+   "0.55 g/g"
+  ],
+  [
+   "Measured value",
+   "12.26 g/L"
+  ],
+  [
+   "Permission for the upgrade",
+   "yes"
+  ]
+ ],
+ "runs": [
+  {
+   "op": "models.principles",
+   "why": "which science is needed",
+   "seconds": 0.2684,
+   "error": null,
+   "input_sha256": "2283a84a9dc499e15daaff0dc77079196174f689a92c96edd4bb18cb001bc2da"
+  },
+  {
+   "op": "models.search",
+   "why": "find the model",
+   "seconds": 0.0551,
+   "error": null,
+   "input_sha256": "ebe1b9ddfd26d2fa927bc7fee01d77a62434f4ff98dd339a5b062a1373a3c116"
+  },
+  {
+   "op": "models.describe",
+   "why": "equation and tested range",
+   "seconds": 0.0004,
+   "error": null,
+   "input_sha256": "68503513d1f3fa9d51954b3f6e3c0e3451bb732d619383c545558015e6d0002a"
+  },
+  {
+   "op": "models.run",
+   "why": "core, then upgrade",
+   "seconds": 0.8778,
+   "error": null,
+   "input_sha256": "d153b7855c10fdcaa94374f6bc4a996f7dbbf2e9becb7b6169a4f22e405cd6d9"
+  },
+  {
+   "op": "models.run",
+   "why": "wrong request, must be refused",
+   "seconds": 0.2954,
+   "error": null,
+   "refused": "Solver rejected request: InputError: Invalid Df: expected 0.2..0.7"
+  }
+ ],
+ "checks": [
+  {
+   "kind": "requirement",
+   "name": "Guide names the needed steps and gives reasons",
+   "text": "yes",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "All client values belong to the model",
+   "text": "yes",
+   "ok": true
+  },
+  {
+   "kind": "independent",
+   "name": "Cells at steady state, core",
+   "value": 13.409793814433158,
+   "target": 13.40979381443299,
+   "tol": 0.002,
+   "unit": "g/L",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Core against its own reference",
+   "value": 9.802567282886767e-15,
+   "target": 0.002,
+   "rule": "max",
+   "unit": "",
+   "ok": true
+  },
+  {
+   "kind": "independent",
+   "name": "Cells at steady state, with the added effect",
+   "value": 12.250862245964994,
+   "target": 12.250862245964727,
+   "tol": 0.005,
+   "unit": "g/L",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Upgrade used only if it is closer to the measurement",
+   "text": "yes",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Value outside the tested range is refused",
+   "text": "refused",
+   "ok": true
+  }
+ ],
+ "changes": [],
+ "results": [
+  [
+   "Cells at steady state",
+   12.250862,
+   "g/L"
+  ],
+  [
+   "Chosen model",
+   "upgraded",
+   ""
+  ],
+  [
+   "Core value",
+   13.409794,
+   "g/L"
+  ],
+  [
+   "Upgraded value",
+   12.250862,
+   "g/L"
+  ],
+  [
+   "Measured",
+   12.259569,
+   "g/L"
+  ],
+  [
+   "Reason",
+   "distance from the measured value: 0.00871 instead of 1.15",
+   ""
+  ]
+ ],
+ "pictures": [
+  {
+   "kind": "bars",
+   "title": "Cells at steady state by source",
+   "rows": [
+    [
+     "Core model",
+     13.409793814433158
+    ],
+    [
+     "With added effect",
+     12.250862245964994
+    ],
+    [
+     "Measured",
+     12.259568558785618
+    ]
+   ],
+   "xl": "g/L"
+  }
+ ],
+ "errors": [],
+ "outcome": "MET FIRST TIME",
+ "reference": [
+  {
+   "op": "science.truss_arclength",
+   "ok": true,
+   "fingerprint": "2c026143362298d3c3dd5fde229cbe3114853c3fa7c8d421e3c98ba270cac0db",
+   "same": true
+  },
+  {
+   "op": "science.coupled_substructures",
+   "ok": true,
+   "fingerprint": "aa437c0c06d0c5e472e72fe479de5e753c3a2548ee8699c8e6afa33ce76b6a13",
+   "same": true
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+{
+  "name": "patient-specific crown and bridge synthetic fixture",
+  "industry": 36,
+  "features": [
+    {
+      "id": "base",
+      "op": "base",
+      "shape": {
+        "type": "box",
+        "width": 36,
+        "depth": 30,
+        "height": 12
+      }
+    },
+    {
+      "id": "bore",
+      "op": "cut",
+      "shape": {
+        "type": "cylinder",
+        "radius": 3.0,
+        "height": 12,
+        "at": [
+          18.0,
+          15.0,
+          0
+        ]
+      }
+    }
+  ],
+  "pmi": [
+    {
+      "id": "width",
+      "nominal_mm": 36,
+      "lower_mm": 35.9,
+      "upper_mm": 36.1,
+      "datum": "A"
+    }
+  ],
+  "mesh_tolerance": 0.25
+}

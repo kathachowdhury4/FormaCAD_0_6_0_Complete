@@ -1,0 +1,195 @@
+{
+ "number": 68,
+ "product": "cad",
+ "family": "Steel column",
+ "client": "Vantage Equipment 068 (fictional)",
+ "country": "MY",
+ "sector": "Farm machinery",
+ "seed": 7068,
+ "brief": [
+  [
+   "Part",
+   "Steel column, HEB"
+  ],
+  [
+   "Length",
+   "3.75 m, pinned"
+  ],
+  [
+   "Load",
+   "400 kN"
+  ],
+  [
+   "Steel",
+   "yield 275 MPa"
+  ],
+  [
+   "Country",
+   "MY"
+  ]
+ ],
+ "runs": [
+  {
+   "op": "cad.section_library",
+   "why": "candidates",
+   "seconds": 0.0012,
+   "error": null,
+   "input_sha256": "f77b0899b9507a7fc2d342a0cc6b63289d61f56203d4d09d5c0b69f799238d94"
+  },
+  {
+   "op": "cad.steel_member_code_check",
+   "why": "member check",
+   "seconds": 2.8786,
+   "error": null,
+   "input_sha256": "57c3063854b90b2a42e2c6c23d5e9fe494892fb24eb9ad131169c94a9bc3fde7"
+  },
+  {
+   "op": "cad.steel_member_code_check",
+   "why": "member check",
+   "seconds": 1.9883,
+   "error": null,
+   "input_sha256": "02a75929c98a27e66313335d99579efca82a3828d72f6664b7492128f1104bde"
+  },
+  {
+   "op": "cad.steel_member_code_check",
+   "why": "member check",
+   "seconds": 2.0044,
+   "error": null,
+   "input_sha256": "7fd2a702d70657748b7d97903809918a0df2ce8999e5ebeb2886fb49227c5582"
+  }
+ ],
+ "checks": [
+  {
+   "kind": "independent",
+   "name": "Weak-axis strength, EC3 formula",
+   "value": 508.1397470245599,
+   "target": 508.13985119083446,
+   "tol": 0.02,
+   "unit": "kN",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Utilisation",
+   "value": 0.7871850260528169,
+   "target": 1.0,
+   "rule": "max",
+   "unit": "",
+   "ok": true
+  }
+ ],
+ "changes": [
+  "HEB100 utilisation 2.18: use HEB120",
+  "HEB120 utilisation 1.24: use HEB140"
+ ],
+ "results": [
+  [
+   "Section",
+   "HEB140",
+   ""
+  ],
+  [
+   "Equation set",
+   "EC3",
+   ""
+  ],
+  [
+   "Support of the equations",
+   "adopted",
+   ""
+  ],
+  [
+   "Weak-axis strength",
+   508.139747,
+   "kN"
+  ],
+  [
+   "Slenderness",
+   104.838005,
+   ""
+  ],
+  [
+   "Still to confirm",
+   "national annex values",
+   ""
+  ]
+ ],
+ "pictures": [
+  {
+   "kind": "outline",
+   "title": "HEB140, mm",
+   "paths": [
+    [
+     [
+      0,
+      0
+     ],
+     [
+      140.0,
+      0
+     ],
+     [
+      140.0,
+      12.0
+     ],
+     [
+      73.5,
+      12.0
+     ],
+     [
+      73.5,
+      128.0
+     ],
+     [
+      140.0,
+      128.0
+     ],
+     [
+      140.0,
+      140.0
+     ],
+     [
+      0,
+      140.0
+     ],
+     [
+      0,
+      128.0
+     ],
+     [
+      66.5,
+      128.0
+     ],
+     [
+      66.5,
+      12.0
+     ],
+     [
+      0,
+      12.0
+     ],
+     [
+      0,
+      0
+     ]
+    ]
+   ]
+  }
+ ],
+ "errors": [],
+ "outcome": "MET AFTER CHANGES",
+ "reference": [
+  {
+   "op": "cad.chart_surfaces",
+   "ok": true,
+   "fingerprint": "91bd84b76659a8c6b537217abc3490779bf6ba0100404ce49122844bd6d97652",
+   "same": true
+  },
+  {
+   "op": "cad.fair_surface",
+   "ok": true,
+   "fingerprint": "f37a15d321cecd4cfd3f56fc835c525a469b5f2a1ca96af3112e21d195c05d70",
+   "same": true
+  }
+ ]
+}

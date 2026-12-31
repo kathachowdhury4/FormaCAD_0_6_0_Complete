@@ -1,0 +1,187 @@
+{
+ "number": 96,
+ "product": "cad",
+ "family": "Steel column",
+ "client": "Summit Equipment 096 (fictional)",
+ "country": "ID",
+ "sector": "Electrical cabinets",
+ "seed": 7096,
+ "brief": [
+  [
+   "Part",
+   "Steel column, HEB"
+  ],
+  [
+   "Length",
+   "6.0 m, pinned"
+  ],
+  [
+   "Load",
+   "700 kN"
+  ],
+  [
+   "Steel",
+   "yield 275 MPa"
+  ],
+  [
+   "Country",
+   "ID"
+  ]
+ ],
+ "runs": [
+  {
+   "op": "cad.section_library",
+   "why": "candidates",
+   "seconds": 0.0007,
+   "error": null,
+   "input_sha256": "f77b0899b9507a7fc2d342a0cc6b63289d61f56203d4d09d5c0b69f799238d94"
+  },
+  {
+   "op": "cad.steel_member_code_check",
+   "why": "member check",
+   "seconds": 1.7057,
+   "error": null,
+   "input_sha256": "0558e9418ed0beaf5d8ee414cb7e7a6fd94d9adc48a9b9b6f9bb4cceaf3ceb5c"
+  },
+  {
+   "op": "cad.steel_member_code_check",
+   "why": "member check",
+   "seconds": 1.7999,
+   "error": null,
+   "input_sha256": "ec8f88c7b98ef3d137f3749d0e3b9a2f46e82e4cdbf4046c55c398083ff5d621"
+  }
+ ],
+ "checks": [
+  {
+   "kind": "independent",
+   "name": "Weak-axis strength, AISC360 formula",
+   "value": 1806.1027312303022,
+   "target": 1806.0999234311707,
+   "tol": 0.02,
+   "unit": "kN",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Utilisation",
+   "value": 0.3875748526902264,
+   "target": 1.0,
+   "rule": "max",
+   "unit": "",
+   "ok": true
+  }
+ ],
+ "changes": [
+  "HEB100 utilisation 9.67: use HEB260"
+ ],
+ "results": [
+  [
+   "Section",
+   "HEB260",
+   ""
+  ],
+  [
+   "Equation set",
+   "AISC360",
+   ""
+  ],
+  [
+   "Support of the equations",
+   "adopted",
+   ""
+  ],
+  [
+   "Weak-axis strength",
+   1806.102731,
+   "kN"
+  ],
+  [
+   "Slenderness",
+   91.138139,
+   ""
+  ],
+  [
+   "Still to confirm",
+   "seismic rules in SNI 7860",
+   ""
+  ]
+ ],
+ "pictures": [
+  {
+   "kind": "outline",
+   "title": "HEB260, mm",
+   "paths": [
+    [
+     [
+      0,
+      0
+     ],
+     [
+      260.0,
+      0
+     ],
+     [
+      260.0,
+      17.5
+     ],
+     [
+      135.0,
+      17.5
+     ],
+     [
+      135.0,
+      242.5
+     ],
+     [
+      260.0,
+      242.5
+     ],
+     [
+      260.0,
+      260.0
+     ],
+     [
+      0,
+      260.0
+     ],
+     [
+      0,
+      242.5
+     ],
+     [
+      125.0,
+      242.5
+     ],
+     [
+      125.0,
+      17.5
+     ],
+     [
+      0,
+      17.5
+     ],
+     [
+      0,
+      0
+     ]
+    ]
+   ]
+  }
+ ],
+ "errors": [],
+ "outcome": "MET AFTER CHANGES",
+ "reference": [
+  {
+   "op": "ai.model_review",
+   "ok": true,
+   "fingerprint": "e68352b8d040bd217c5ef31fb7a54160b4d23c9c1a8dd30c63c56313e89d1585",
+   "same": true
+  },
+  {
+   "op": "ai.methods",
+   "ok": true,
+   "fingerprint": "36b2e70958006e407c65f40378a9909c6152a329a6f1414c9f65ab027c26216f",
+   "same": true
+  }
+ ]
+}

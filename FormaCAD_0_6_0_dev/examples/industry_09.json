@@ -1,0 +1,54 @@
+{
+  "name": "truck chassis and axle housing synthetic fixture",
+  "industry": 9,
+  "features": [
+    {
+      "id": "base",
+      "op": "base",
+      "shape": {
+        "type": "box",
+        "width": 150,
+        "depth": 34,
+        "height": 14
+      }
+    },
+    {
+      "id": "hole1",
+      "op": "cut",
+      "shape": {
+        "type": "cylinder",
+        "radius": 1.87,
+        "height": 14,
+        "at": [
+          33.0,
+          8.5,
+          0
+        ]
+      }
+    },
+    {
+      "id": "hole2",
+      "op": "cut",
+      "shape": {
+        "type": "cylinder",
+        "radius": 1.87,
+        "height": 14,
+        "at": [
+          117.0,
+          25.5,
+          0
+        ]
+      }
+    }
+  ],
+  "pmi": [
+    {
+      "id": "width",
+      "nominal_mm": 150,
+      "lower_mm": 149.9,
+      "upper_mm": 150.1,
+      "datum": "A"
+    }
+  ],
+  "mesh_tolerance": 0.25
+}

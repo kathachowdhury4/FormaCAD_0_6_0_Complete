@@ -1,0 +1,5 @@
+# Independent open-source programs, used only by tests/test_independent_programs.py.
+# They are not part of the product and the product does not need them.
+openseespy>=3.7        # space frames
+sectionproperties>=3.9 # thin and solid sections
+pygcode>=0.2           # reader for machine programs

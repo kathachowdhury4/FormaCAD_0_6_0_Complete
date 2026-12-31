@@ -1,0 +1,40 @@
+{
+  "name": "weaving machine guide and roller synthetic fixture",
+  "industry": 49,
+  "features": [
+    {
+      "id": "base",
+      "op": "base",
+      "shape": {
+        "type": "box",
+        "width": 65,
+        "depth": 32,
+        "height": 12
+      }
+    },
+    {
+      "id": "bore",
+      "op": "cut",
+      "shape": {
+        "type": "cylinder",
+        "radius": 3.2,
+        "height": 12,
+        "at": [
+          32.5,
+          16.0,
+          0
+        ]
+      }
+    }
+  ],
+  "pmi": [
+    {
+      "id": "width",
+      "nominal_mm": 65,
+      "lower_mm": 64.9,
+      "upper_mm": 65.1,
+      "datum": "A"
+    }
+  ],
+  "mesh_tolerance": 0.25
+}

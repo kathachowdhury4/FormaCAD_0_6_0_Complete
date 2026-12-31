@@ -1,0 +1,54 @@
+{
+  "name": "cabin seat track and interior bracket synthetic fixture",
+  "industry": 2,
+  "features": [
+    {
+      "id": "base",
+      "op": "base",
+      "shape": {
+        "type": "box",
+        "width": 120,
+        "depth": 25,
+        "height": 10
+      }
+    },
+    {
+      "id": "hole1",
+      "op": "cut",
+      "shape": {
+        "type": "cylinder",
+        "radius": 1.375,
+        "height": 10,
+        "at": [
+          26.4,
+          6.25,
+          0
+        ]
+      }
+    },
+    {
+      "id": "hole2",
+      "op": "cut",
+      "shape": {
+        "type": "cylinder",
+        "radius": 1.375,
+        "height": 10,
+        "at": [
+          93.60000000000001,
+          18.75,
+          0
+        ]
+      }
+    }
+  ],
+  "pmi": [
+    {
+      "id": "width",
+      "nominal_mm": 120,
+      "lower_mm": 119.9,
+      "upper_mm": 120.1,
+      "datum": "A"
+    }
+  ],
+  "mesh_tolerance": 0.25
+}

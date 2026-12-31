@@ -1,0 +1,172 @@
+{
+ "number": 232,
+ "product": "cad",
+ "family": "Wiring harness",
+ "client": "Aster Automation 232 (fictional)",
+ "country": "NZ",
+ "sector": "Farm machinery",
+ "seed": 7232,
+ "brief": [
+  [
+   "System",
+   "Wiring harness"
+  ],
+  [
+   "Loads",
+   "6 A and 8 A"
+  ],
+  [
+   "Largest voltage drop",
+   "0.25 V"
+  ],
+  [
+   "Air temperature",
+   "50 °C"
+  ]
+ ],
+ "runs": [
+  {
+   "op": "cad.harness_engineering",
+   "why": "harness check",
+   "seconds": 0.0003,
+   "error": null,
+   "input_sha256": "30f60ba1d45d903d9b50d1181be43835024f7cdeaeb08fb2fe233a05162cad61"
+  },
+  {
+   "op": "cad.harness_engineering",
+   "why": "harness check",
+   "seconds": 0.0002,
+   "error": null,
+   "input_sha256": "6afa1784113f9efd94dfce2030e8027a955426486989e96a8e3bfbf698d95a58"
+  },
+  {
+   "op": "cad.harness_engineering",
+   "why": "harness check",
+   "seconds": 0.0003,
+   "error": null,
+   "input_sha256": "2cd60bd9989b95c77cd535d984d23786c3d06b21335bb678f6b5b2bd3afd0a9d"
+  }
+ ],
+ "checks": [
+  {
+   "kind": "independent",
+   "name": "Wire length",
+   "value": 2600.0,
+   "target": 2600.0,
+   "tol": 1e-09,
+   "unit": "mm",
+   "ok": true
+  },
+  {
+   "kind": "independent",
+   "name": "Voltage drop with hot-copper correction",
+   "value": 0.16607321639999997,
+   "target": 0.124488,
+   "tol": 0.4,
+   "unit": "V",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Voltage drop",
+   "value": 0.16607321639999997,
+   "target": 0.25,
+   "rule": "max",
+   "unit": "V",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Current capacity with derating",
+   "value": 17.126976771553505,
+   "target": 6.0,
+   "rule": "min",
+   "unit": "A",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "No open issue",
+   "text": "yes",
+   "ok": true
+  },
+  {
+   "kind": "independent",
+   "name": "Derated capacity",
+   "value": 17.126976771553505,
+   "target": 17.126976771553505,
+   "tol": 1e-06,
+   "unit": "A",
+   "ok": true
+  }
+ ],
+ "changes": [
+  "0.75 mm² wire: {'wire': 'w1', 'issue': 'voltage drop 0.541 V'}. Next size 1.5 mm²",
+  "1.5 mm² wire: {'wire': 'w1', 'issue': 'voltage drop 0.277 V'}. Next size 2.5 mm²"
+ ],
+ "results": [
+  [
+   "Wire",
+   "2.5",
+   "mm²"
+  ],
+  [
+   "Capacity",
+   17.126977,
+   "A"
+  ],
+  [
+   "Bundle",
+   5.091169,
+   "mm"
+  ]
+ ],
+ "pictures": [
+  {
+   "kind": "outline",
+   "title": "Harness layout, mm",
+   "paths": [
+    [
+     [
+      0,
+      0
+     ],
+     [
+      2000,
+      0
+     ],
+     [
+      2000,
+      600
+     ]
+    ],
+    [
+     [
+      2000,
+      0
+     ],
+     [
+      2500,
+      0
+     ]
+    ]
+   ]
+  }
+ ],
+ "errors": [],
+ "outcome": "MET AFTER CHANGES",
+ "reference": [
+  {
+   "op": "cad.polygon_loft",
+   "ok": true,
+   "fingerprint": "964337fd1d218357340f5a38010b42a234ee87adfc97ecc503c67ef91cd33588",
+   "same": true
+  },
+  {
+   "op": "cad.auto_pipe_route",
+   "ok": true,
+   "fingerprint": "0beface03c9890d86f056b38060c9ab5a3e9fc8d4177a47cfbf683f2a6695f49",
+   "same": true
+  }
+ ]
+}

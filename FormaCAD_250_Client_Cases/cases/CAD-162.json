@@ -1,0 +1,167 @@
+{
+ "number": 162,
+ "product": "cad",
+ "family": "Composite strip",
+ "client": "Harbour Instruments 162 (fictional)",
+ "country": "SG",
+ "sector": "Packaging machines",
+ "seed": 7162,
+ "brief": [
+  [
+   "Part",
+   "Fibre composite strip"
+  ],
+  [
+   "Layers",
+   "4 layers, 0/90 degrees"
+  ],
+  [
+   "Pull",
+   "100 kN per metre"
+  ],
+  [
+   "Largest strain",
+   "0.3 %"
+  ]
+ ],
+ "runs": [
+  {
+   "op": "science.laminate",
+   "why": "laminate",
+   "seconds": 0.0005,
+   "error": null,
+   "input_sha256": "5127467dd157a9668e8ebfe7964a6d2c7146beeeacb2d5e2de1c30754f1b1147"
+  }
+ ],
+ "checks": [
+  {
+   "kind": "independent",
+   "name": "Stiffness A11",
+   "value": 39.96581540317716,
+   "target": 39.96581540317716,
+   "tol": 1e-09,
+   "unit": "MN/m",
+   "ok": true
+  },
+  {
+   "kind": "independent",
+   "name": "Strain",
+   "value": 0.250502775243309,
+   "target": 0.250502775243309,
+   "tol": 1e-09,
+   "unit": "%",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Strain",
+   "value": 0.250502775243309,
+   "target": 0.3,
+   "rule": "max",
+   "unit": "%",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Coupling of pull and bending",
+   "value": 5.684341886080802e-14,
+   "target": 1e-06,
+   "rule": "max",
+   "unit": "N",
+   "ok": true
+  }
+ ],
+ "changes": [],
+ "results": [
+  [
+   "Layers",
+   4,
+   ""
+  ],
+  [
+   "Thickness",
+   0.5,
+   "mm"
+  ],
+  [
+   "Strain",
+   0.250503,
+   "%"
+  ]
+ ],
+ "pictures": [
+  {
+   "kind": "outline",
+   "title": "Layer stack, mm (thick lines: 0 degrees)",
+   "paths": [
+    [
+     [
+      0,
+      0.0
+     ],
+     [
+      4,
+      0.0
+     ]
+    ],
+    [
+     [
+      0,
+      0.125
+     ],
+     [
+      4,
+      0.125
+     ]
+    ],
+    [
+     [
+      0,
+      0.25
+     ],
+     [
+      4,
+      0.25
+     ]
+    ],
+    [
+     [
+      0,
+      0.375
+     ],
+     [
+      4,
+      0.375
+     ]
+    ],
+    [
+     [
+      0,
+      0.5
+     ],
+     [
+      4,
+      0.5
+     ]
+    ]
+   ],
+   "aspect": 0
+  }
+ ],
+ "errors": [],
+ "outcome": "MET FIRST TIME",
+ "reference": [
+  {
+   "op": "cad.pushpull",
+   "ok": true,
+   "fingerprint": "354ae8a410dac74a027ca78d876238bd013c33d86fc9b9cdbf5287ed771ec796",
+   "same": true
+  },
+  {
+   "op": "cam.holes",
+   "ok": true,
+   "fingerprint": "b0e2723a6278c0834b778a1aee3f187c16fef31c32180b4c52e126046582fee3",
+   "same": true
+  }
+ ]
+}

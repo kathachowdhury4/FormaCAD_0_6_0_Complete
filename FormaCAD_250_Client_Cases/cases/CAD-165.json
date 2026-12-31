@@ -1,0 +1,167 @@
+{
+ "number": 165,
+ "product": "cad",
+ "family": "Parts list and ERP",
+ "client": "Delmar Mobility 165 (fictional)",
+ "country": "JP",
+ "sector": "Farm machinery",
+ "seed": 7165,
+ "brief": [
+  [
+   "Order",
+   "25 units, electric drive"
+  ],
+  [
+   "Each unit",
+   "2 motors, 8 bolts per motor, kit with 5 bolts"
+  ],
+  [
+   "Delivery",
+   "parts list for the ERP system"
+  ]
+ ],
+ "runs": [
+  {
+   "op": "cad.variant_bom",
+   "why": "parts list",
+   "seconds": 0.0002,
+   "error": null,
+   "input_sha256": "71500dfdeda2a87fdc19cc1fc85564f23016e3dec91a05e0d9555727090b221d"
+  },
+  {
+   "op": "cad.variant_bom",
+   "why": "one unit",
+   "seconds": 0.0001,
+   "error": null,
+   "input_sha256": "bb94f6896a5034fb95dd65974bcba74abdaf214f2cb995f75f7bf6a85c62fdf3"
+  },
+  {
+   "op": "cad.variant_bom",
+   "why": "wrong variant",
+   "seconds": 0.0001,
+   "error": null,
+   "input_sha256": "65d984c06b7b914cdcd2e4f3ce7758dbc87444e1fa0952d5fd7421b665a4a92b"
+  },
+  {
+   "op": "cad.bom_reconcile",
+   "why": "compare lists",
+   "seconds": 0.0001,
+   "error": null,
+   "input_sha256": "0d0a1f3fafd138478723927888a04bfaf180dac098fb040cd8c405729049f367"
+  },
+  {
+   "op": "cad.bom_reconcile",
+   "why": "compare equal lists",
+   "seconds": 0.0,
+   "error": null,
+   "input_sha256": "94fce25dea0220c922670bfaf4f92b2e1669e904a21118468f2134927c0c6da0"
+  },
+  {
+   "op": "cad.erp_export",
+   "why": "ERP tables",
+   "seconds": 0.0001,
+   "error": null,
+   "input_sha256": "933cf87e7329468d17dabcd82f9b98bf1f2fc70246127a44475f291b9756d2a2"
+  },
+  {
+   "op": "cad.where_used",
+   "why": "where used",
+   "seconds": 0.0,
+   "error": null,
+   "input_sha256": "7152e603d2dd39aef3da76837671307f2847cf446a72018458054f08830b6e2c"
+  }
+ ],
+ "checks": [
+  {
+   "kind": "independent",
+   "name": "Bolts",
+   "value": 525.0,
+   "target": 525.0,
+   "tol": 1e-12,
+   "unit": "",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Engine is not in the electric variant",
+   "text": "yes",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "A wrong variant is found",
+   "text": "2 differences",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Equal lists match",
+   "text": "yes",
+   "ok": true
+  },
+  {
+   "kind": "independent",
+   "name": "Lines in the ERP table",
+   "value": 3.0,
+   "target": 3.0,
+   "tol": 1e-12,
+   "unit": "",
+   "ok": true
+  }
+ ],
+ "changes": [],
+ "results": [
+  [
+   "Motors",
+   50.0,
+   ""
+  ],
+  [
+   "Bolts",
+   525.0,
+   ""
+  ],
+  [
+   "Mass of one unit",
+   120.42,
+   "kg"
+  ]
+ ],
+ "pictures": [
+  {
+   "kind": "bars",
+   "title": "Quantities for the order",
+   "rows": [
+    [
+     "unit",
+     25.0
+    ],
+    [
+     "motor",
+     50.0
+    ],
+    [
+     "bolt",
+     525.0
+    ]
+   ],
+   "xl": "Pieces"
+  }
+ ],
+ "errors": [],
+ "outcome": "MET FIRST TIME",
+ "reference": [
+  {
+   "op": "ai.anomaly",
+   "ok": true,
+   "fingerprint": "44f103a95d30ef15d445a7aad93d26fa531d168646827aa26affaef8efa55160",
+   "same": true
+  },
+  {
+   "op": "cad.persistent_names",
+   "ok": true,
+   "fingerprint": "1b0d2f89ff9663e08b0d34a50271b8671197ed470231bd0e912f9d7701d6f81f",
+   "same": true
+  }
+ ]
+}

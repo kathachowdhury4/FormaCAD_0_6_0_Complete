@@ -1,0 +1,269 @@
+{
+ "number": 210,
+ "product": "cad",
+ "family": "Cut list",
+ "client": "Umber Systems 210 (fictional)",
+ "country": "SG",
+ "sector": "Packaging machines",
+ "seed": 7210,
+ "brief": [
+  [
+   "Order",
+   "Cut list for a steel frame"
+  ],
+  [
+   "Section",
+   "IPE200"
+  ],
+  [
+   "Pieces",
+   "9 in 3 lengths"
+  ],
+  [
+   "Stock length",
+   "12000 mm"
+  ]
+ ],
+ "runs": [
+  {
+   "op": "cad.cut_stock",
+   "why": "cut plan",
+   "seconds": 0.0002,
+   "error": null,
+   "input_sha256": "d5f0809dd80992d39b87850748fce1f8963e05b48ba989ca69c1471f59209962"
+  }
+ ],
+ "checks": [
+  {
+   "kind": "independent",
+   "name": "Every piece is cut once",
+   "value": 9.0,
+   "target": 9.0,
+   "tol": 1e-12,
+   "unit": "",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Longest filled bar",
+   "value": 11709.0,
+   "target": 12000.0,
+   "rule": "max",
+   "unit": "mm",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Bars at least total length / stock length",
+   "value": 3.0,
+   "target": 3.0,
+   "rule": "min",
+   "unit": "",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Plan proved shortest or bound reported",
+   "text": "shortest",
+   "ok": true
+  }
+ ],
+ "changes": [],
+ "results": [
+  [
+   "Stock bars",
+   3,
+   ""
+  ],
+  [
+   "Lower bound",
+   3,
+   ""
+  ],
+  [
+   "Waste",
+   14.444444,
+   "%"
+  ]
+ ],
+ "pictures": [
+  {
+   "kind": "outline",
+   "title": "Stock bars and cuts, mm",
+   "paths": [
+    [
+     [
+      0,
+      0
+     ],
+     [
+      12000,
+      0
+     ],
+     [
+      12000,
+      300
+     ],
+     [
+      0,
+      300
+     ],
+     [
+      0,
+      0
+     ]
+    ],
+    [
+     [
+      6300,
+      0
+     ],
+     [
+      6300,
+      300
+     ]
+    ],
+    [
+     [
+      8650,
+      0
+     ],
+     [
+      8650,
+      300
+     ]
+    ],
+    [
+     [
+      11000,
+      0
+     ],
+     [
+      11000,
+      300
+     ]
+    ],
+    [
+     [
+      0,
+      -450
+     ],
+     [
+      12000,
+      -450
+     ],
+     [
+      12000,
+      -150
+     ],
+     [
+      0,
+      -150
+     ],
+     [
+      0,
+      -450
+     ]
+    ],
+    [
+     [
+      6300,
+      -450
+     ],
+     [
+      6300,
+      -150
+     ]
+    ],
+    [
+     [
+      8100,
+      -450
+     ],
+     [
+      8100,
+      -150
+     ]
+    ],
+    [
+     [
+      9900,
+      -450
+     ],
+     [
+      9900,
+      -150
+     ]
+    ],
+    [
+     [
+      11700,
+      -450
+     ],
+     [
+      11700,
+      -150
+     ]
+    ],
+    [
+     [
+      0,
+      -900
+     ],
+     [
+      12000,
+      -900
+     ],
+     [
+      12000,
+      -600
+     ],
+     [
+      0,
+      -600
+     ],
+     [
+      0,
+      -900
+     ]
+    ],
+    [
+     [
+      6300,
+      -900
+     ],
+     [
+      6300,
+      -600
+     ]
+    ],
+    [
+     [
+      8100,
+      -900
+     ],
+     [
+      8100,
+      -600
+     ]
+    ]
+   ]
+  }
+ ],
+ "errors": [],
+ "outcome": "MET FIRST TIME",
+ "reference": [
+  {
+   "op": "ai.similar_parts",
+   "ok": true,
+   "fingerprint": "71e3362da4d91891fee15da642d33ab24904bc91be7dd3f30fb5c16bfcdc693b",
+   "same": null
+  },
+  {
+   "op": "ai.propose_mates",
+   "ok": true,
+   "fingerprint": "a8eca350004076355e8131788459f5674a365c5d02631ae65baf2a1be822fb43",
+   "same": null
+  }
+ ]
+}

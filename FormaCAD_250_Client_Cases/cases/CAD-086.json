@@ -1,0 +1,150 @@
+{
+ "number": 86,
+ "product": "cad",
+ "family": "Cooling curve",
+ "client": "Yarrow Fabrication 086 (fictional)",
+ "country": "US",
+ "sector": "Electrical cabinets",
+ "seed": 7086,
+ "brief": [
+  [
+   "Task",
+   "Cooling of a part: temperature in time"
+  ],
+  [
+   "Start and room",
+   "400 °C and 25 °C"
+  ],
+  [
+   "Largest error",
+   "0.01 °C"
+  ],
+  [
+   "Rule",
+   "Mathematics runs as the core model only"
+  ]
+ ],
+ "runs": [
+  {
+   "op": "ai.model_selector",
+   "why": "core, although upgraders are asked for",
+   "seconds": 0.0027,
+   "error": null,
+   "input_sha256": "cd8d39e1b1399303e99c697f2574e49ffb71ab5a70798de40c1415a1b09296aa"
+  }
+ ],
+ "checks": [
+  {
+   "kind": "requirement",
+   "name": "Mathematics stays at the core, with or without permission",
+   "text": "yes",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Largest error against the exact formula",
+   "value": 9.734627150237429e-05,
+   "target": 0.01,
+   "rule": "max",
+   "unit": "°C",
+   "ok": true
+  },
+  {
+   "kind": "independent",
+   "name": "End temperature",
+   "value": 31.8683759095139,
+   "target": 31.868364583275316,
+   "tol": 0.001,
+   "unit": "°C",
+   "ok": true
+  }
+ ],
+ "changes": [],
+ "results": [
+  [
+   "Chosen model",
+   "core",
+   ""
+  ],
+  [
+   "Largest error",
+   9.7e-05,
+   "°C"
+  ],
+  [
+   "Reason",
+   "core is final, mathematics: the equation of the user is solved as given",
+   ""
+  ]
+ ],
+ "pictures": [
+  {
+   "kind": "series",
+   "title": "Temperature in time",
+   "x": [
+    0.0,
+    1.0,
+    2.0,
+    3.0,
+    4.0,
+    5.0,
+    6.0,
+    7.0,
+    8.0,
+    9.0,
+    10.0,
+    11.0,
+    12.0,
+    13.0,
+    14.0,
+    15.0,
+    16.0,
+    17.0,
+    18.0,
+    19.0,
+    20.0
+   ],
+   "y": [
+    400.0,
+    332.0239350579717,
+    276.36996007636526,
+    230.80435531242094,
+    193.4983934605985,
+    162.95482596852577,
+    137.9478502599972,
+    117.47386837033787,
+    100.71119950912627,
+    86.98709982837707,
+    75.75076092850253,
+    66.55121063808349,
+    59.01924757455811,
+    52.85260051964459,
+    47.80378688063605,
+    43.67017046026607,
+    40.285839757147066,
+    37.514982350973305,
+    35.24640582958224,
+    33.389052444860724,
+    31.8683759095139
+   ],
+   "xl": "Time",
+   "yl": "Temperature, °C"
+  }
+ ],
+ "errors": [],
+ "outcome": "MET FIRST TIME",
+ "reference": [
+  {
+   "op": "models.describe",
+   "ok": true,
+   "fingerprint": "9252c98b7d3cbf57703a9c27431d0572ec58d8c87d9c0c4743118dd29eb8d753",
+   "same": false
+  },
+  {
+   "op": "models.run",
+   "ok": true,
+   "fingerprint": "57e28769ec2a5cc5d820a8207f9878c7945452474c2470804fd8611957a6323c",
+   "same": true
+  }
+ ]
+}

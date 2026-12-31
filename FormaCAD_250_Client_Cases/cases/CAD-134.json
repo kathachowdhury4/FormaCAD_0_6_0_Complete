@@ -1,0 +1,247 @@
+{
+ "number": 134,
+ "product": "cad",
+ "family": "Composite strip",
+ "client": "Kestrel Instruments 134 (fictional)",
+ "country": "IL",
+ "sector": "Marine equipment",
+ "seed": 7134,
+ "brief": [
+  [
+   "Part",
+   "Fibre composite strip"
+  ],
+  [
+   "Layers",
+   "12 layers, 0/90 degrees"
+  ],
+  [
+   "Pull",
+   "50 kN per metre"
+  ],
+  [
+   "Largest strain",
+   "0.3 %"
+  ]
+ ],
+ "runs": [
+  {
+   "op": "science.laminate",
+   "why": "laminate",
+   "seconds": 0.0005,
+   "error": null,
+   "input_sha256": "7620a829b1193693e6def17a4a28bcd4853c1255b3bd5fec94fa4e8660674585"
+  }
+ ],
+ "checks": [
+  {
+   "kind": "independent",
+   "name": "Stiffness A11",
+   "value": 105.73199070487993,
+   "target": 105.73199070487993,
+   "tol": 1e-09,
+   "unit": "MN/m",
+   "ok": true
+  },
+  {
+   "kind": "independent",
+   "name": "Strain",
+   "value": 0.047376395158034906,
+   "target": 0.0473763951580349,
+   "tol": 1e-09,
+   "unit": "%",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Strain",
+   "value": 0.047376395158034906,
+   "target": 0.3,
+   "rule": "max",
+   "unit": "%",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Coupling of pull and bending",
+   "value": 1.5916157281026244e-12,
+   "target": 1e-06,
+   "rule": "max",
+   "unit": "N",
+   "ok": true
+  }
+ ],
+ "changes": [],
+ "results": [
+  [
+   "Layers",
+   12,
+   ""
+  ],
+  [
+   "Thickness",
+   1.5,
+   "mm"
+  ],
+  [
+   "Strain",
+   0.047376,
+   "%"
+  ]
+ ],
+ "pictures": [
+  {
+   "kind": "outline",
+   "title": "Layer stack, mm (thick lines: 0 degrees)",
+   "paths": [
+    [
+     [
+      0,
+      0.0
+     ],
+     [
+      4,
+      0.0
+     ]
+    ],
+    [
+     [
+      0,
+      0.125
+     ],
+     [
+      4,
+      0.125
+     ]
+    ],
+    [
+     [
+      0,
+      0.25
+     ],
+     [
+      4,
+      0.25
+     ]
+    ],
+    [
+     [
+      0,
+      0.375
+     ],
+     [
+      4,
+      0.375
+     ]
+    ],
+    [
+     [
+      0,
+      0.5
+     ],
+     [
+      4,
+      0.5
+     ]
+    ],
+    [
+     [
+      0,
+      0.625
+     ],
+     [
+      4,
+      0.625
+     ]
+    ],
+    [
+     [
+      0,
+      0.75
+     ],
+     [
+      4,
+      0.75
+     ]
+    ],
+    [
+     [
+      0,
+      0.875
+     ],
+     [
+      4,
+      0.875
+     ]
+    ],
+    [
+     [
+      0,
+      1.0
+     ],
+     [
+      4,
+      1.0
+     ]
+    ],
+    [
+     [
+      0,
+      1.1250000000000002
+     ],
+     [
+      4,
+      1.1250000000000002
+     ]
+    ],
+    [
+     [
+      0,
+      1.25
+     ],
+     [
+      4,
+      1.25
+     ]
+    ],
+    [
+     [
+      0,
+      1.375
+     ],
+     [
+      4,
+      1.375
+     ]
+    ],
+    [
+     [
+      0,
+      1.5
+     ],
+     [
+      4,
+      1.5
+     ]
+    ]
+   ],
+   "aspect": 0
+  }
+ ],
+ "errors": [],
+ "outcome": "MET FIRST TIME",
+ "reference": [
+  {
+   "op": "science.elliptic_rectangle",
+   "ok": true,
+   "fingerprint": "e8df018d19d70d8d3d876a956a977f817c38e5ae425fc568e9d7030cd8b95c21",
+   "same": true
+  },
+  {
+   "op": "science.darcy_series",
+   "ok": true,
+   "fingerprint": "3b60cfaa1cc535b73373cf781c228c0bda9049416441553c27d335953f0f1aae",
+   "same": true
+  }
+ ]
+}

@@ -1,0 +1,167 @@
+{
+ "number": 179,
+ "product": "cad",
+ "family": "Portal frame",
+ "client": "Cobalt Automation 179 (fictional)",
+ "country": "ZA",
+ "sector": "Energy equipment",
+ "seed": 7179,
+ "brief": [
+  [
+   "Structure",
+   "Steel portal frame"
+  ],
+  [
+   "Span and height",
+   "5.0 m, 4.5 m"
+  ],
+  [
+   "Roof load",
+   "18 kN/m"
+  ],
+  [
+   "Side load",
+   "10 kN"
+  ],
+  [
+   "Steel",
+   "yield 355 MPa"
+  ],
+  [
+   "Country",
+   "ZA"
+  ]
+ ],
+ "runs": [
+  {
+   "op": "cad.frame_code_check",
+   "why": "analysis and member design",
+   "seconds": 1.6915,
+   "error": null,
+   "input_sha256": "94d4e66efbf2ba5e4792af1320340e4c6c673ea8356af685593baa5755e86585"
+  },
+  {
+   "op": "cad.section_library",
+   "why": "section data",
+   "seconds": 0.0006,
+   "error": null,
+   "input_sha256": "828055be660fe2ca4e5c0363f86b72e99f3fcd489a49502100b29375ac9306bf"
+  },
+  {
+   "op": "cad.section_library",
+   "why": "section data",
+   "seconds": 0.0004,
+   "error": null,
+   "input_sha256": "f77b0899b9507a7fc2d342a0cc6b63289d61f56203d4d09d5c0b69f799238d94"
+  },
+  {
+   "op": "cad.frame_detailing",
+   "why": "cut lengths",
+   "seconds": 0.1051,
+   "error": null,
+   "input_sha256": "5d4430bb22f5e0c2032c6d3428ea7045b006b041df44e8cb13f65c05a6b6d682"
+  }
+ ],
+ "checks": [
+  {
+   "kind": "requirement",
+   "name": "Every member checked and passed",
+   "text": "yes",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Largest utilisation",
+   "value": 0.9723289853601466,
+   "target": 1.0,
+   "rule": "max",
+   "unit": "",
+   "ok": true
+  },
+  {
+   "kind": "independent",
+   "name": "Steel mass from areas",
+   "value": 426.0978676583584,
+   "target": 426.09768599999995,
+   "tol": 0.01,
+   "unit": "kg",
+   "ok": true
+  }
+ ],
+ "changes": [],
+ "results": [
+  [
+   "Equation set",
+   "CSAS16",
+   ""
+  ],
+  [
+   "Support of the equations",
+   "same_form",
+   ""
+  ],
+  [
+   "column1",
+   "HEA160",
+   ""
+  ],
+  [
+   "beam",
+   "HEA160",
+   ""
+  ],
+  [
+   "column2",
+   "HEA160",
+   ""
+  ],
+  [
+   "Beam cut length",
+   5152.0,
+   "mm"
+  ]
+ ],
+ "pictures": [
+  {
+   "kind": "outline",
+   "title": "Frame, mm",
+   "paths": [
+    [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      4500
+     ],
+     [
+      5000,
+      4500
+     ],
+     [
+      5000,
+      0
+     ]
+    ]
+   ],
+   "thick": 1
+  }
+ ],
+ "errors": [],
+ "outcome": "MET FIRST TIME",
+ "reference": [
+  {
+   "op": "cad.concrete_beam_code_check",
+   "ok": true,
+   "fingerprint": "7c43e7f41fb0807d408a81f305dfbd0d312cb522b777b333d130bda5528bebbd",
+   "same": true
+  },
+  {
+   "op": "quality.country_basis",
+   "ok": true,
+   "fingerprint": "14adfe7b13e6e6ebaa08aec444f487daa83e55f6eac8a6eadc4a8d24394c9e5d",
+   "same": true
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+{
+  "name": "sanitary filling nozzle and conveyor guide synthetic fixture",
+  "industry": 50,
+  "features": [
+    {
+      "id": "base",
+      "op": "base",
+      "shape": {
+        "type": "box",
+        "width": 75,
+        "depth": 75,
+        "height": 12
+      }
+    },
+    {
+      "id": "bore",
+      "op": "cut",
+      "shape": {
+        "type": "cylinder",
+        "radius": 7.5,
+        "height": 12,
+        "at": [
+          37.5,
+          37.5,
+          0
+        ]
+      }
+    }
+  ],
+  "pmi": [
+    {
+      "id": "width",
+      "nominal_mm": 75,
+      "lower_mm": 74.9,
+      "upper_mm": 75.1,
+      "datum": "A"
+    }
+  ],
+  "mesh_tolerance": 0.25
+}

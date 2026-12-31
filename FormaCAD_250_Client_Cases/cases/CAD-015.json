@@ -1,0 +1,193 @@
+{
+ "number": 15,
+ "product": "cad",
+ "family": "Fillet weld",
+ "client": "Yarrow Equipment 015 (fictional)",
+ "country": "IT",
+ "sector": "Energy equipment",
+ "seed": 7015,
+ "brief": [
+  [
+   "Joint",
+   "Double fillet weld"
+  ],
+  [
+   "Length",
+   "150 mm"
+  ],
+  [
+   "Forces",
+   "120 along, 30 across, 120 normal, kN"
+  ],
+  [
+   "Ultimate strength",
+   "360 MPa"
+  ]
+ ],
+ "runs": [
+  {
+   "op": "cad.weld_size",
+   "why": "weld size",
+   "seconds": 0.0001,
+   "error": null,
+   "input_sha256": "4d5d77b5e51ca27195d73947b863aababc567c6ff7c13ab316a6388672a55592"
+  }
+ ],
+ "checks": [
+  {
+   "kind": "independent",
+   "name": "Stress ratio, directional method",
+   "value": 0.8296995820835866,
+   "target": 0.8296995820835866,
+   "tol": 0.02,
+   "unit": "",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Utilisation",
+   "value": 0.8296995820835866,
+   "target": 1.0,
+   "rule": "max",
+   "unit": "",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Throat at least 3 mm",
+   "value": 3.0,
+   "target": 3.0,
+   "rule": "min",
+   "unit": "mm",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Weld can be made",
+   "text": "yes",
+   "ok": true
+  }
+ ],
+ "changes": [],
+ "results": [
+  [
+   "Throat",
+   3.0,
+   "mm"
+  ],
+  [
+   "Leg",
+   4.242641,
+   "mm"
+  ],
+  [
+   "Length",
+   150,
+   "mm"
+  ]
+ ],
+ "pictures": [
+  {
+   "kind": "outline",
+   "title": "Joint section, mm",
+   "paths": [
+    [
+     [
+      -30,
+      -12
+     ],
+     [
+      30,
+      -12
+     ],
+     [
+      30,
+      0
+     ],
+     [
+      -30,
+      0
+     ],
+     [
+      -30,
+      -12
+     ]
+    ],
+    [
+     [
+      -6.0,
+      0
+     ],
+     [
+      6.0,
+      0
+     ],
+     [
+      6.0,
+      50
+     ],
+     [
+      -6.0,
+      50
+     ],
+     [
+      -6.0,
+      0
+     ]
+    ],
+    [
+     [
+      6.0,
+      0
+     ],
+     [
+      10.242640687119286,
+      0
+     ],
+     [
+      6.0,
+      4.242640687119286
+     ],
+     [
+      6.0,
+      0
+     ]
+    ],
+    [
+     [
+      -6.0,
+      0
+     ],
+     [
+      -10.242640687119286,
+      0
+     ],
+     [
+      -6.0,
+      4.242640687119286
+     ],
+     [
+      -6.0,
+      0
+     ]
+    ]
+   ]
+  }
+ ],
+ "errors": [],
+ "outcome": "MET FIRST TIME",
+ "reference": [
+  {
+   "op": "science.truss_arclength",
+   "ok": true,
+   "fingerprint": "2c026143362298d3c3dd5fde229cbe3114853c3fa7c8d421e3c98ba270cac0db",
+   "same": true
+  },
+  {
+   "op": "science.coupled_substructures",
+   "ok": true,
+   "fingerprint": "aa437c0c06d0c5e472e72fe479de5e753c3a2548ee8699c8e6afa33ce76b6a13",
+   "same": true
+  }
+ ]
+}

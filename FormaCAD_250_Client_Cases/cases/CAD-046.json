@@ -1,0 +1,167 @@
+{
+ "number": 46,
+ "product": "cad",
+ "family": "Loaded bar, finite elements",
+ "client": "Quarry Systems 046 (fictional)",
+ "country": "BR",
+ "sector": "Packaging machines",
+ "seed": 7046,
+ "brief": [
+  [
+   "Part",
+   "Tension or compression bar"
+  ],
+  [
+   "Size",
+   "100 × 10 × 10 mm"
+  ],
+  [
+   "Pressure on the end",
+   "100 MPa"
+  ],
+  [
+   "Material",
+   "modulus 70 GPa"
+  ]
+ ],
+ "runs": [
+  {
+   "op": "science.block_analysis",
+   "why": "finite elements",
+   "seconds": 0.1202,
+   "error": null,
+   "input_sha256": "e64d15a1c480dda7c7253fbd86e0a6411bbb574ef91f6bbfdc774aa0b67ecdac"
+  },
+  {
+   "op": "science.block_mesh",
+   "why": "mesh check",
+   "seconds": 0.0085,
+   "error": null,
+   "input_sha256": "c0bb2c3b427d6a20b4607a1283244bd5b14b759e62609479697056daa2cbf27b"
+  },
+  {
+   "op": "science.cantilever_beam",
+   "why": "side load",
+   "seconds": 0.0009,
+   "error": null,
+   "input_sha256": "9cc2043154129fe3d334fee0f6a4b40db9156d59b085d74a85933e67b7757004"
+  }
+ ],
+ "checks": [
+  {
+   "kind": "independent",
+   "name": "End movement against p·L/E",
+   "value": 140.5110178101562,
+   "target": 142.85714285714286,
+   "tol": 0.06,
+   "unit": "µm",
+   "ok": true
+  },
+  {
+   "kind": "independent",
+   "name": "Support force equals the load",
+   "value": 9999.999999999785,
+   "target": 10000.0,
+   "tol": 1e-06,
+   "unit": "N",
+   "ok": true
+  },
+  {
+   "kind": "independent",
+   "name": "Side load: F·L³/3EI",
+   "value": 571.4285714301064,
+   "target": 571.4285714285714,
+   "tol": 1e-06,
+   "unit": "µm",
+   "ok": true
+  }
+ ],
+ "changes": [],
+ "results": [
+  [
+   "Nodes",
+   144,
+   ""
+  ],
+  [
+   "End movement",
+   140.511018,
+   "µm"
+  ],
+  [
+   "Mean stress",
+   100.0,
+   "MPa"
+  ]
+ ],
+ "pictures": [
+  {
+   "kind": "series",
+   "title": "Side load: deflection along the bar",
+   "x": [
+    0.0,
+    5.0,
+    10.0,
+    15.0,
+    20.0,
+    25.0,
+    30.0,
+    35.0,
+    40.0,
+    45.0,
+    50.0,
+    55.0,
+    60.0,
+    65.0,
+    70.0,
+    75.0,
+    80.0,
+    85.0,
+    90.0,
+    95.0,
+    100.0
+   ],
+   "y": [
+    0.0,
+    2.1071428571477773,
+    8.285714285733782,
+    18.32142857147203,
+    32.00000000007655,
+    49.107142857261394,
+    69.4285714287406,
+    92.75000000022821,
+    118.85714285743825,
+    147.53571428608467,
+    178.57142857188103,
+    211.7500000005412,
+    246.85714285777905,
+    283.6785714293085,
+    322.000000000843,
+    361.607142858096,
+    402.2857142867807,
+    443.82142857261044,
+    486.000000001299,
+    528.6071428585598,
+    571.4285714301064
+   ],
+   "xl": "Length, mm",
+   "yl": "Deflection, µm"
+  }
+ ],
+ "errors": [],
+ "outcome": "MET FIRST TIME",
+ "reference": [
+  {
+   "op": "cad.design_check",
+   "ok": true,
+   "fingerprint": "9d5fe3b054191d2425a9bb80154485947b9a891357e9dfa619f6955176f5864a",
+   "same": true
+  },
+  {
+   "op": "cad.assembly_bom",
+   "ok": true,
+   "fingerprint": "5005b4a385ed768130fe65ede191ea63232d4ee41f5fc97497fb638313296599",
+   "same": true
+  }
+ ]
+}

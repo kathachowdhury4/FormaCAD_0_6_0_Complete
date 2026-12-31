@@ -1,0 +1,169 @@
+{
+ "number": 235,
+ "product": "cad",
+ "family": "Portal frame",
+ "client": "Vantage Systems 235 (fictional)",
+ "country": "CN",
+ "sector": "Process plant",
+ "seed": 7235,
+ "brief": [
+  [
+   "Structure",
+   "Steel portal frame"
+  ],
+  [
+   "Span and height",
+   "4.0 m, 5.0 m"
+  ],
+  [
+   "Roof load",
+   "32 kN/m"
+  ],
+  [
+   "Side load",
+   "15 kN"
+  ],
+  [
+   "Steel",
+   "yield 355 MPa"
+  ],
+  [
+   "Country",
+   "CN"
+  ]
+ ],
+ "runs": [
+  {
+   "op": "cad.frame_code_check",
+   "why": "analysis and member design",
+   "seconds": 5.9181,
+   "error": null,
+   "input_sha256": "7c32ae4cda3ceb591818c1f0957c3d97fbe88736e15bf9cca80d506dbe040d66"
+  },
+  {
+   "op": "cad.section_library",
+   "why": "section data",
+   "seconds": 0.0011,
+   "error": null,
+   "input_sha256": "828055be660fe2ca4e5c0363f86b72e99f3fcd489a49502100b29375ac9306bf"
+  },
+  {
+   "op": "cad.section_library",
+   "why": "section data",
+   "seconds": 0.0008,
+   "error": null,
+   "input_sha256": "f77b0899b9507a7fc2d342a0cc6b63289d61f56203d4d09d5c0b69f799238d94"
+  },
+  {
+   "op": "cad.frame_detailing",
+   "why": "cut lengths",
+   "seconds": 0.4584,
+   "error": null,
+   "input_sha256": "9b0dfd8cc75a3ff5fb0a187e928f4d5e6426fe5e6ffa73d5e93b96941d2bf576"
+  }
+ ],
+ "checks": [
+  {
+   "kind": "requirement",
+   "name": "Every member checked and passed",
+   "text": "yes",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Largest utilisation",
+   "value": 0.804615875672116,
+   "target": 1.0,
+   "rule": "max",
+   "unit": "",
+   "ok": true
+  },
+  {
+   "kind": "independent",
+   "name": "Steel mass from areas",
+   "value": 564.6646803509853,
+   "target": 564.664316,
+   "tol": 0.01,
+   "unit": "kg",
+   "ok": true
+  }
+ ],
+ "changes": [
+  "2 rounds of heavier sections: utilisation 2.28 → 0.80"
+ ],
+ "results": [
+  [
+   "Equation set",
+   "GB50017",
+   ""
+  ],
+  [
+   "Support of the equations",
+   "national",
+   ""
+  ],
+  [
+   "column1",
+   "HEA200",
+   ""
+  ],
+  [
+   "beam",
+   "HEA180",
+   ""
+  ],
+  [
+   "column2",
+   "HEA200",
+   ""
+  ],
+  [
+   "Beam cut length",
+   3806.0,
+   "mm"
+  ]
+ ],
+ "pictures": [
+  {
+   "kind": "outline",
+   "title": "Frame, mm",
+   "paths": [
+    [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      5000
+     ],
+     [
+      4000,
+      5000
+     ],
+     [
+      4000,
+      0
+     ]
+    ]
+   ],
+   "thick": 1
+  }
+ ],
+ "errors": [],
+ "outcome": "MET AFTER CHANGES",
+ "reference": [
+  {
+   "op": "ai.multifidelity_gp",
+   "ok": true,
+   "fingerprint": "45a4d5b6355d65b02143551a78055f8c88de2dfe868cc1cbbc4df02e504281d4",
+   "same": true
+  },
+  {
+   "op": "science.linear_portfolio",
+   "ok": true,
+   "fingerprint": "43f3051911557a1c00f1878337285e5a3214014bbfeedfdc758ba6273fc86a45",
+   "same": true
+  }
+ ]
+}

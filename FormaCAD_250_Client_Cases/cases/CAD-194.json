@@ -1,0 +1,151 @@
+{
+ "number": 194,
+ "product": "cad",
+ "family": "Hopper",
+ "client": "Harbour Machines 194 (fictional)",
+ "country": "MX",
+ "sector": "Farm machinery",
+ "seed": 7194,
+ "brief": [
+  [
+   "Part",
+   "Hopper, solid model of the content"
+  ],
+  [
+   "Top and bottom",
+   "750 mm and 120 mm square"
+  ],
+  [
+   "Height",
+   "400 mm"
+  ],
+  [
+   "Wall angle",
+   "at least 55 degrees"
+  ]
+ ],
+ "runs": [
+  {
+   "op": "cad.polygon_loft",
+   "why": "loft",
+   "seconds": 0.0177,
+   "error": null,
+   "input_sha256": "eea0fc0152179ab12476f34d67a184d2864aa6baee48ebd55390d1efeca5d50d"
+  },
+  {
+   "op": "cad.topology_audit",
+   "why": "solid check",
+   "seconds": 0.0282,
+   "error": null,
+   "input_sha256": "3a565013f4a2477e3c7d584c680818b0a0557deec67b0c076596c4b0318edc11"
+  },
+  {
+   "op": "cad.draft_screen",
+   "why": "wall slope",
+   "seconds": 0.0242,
+   "error": null,
+   "input_sha256": "3a565013f4a2477e3c7d584c680818b0a0557deec67b0c076596c4b0318edc11"
+  }
+ ],
+ "checks": [
+  {
+   "kind": "independent",
+   "name": "Volume of a truncated pyramid",
+   "value": 100035000.0,
+   "target": 100035000.0,
+   "tol": 1e-06,
+   "unit": "mm³",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Wall angle",
+   "value": 55.00797980144134,
+   "target": 55.0,
+   "rule": "min",
+   "unit": "degrees",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Closed solid",
+   "text": "yes",
+   "ok": true
+  },
+  {
+   "kind": "independent",
+   "name": "Slope from the face normals",
+   "value": 55.00797980144134,
+   "target": 55.00797980144134,
+   "tol": 0.01,
+   "unit": "degrees",
+   "ok": true
+  }
+ ],
+ "changes": [
+  "Wall angle 52°: height 400 → 450 mm"
+ ],
+ "results": [
+  [
+   "Height",
+   450,
+   "mm"
+  ],
+  [
+   "Content",
+   100.035,
+   "litres"
+  ],
+  [
+   "Wall angle",
+   55.00798,
+   "degrees"
+  ]
+ ],
+ "pictures": [
+  {
+   "kind": "outline",
+   "title": "Side view, mm",
+   "paths": [
+    [
+     [
+      -60.0,
+      0
+     ],
+     [
+      60.0,
+      0
+     ],
+     [
+      375.0,
+      450
+     ],
+     [
+      -375.0,
+      450
+     ],
+     [
+      -60.0,
+      0
+     ]
+    ]
+   ]
+  }
+ ],
+ "errors": [],
+ "outcome": "MET AFTER CHANGES",
+ "reference": [
+  {
+   "op": "ai.generate_variants",
+   "ok": true,
+   "fingerprint": "8b41ba6ea8b7285a80028ec96c1b6a117ca8045060f239db2b93eb290ae5e7f5",
+   "same": true
+  },
+  {
+   "op": "ai.physics_network",
+   "ok": true,
+   "fingerprint": "4b2c6c0b7ca219fa2fe46ab806331aeeea301f28bcafa037c1924c63ad6d1b7f",
+   "same": true
+  }
+ ]
+}

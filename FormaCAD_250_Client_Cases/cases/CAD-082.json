@@ -1,0 +1,151 @@
+{
+ "number": 82,
+ "product": "cad",
+ "family": "Hopper",
+ "client": "Tamarind Mobility 082 (fictional)",
+ "country": "RU",
+ "sector": "Rail vehicles",
+ "seed": 7082,
+ "brief": [
+  [
+   "Part",
+   "Hopper, solid model of the content"
+  ],
+  [
+   "Top and bottom",
+   "700 mm and 160 mm square"
+  ],
+  [
+   "Height",
+   "350 mm"
+  ],
+  [
+   "Wall angle",
+   "at least 55 degrees"
+  ]
+ ],
+ "runs": [
+  {
+   "op": "cad.polygon_loft",
+   "why": "loft",
+   "seconds": 0.0179,
+   "error": null,
+   "input_sha256": "916f3ebe7a238bef319b81cf3a8ba64646896c19336834d74df0d2f91dfa1c21"
+  },
+  {
+   "op": "cad.topology_audit",
+   "why": "solid check",
+   "seconds": 0.0162,
+   "error": null,
+   "input_sha256": "e85dbe55fb3a913a43e19c4ae6e143a68407a74cecfb9fb4161e298ceb7b6d92"
+  },
+  {
+   "op": "cad.draft_screen",
+   "why": "wall slope",
+   "seconds": 0.0169,
+   "error": null,
+   "input_sha256": "e85dbe55fb3a913a43e19c4ae6e143a68407a74cecfb9fb4161e298ceb7b6d92"
+  }
+ ],
+ "checks": [
+  {
+   "kind": "independent",
+   "name": "Volume of a truncated pyramid",
+   "value": 83680000.0,
+   "target": 83680000.0,
+   "tol": 1e-06,
+   "unit": "mm³",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Wall angle",
+   "value": 55.98065001017354,
+   "target": 55.0,
+   "rule": "min",
+   "unit": "degrees",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Closed solid",
+   "text": "yes",
+   "ok": true
+  },
+  {
+   "kind": "independent",
+   "name": "Slope from the face normals",
+   "value": 55.98065001017354,
+   "target": 55.98065001017354,
+   "tol": 0.01,
+   "unit": "degrees",
+   "ok": true
+  }
+ ],
+ "changes": [
+  "Wall angle 52°: height 350 → 400 mm"
+ ],
+ "results": [
+  [
+   "Height",
+   400,
+   "mm"
+  ],
+  [
+   "Content",
+   83.68,
+   "litres"
+  ],
+  [
+   "Wall angle",
+   55.98065,
+   "degrees"
+  ]
+ ],
+ "pictures": [
+  {
+   "kind": "outline",
+   "title": "Side view, mm",
+   "paths": [
+    [
+     [
+      -80.0,
+      0
+     ],
+     [
+      80.0,
+      0
+     ],
+     [
+      350.0,
+      400
+     ],
+     [
+      -350.0,
+      400
+     ],
+     [
+      -80.0,
+      0
+     ]
+    ]
+   ]
+  }
+ ],
+ "errors": [],
+ "outcome": "MET AFTER CHANGES",
+ "reference": [
+  {
+   "op": "quality.verification_plan",
+   "ok": true,
+   "fingerprint": "675f0f21ca56f9f5b4e290f13e1c6455beee2e0b940f9a70ce0f34e2f059c16a",
+   "same": true
+  },
+  {
+   "op": "quality.test_cut_plan",
+   "ok": true,
+   "fingerprint": "3bc234227593f40dabf9d974b160dd791d5ce0a02806f32e41a0ca1e1d64b7cd",
+   "same": true
+  }
+ ]
+}

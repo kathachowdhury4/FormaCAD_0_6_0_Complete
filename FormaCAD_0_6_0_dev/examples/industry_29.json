@@ -1,0 +1,40 @@
+{
+  "name": "turbine runner and guide vane synthetic fixture",
+  "industry": 29,
+  "features": [
+    {
+      "id": "base",
+      "op": "base",
+      "shape": {
+        "type": "box",
+        "width": 100,
+        "depth": 100,
+        "height": 22
+      }
+    },
+    {
+      "id": "bore",
+      "op": "cut",
+      "shape": {
+        "type": "cylinder",
+        "radius": 10.0,
+        "height": 22,
+        "at": [
+          50.0,
+          50.0,
+          0
+        ]
+      }
+    }
+  ],
+  "pmi": [
+    {
+      "id": "width",
+      "nominal_mm": 100,
+      "lower_mm": 99.9,
+      "upper_mm": 100.1,
+      "datum": "A"
+    }
+  ],
+  "mesh_tolerance": 0.25
+}

@@ -1,0 +1,225 @@
+{
+  "source": "Unified_CFD_Engineering_Platform_2_0/upgrade_bridge/physics55.py",
+  "principles": [
+    {
+      "id": "PH01",
+      "name": "Nanoscale physics (slip, Knudsen, Brownian)"
+    },
+    {
+      "id": "PH02",
+      "name": "Solid-state / particle physics"
+    },
+    {
+      "id": "PH03",
+      "name": "Field theory (continuum fields, potentials)"
+    },
+    {
+      "id": "PH04",
+      "name": "Quantum mechanics corrections"
+    },
+    {
+      "id": "PH05",
+      "name": "Relativistic (black-hole) physics"
+    },
+    {
+      "id": "PH06",
+      "name": "Non-Newtonian fluid mechanics"
+    },
+    {
+      "id": "PH07",
+      "name": "Multiphase flow physics"
+    },
+    {
+      "id": "PH08",
+      "name": "Turbulence and energy cascade"
+    },
+    {
+      "id": "PH09",
+      "name": "Compressible flow and shock waves"
+    },
+    {
+      "id": "PH10",
+      "name": "Interfacial tension and capillarity"
+    },
+    {
+      "id": "PH11",
+      "name": "Non-equilibrium thermodynamics"
+    },
+    {
+      "id": "PH12",
+      "name": "Radiative heat transfer"
+    },
+    {
+      "id": "PH13",
+      "name": "Phase transitions and latent heat"
+    },
+    {
+      "id": "PH14",
+      "name": "Thermoelasticity"
+    },
+    {
+      "id": "PH15",
+      "name": "Thermoelectric effects"
+    },
+    {
+      "id": "PH16",
+      "name": "Magnetohydrodynamics (MHD)"
+    },
+    {
+      "id": "PH17",
+      "name": "Electrohydrodynamics (EHD)"
+    },
+    {
+      "id": "PH18",
+      "name": "Electromagnetic wave propagation"
+    },
+    {
+      "id": "PH19",
+      "name": "Plasma kinetics"
+    },
+    {
+      "id": "PH20",
+      "name": "Electromagnetic induction and eddy currents"
+    },
+    {
+      "id": "PH21",
+      "name": "Plasticity and yielding"
+    },
+    {
+      "id": "PH22",
+      "name": "Viscoelasticity"
+    },
+    {
+      "id": "PH23",
+      "name": "Fracture mechanics"
+    },
+    {
+      "id": "PH24",
+      "name": "Fatigue and damage mechanics"
+    },
+    {
+      "id": "PH25",
+      "name": "Crystal plasticity"
+    },
+    {
+      "id": "PH26",
+      "name": "Quantum mechanics"
+    },
+    {
+      "id": "PH27",
+      "name": "Density functional theory (DFT)"
+    },
+    {
+      "id": "PH28",
+      "name": "Quantum tunneling"
+    },
+    {
+      "id": "PH29",
+      "name": "Quantum transport"
+    },
+    {
+      "id": "PH30",
+      "name": "Molecular dynamics"
+    },
+    {
+      "id": "PH31",
+      "name": "General relativity"
+    },
+    {
+      "id": "PH32",
+      "name": "Relativistic hydrodynamics"
+    },
+    {
+      "id": "PH33",
+      "name": "General relativistic MHD"
+    },
+    {
+      "id": "PH34",
+      "name": "Gravitational wave physics"
+    },
+    {
+      "id": "PH35",
+      "name": "Relativistic radiation transport"
+    },
+    {
+      "id": "PH36",
+      "name": "Reaction kinetics"
+    },
+    {
+      "id": "PH37",
+      "name": "Combustion physics"
+    },
+    {
+      "id": "PH38",
+      "name": "Electrochemical transport"
+    },
+    {
+      "id": "PH39",
+      "name": "Catalysis and surface reactions"
+    },
+    {
+      "id": "PH40",
+      "name": "Reactive porous-media transport"
+    },
+    {
+      "id": "PH41",
+      "name": "Aeroacoustics"
+    },
+    {
+      "id": "PH42",
+      "name": "Structural acoustics"
+    },
+    {
+      "id": "PH43",
+      "name": "Nonlinear wave propagation"
+    },
+    {
+      "id": "PH44",
+      "name": "Elastic wave propagation"
+    },
+    {
+      "id": "PH45",
+      "name": "Acoustic metamaterials"
+    },
+    {
+      "id": "PH46",
+      "name": "Statistical mechanics"
+    },
+    {
+      "id": "PH47",
+      "name": "Kinetic theory"
+    },
+    {
+      "id": "PH48",
+      "name": "Lattice Boltzmann methods"
+    },
+    {
+      "id": "PH49",
+      "name": "Phase-field modeling"
+    },
+    {
+      "id": "PH50",
+      "name": "Peridynamics"
+    },
+    {
+      "id": "PH51",
+      "name": "Fluid-structure interaction (FSI)"
+    },
+    {
+      "id": "PH52",
+      "name": "Thermo-fluid-structure interaction"
+    },
+    {
+      "id": "PH53",
+      "name": "Magneto-thermo-mechanical coupling"
+    },
+    {
+      "id": "PH54",
+      "name": "Poromechanics"
+    },
+    {
+      "id": "PH55",
+      "name": "Radiation hydrodynamics"
+    }
+  ]
+}

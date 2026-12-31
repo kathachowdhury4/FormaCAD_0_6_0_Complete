@@ -1,0 +1,207 @@
+{
+ "number": 218,
+ "product": "cad",
+ "family": "Composite strip",
+ "client": "Birch Mobility 218 (fictional)",
+ "country": "IR",
+ "sector": "Energy equipment",
+ "seed": 7218,
+ "brief": [
+  [
+   "Part",
+   "Fibre composite strip"
+  ],
+  [
+   "Layers",
+   "8 layers, 0/90 degrees"
+  ],
+  [
+   "Pull",
+   "50 kN per metre"
+  ],
+  [
+   "Largest strain",
+   "0.3 %"
+  ]
+ ],
+ "runs": [
+  {
+   "op": "science.laminate",
+   "why": "laminate",
+   "seconds": 0.0005,
+   "error": null,
+   "input_sha256": "c0fdfa2350714c212a1877e601bd4e8736d7b6b4a6b5c5c2f10f2667e1b0fd1c"
+  }
+ ],
+ "checks": [
+  {
+   "kind": "independent",
+   "name": "Stiffness A11",
+   "value": 79.93163080635432,
+   "target": 79.93163080635432,
+   "tol": 1e-09,
+   "unit": "MN/m",
+   "ok": true
+  },
+  {
+   "kind": "independent",
+   "name": "Strain",
+   "value": 0.06262569381082725,
+   "target": 0.06262569381082725,
+   "tol": 1e-09,
+   "unit": "%",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Strain",
+   "value": 0.06262569381082725,
+   "target": 0.3,
+   "rule": "max",
+   "unit": "%",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Coupling of pull and bending",
+   "value": 1.8189894035458565e-12,
+   "target": 1e-06,
+   "rule": "max",
+   "unit": "N",
+   "ok": true
+  }
+ ],
+ "changes": [],
+ "results": [
+  [
+   "Layers",
+   8,
+   ""
+  ],
+  [
+   "Thickness",
+   1.0,
+   "mm"
+  ],
+  [
+   "Strain",
+   0.062626,
+   "%"
+  ]
+ ],
+ "pictures": [
+  {
+   "kind": "outline",
+   "title": "Layer stack, mm (thick lines: 0 degrees)",
+   "paths": [
+    [
+     [
+      0,
+      0.0
+     ],
+     [
+      4,
+      0.0
+     ]
+    ],
+    [
+     [
+      0,
+      0.125
+     ],
+     [
+      4,
+      0.125
+     ]
+    ],
+    [
+     [
+      0,
+      0.25
+     ],
+     [
+      4,
+      0.25
+     ]
+    ],
+    [
+     [
+      0,
+      0.375
+     ],
+     [
+      4,
+      0.375
+     ]
+    ],
+    [
+     [
+      0,
+      0.5
+     ],
+     [
+      4,
+      0.5
+     ]
+    ],
+    [
+     [
+      0,
+      0.625
+     ],
+     [
+      4,
+      0.625
+     ]
+    ],
+    [
+     [
+      0,
+      0.75
+     ],
+     [
+      4,
+      0.75
+     ]
+    ],
+    [
+     [
+      0,
+      0.875
+     ],
+     [
+      4,
+      0.875
+     ]
+    ],
+    [
+     [
+      0,
+      1.0
+     ],
+     [
+      4,
+      1.0
+     ]
+    ]
+   ],
+   "aspect": 0
+  }
+ ],
+ "errors": [],
+ "outcome": "MET FIRST TIME",
+ "reference": [
+  {
+   "op": "science.antiplane_phase_field",
+   "ok": true,
+   "fingerprint": "257323769b671a44e2a011aabcef20193c5f1a6f489879764ee99f8a5ea6c9d6",
+   "same": true
+  },
+  {
+   "op": "cad.coincident_lineage",
+   "ok": true,
+   "fingerprint": "46b6f6bbccfd7bebbf1d6bb35aa4af635997d44e5eee686a99c88257a0f9b773",
+   "same": true
+  }
+ ]
+}

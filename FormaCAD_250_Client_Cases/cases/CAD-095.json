@@ -1,0 +1,169 @@
+{
+ "number": 95,
+ "product": "cad",
+ "family": "Portal frame",
+ "client": "Larkspur Equipment 095 (fictional)",
+ "country": "CA",
+ "sector": "Marine equipment",
+ "seed": 7095,
+ "brief": [
+  [
+   "Structure",
+   "Steel portal frame"
+  ],
+  [
+   "Span and height",
+   "8.5 m, 4.75 m"
+  ],
+  [
+   "Roof load",
+   "12 kN/m"
+  ],
+  [
+   "Side load",
+   "15 kN"
+  ],
+  [
+   "Steel",
+   "yield 275 MPa"
+  ],
+  [
+   "Country",
+   "CA"
+  ]
+ ],
+ "runs": [
+  {
+   "op": "cad.frame_code_check",
+   "why": "analysis and member design",
+   "seconds": 5.2814,
+   "error": null,
+   "input_sha256": "edc0722a74a314bc29377599d97975667c4acd0ede1076b5395a2bcae8f8f506"
+  },
+  {
+   "op": "cad.section_library",
+   "why": "section data",
+   "seconds": 0.0006,
+   "error": null,
+   "input_sha256": "828055be660fe2ca4e5c0363f86b72e99f3fcd489a49502100b29375ac9306bf"
+  },
+  {
+   "op": "cad.section_library",
+   "why": "section data",
+   "seconds": 0.0004,
+   "error": null,
+   "input_sha256": "f77b0899b9507a7fc2d342a0cc6b63289d61f56203d4d09d5c0b69f799238d94"
+  },
+  {
+   "op": "cad.frame_detailing",
+   "why": "cut lengths",
+   "seconds": 0.5009,
+   "error": null,
+   "input_sha256": "35c659cc9700bea5a2a3805843e4c760afceed2aef8aa64c6b6b6a8a19651c93"
+  }
+ ],
+ "checks": [
+  {
+   "kind": "requirement",
+   "name": "Every member checked and passed",
+   "text": "yes",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Largest utilisation",
+   "value": 0.8141585197441362,
+   "target": 1.0,
+   "rule": "max",
+   "unit": "",
+   "ok": true
+  },
+  {
+   "kind": "independent",
+   "name": "Steel mass from areas",
+   "value": 992.5101793396138,
+   "target": 992.5100399999999,
+   "tol": 0.01,
+   "unit": "kg",
+   "ok": true
+  }
+ ],
+ "changes": [
+  "2 rounds of heavier sections: utilisation 2.23 → 0.81"
+ ],
+ "results": [
+  [
+   "Equation set",
+   "CSAS16",
+   ""
+  ],
+  [
+   "Support of the equations",
+   "national",
+   ""
+  ],
+  [
+   "column1",
+   "HEA220",
+   ""
+  ],
+  [
+   "beam",
+   "HEA240",
+   ""
+  ],
+  [
+   "column2",
+   "HEA220",
+   ""
+  ],
+  [
+   "Beam cut length",
+   8500.0,
+   "mm"
+  ]
+ ],
+ "pictures": [
+  {
+   "kind": "outline",
+   "title": "Frame, mm",
+   "paths": [
+    [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      4750
+     ],
+     [
+      8500,
+      4750
+     ],
+     [
+      8500,
+      0
+     ]
+    ]
+   ],
+   "thick": 1
+  }
+ ],
+ "errors": [],
+ "outcome": "MET AFTER CHANGES",
+ "reference": [
+  {
+   "op": "ai.model_from_text",
+   "ok": true,
+   "fingerprint": "28b0557a0a0499068d3895f09e553899ab4aa8331536d1822d5c98c68925b79e",
+   "same": true
+  },
+  {
+   "op": "ai.model_graph",
+   "ok": true,
+   "fingerprint": "7c8fb2f719ef1b99ce644167b921737d15b41760840e340a0ba82504f8caa044",
+   "same": true
+  }
+ ]
+}

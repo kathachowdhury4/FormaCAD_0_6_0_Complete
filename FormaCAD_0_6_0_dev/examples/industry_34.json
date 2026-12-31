@@ -1,0 +1,41 @@
+{
+  "name": "air handling unit and evaporator coil synthetic fixture",
+  "industry": 34,
+  "features": [
+    {
+      "id": "base",
+      "op": "base",
+      "shape": {
+        "type": "box",
+        "width": 90,
+        "depth": 55,
+        "height": 8
+      }
+    },
+    {
+      "id": "recess",
+      "op": "cut",
+      "shape": {
+        "type": "box",
+        "width": 48.6,
+        "depth": 26.4,
+        "height": 3.2,
+        "at": [
+          20.7,
+          14.3,
+          4.8
+        ]
+      }
+    }
+  ],
+  "pmi": [
+    {
+      "id": "width",
+      "nominal_mm": 90,
+      "lower_mm": 89.9,
+      "upper_mm": 90.1,
+      "datum": "A"
+    }
+  ],
+  "mesh_tolerance": 0.25
+}

@@ -1,0 +1,145 @@
+{
+ "number": 49,
+ "product": "cad",
+ "family": "Compressed panel",
+ "client": "Meridian Works 049 (fictional)",
+ "country": "IL",
+ "sector": "Farm machinery",
+ "seed": 7049,
+ "brief": [
+  [
+   "Part",
+   "Compressed panel"
+  ],
+  [
+   "Size",
+   "400 × 300 mm"
+  ],
+  [
+   "Stress",
+   "60 MPa"
+  ],
+  [
+   "Safety against buckling",
+   "1.5"
+  ]
+ ],
+ "runs": [
+  {
+   "op": "science.plate_buckling",
+   "why": "buckling",
+   "seconds": 0.0001,
+   "error": null,
+   "input_sha256": "16abb95d7fe1caf9dd1fb9dde775b204b0be5bc6df36da35c1a8284b52f5dfa6"
+  },
+  {
+   "op": "science.plate_buckling",
+   "why": "buckling",
+   "seconds": 0.0001,
+   "error": null,
+   "input_sha256": "aa8f1b64954b1de7add8cf25065b2fe6c836f604bb1e52d2912115d4d64df49f"
+  },
+  {
+   "op": "science.plate_buckling",
+   "why": "buckling",
+   "seconds": 0.0,
+   "error": null,
+   "input_sha256": "fa94ef9f471fcc7f46baff4b09dde76a36c11595d3030154a68a4715805dbd91"
+  }
+ ],
+ "checks": [
+  {
+   "kind": "independent",
+   "name": "Critical stress",
+   "value": 139.47684056167978,
+   "target": 139.47684056167975,
+   "tol": 1e-06,
+   "unit": "MPa",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Safety against buckling",
+   "value": 2.32461400936133,
+   "target": 1.5,
+   "rule": "min",
+   "unit": "",
+   "ok": true
+  }
+ ],
+ "changes": [
+  "Safety 0.58 with 2 mm: 3 mm",
+  "Safety 1.31 with 3 mm: 4 mm"
+ ],
+ "results": [
+  [
+   "Thickness",
+   4,
+   "mm"
+  ],
+  [
+   "Critical stress",
+   139.476841,
+   "MPa"
+  ],
+  [
+   "Half waves",
+   "[1, 1]",
+   ""
+  ]
+ ],
+ "pictures": [
+  {
+   "kind": "series",
+   "title": "Critical stress against thickness",
+   "x": [
+    1.6,
+    2.0,
+    2.4000000000000004,
+    2.8000000000000003,
+    3.2,
+    3.6,
+    4.0,
+    4.4,
+    4.800000000000001,
+    5.2,
+    5.6,
+    6.0,
+    6.4
+   ],
+   "y": [
+    22.31629448986876,
+    34.86921014041994,
+    50.211662602204726,
+    68.34365187522309,
+    89.26517795947504,
+    112.9762408549606,
+    139.47684056167975,
+    168.76697707963248,
+    200.8466504088189,
+    235.71586054923876,
+    273.37460750089224,
+    313.8228912637794,
+    357.06071183790016
+   ],
+   "xl": "Thickness, mm",
+   "yl": "Critical stress, MPa"
+  }
+ ],
+ "errors": [],
+ "outcome": "MET AFTER CHANGES",
+ "reference": [
+  {
+   "op": "cad.sketch_extrusion",
+   "ok": true,
+   "fingerprint": "31f79429748a7d8c47ce5c70f9d2d8ebf147550918ed7fe2e4fd5fa22a15a3f7",
+   "same": true
+  },
+  {
+   "op": "cad.orthographic",
+   "ok": true,
+   "fingerprint": "130a2810bc8a570257d3f96b6ebddd88996221a318a80b22d9accfe8953a0a7b",
+   "same": true
+  }
+ ]
+}

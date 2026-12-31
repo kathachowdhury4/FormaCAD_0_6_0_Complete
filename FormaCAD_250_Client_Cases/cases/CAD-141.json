@@ -1,0 +1,195 @@
+{
+ "number": 141,
+ "product": "cad",
+ "family": "Stored model",
+ "client": "Kestrel Fabrication 141 (fictional)",
+ "country": "RU",
+ "sector": "Medical equipment",
+ "seed": 7141,
+ "brief": [
+  [
+   "Plant",
+   "Vessel with a living culture"
+  ],
+  [
+   "Feed",
+   "15 g/L sugar"
+  ],
+  [
+   "Growth",
+   "at most 0.4 per hour"
+  ],
+  [
+   "Yield",
+   "0.35 g/g"
+  ],
+  [
+   "Measured value",
+   "4.787 g/L"
+  ],
+  [
+   "Permission for the upgrade",
+   "yes"
+  ]
+ ],
+ "runs": [
+  {
+   "op": "models.principles",
+   "why": "which science is needed",
+   "seconds": 0.1808,
+   "error": null,
+   "input_sha256": "89c4ecf623d212d809910e6e464594ee0bd2ab999d41b01294802678d8d748ca"
+  },
+  {
+   "op": "models.search",
+   "why": "find the model",
+   "seconds": 0.055,
+   "error": null,
+   "input_sha256": "ebe1b9ddfd26d2fa927bc7fee01d77a62434f4ff98dd339a5b062a1373a3c116"
+  },
+  {
+   "op": "models.describe",
+   "why": "equation and tested range",
+   "seconds": 0.0031,
+   "error": null,
+   "input_sha256": "68503513d1f3fa9d51954b3f6e3c0e3451bb732d619383c545558015e6d0002a"
+  },
+  {
+   "op": "models.run",
+   "why": "core, then upgrade",
+   "seconds": 0.7943,
+   "error": null,
+   "input_sha256": "834272fb870ab8f14daa918c36d44bbaf869ad19b6059255ab2367b1cf30020a"
+  },
+  {
+   "op": "models.run",
+   "why": "wrong request, must be refused",
+   "seconds": 0.291,
+   "error": null,
+   "refused": "Solver rejected request: InputError: Invalid Df: expected 0.2..0.7"
+  }
+ ],
+ "checks": [
+  {
+   "kind": "requirement",
+   "name": "Guide names the needed steps and gives reasons",
+   "text": "yes",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "All client values belong to the model",
+   "text": "yes",
+   "ok": true
+  },
+  {
+   "kind": "independent",
+   "name": "Cells at steady state, core",
+   "value": 4.879411764705963,
+   "target": 4.879411764705882,
+   "tol": 0.002,
+   "unit": "g/L",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Core against its own reference",
+   "value": 1.2559774397929389e-14,
+   "target": 0.002,
+   "rule": "max",
+   "unit": "",
+   "ok": true
+  },
+  {
+   "kind": "independent",
+   "name": "Cells at steady state, with the added effect",
+   "value": 4.791095897005515,
+   "target": 4.791095897004434,
+   "tol": 0.005,
+   "unit": "g/L",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Upgrade used only if it is closer to the measurement",
+   "text": "yes",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Value outside the tested range is refused",
+   "text": "refused",
+   "ok": true
+  }
+ ],
+ "changes": [],
+ "results": [
+  [
+   "Cells at steady state",
+   4.791096,
+   "g/L"
+  ],
+  [
+   "Chosen model",
+   "upgraded",
+   ""
+  ],
+  [
+   "Core value",
+   4.879412,
+   "g/L"
+  ],
+  [
+   "Upgraded value",
+   4.791096,
+   "g/L"
+  ],
+  [
+   "Measured",
+   4.786669,
+   "g/L"
+  ],
+  [
+   "Reason",
+   "distance from the measured value: 0.00443 instead of 0.0927",
+   ""
+  ]
+ ],
+ "pictures": [
+  {
+   "kind": "bars",
+   "title": "Cells at steady state by source",
+   "rows": [
+    [
+     "Core model",
+     4.879411764705963
+    ],
+    [
+     "With added effect",
+     4.791095897005515
+    ],
+    [
+     "Measured",
+     4.786668548507341
+    ]
+   ],
+   "xl": "g/L"
+  }
+ ],
+ "errors": [],
+ "outcome": "MET FIRST TIME",
+ "reference": [
+  {
+   "op": "science.creep",
+   "ok": true,
+   "fingerprint": "9432d27276896b083a2e0149aea35d3306bb035569c371a81208a3102434b48e",
+   "same": true
+  },
+  {
+   "op": "science.cstr",
+   "ok": true,
+   "fingerprint": "9331d04e899fe558d085cd40947e15320893a7fafb722f20a7d13bc6f57835ee",
+   "same": true
+  }
+ ]
+}

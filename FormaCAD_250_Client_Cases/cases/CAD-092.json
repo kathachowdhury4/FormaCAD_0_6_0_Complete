@@ -1,0 +1,172 @@
+{
+ "number": 92,
+ "product": "cad",
+ "family": "Wiring harness",
+ "client": "Pinnacle Engineering 092 (fictional)",
+ "country": "ID",
+ "sector": "Energy equipment",
+ "seed": 7092,
+ "brief": [
+  [
+   "System",
+   "Wiring harness"
+  ],
+  [
+   "Loads",
+   "18 A and 8 A"
+  ],
+  [
+   "Largest voltage drop",
+   "0.5 V"
+  ],
+  [
+   "Air temperature",
+   "30 °C"
+  ]
+ ],
+ "runs": [
+  {
+   "op": "cad.harness_engineering",
+   "why": "harness check",
+   "seconds": 0.0006,
+   "error": null,
+   "input_sha256": "1b5703ba690d1f9d01e5c1effbbddb130a7f84add2feb60b7ccd3d96a0134848"
+  },
+  {
+   "op": "cad.harness_engineering",
+   "why": "harness check",
+   "seconds": 0.0004,
+   "error": null,
+   "input_sha256": "33d50c3f135c43f3d25bb353a3a02811ee0a4fc45d8233c26bfef70187643c63"
+  },
+  {
+   "op": "cad.harness_engineering",
+   "why": "harness check",
+   "seconds": 0.0002,
+   "error": null,
+   "input_sha256": "81e98661710b200a2cbdbfbf15380016514a77de2d5b7092367e595ab3364015"
+  }
+ ],
+ "checks": [
+  {
+   "kind": "independent",
+   "name": "Wire length",
+   "value": 1700.0,
+   "target": 1700.0,
+   "tol": 1e-09,
+   "unit": "mm",
+   "ok": true
+  },
+  {
+   "kind": "independent",
+   "name": "Voltage drop with hot-copper correction",
+   "value": 0.3257590014,
+   "target": 0.24418800000000002,
+   "tol": 0.4,
+   "unit": "V",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Voltage drop",
+   "value": 0.3257590014,
+   "target": 0.5,
+   "rule": "max",
+   "unit": "V",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Current capacity with derating",
+   "value": 20.0,
+   "target": 18.0,
+   "rule": "min",
+   "unit": "A",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "No open issue",
+   "text": "yes",
+   "ok": true
+  },
+  {
+   "kind": "independent",
+   "name": "Derated capacity",
+   "value": 20.0,
+   "target": 20.0,
+   "tol": 1e-06,
+   "unit": "A",
+   "ok": true
+  }
+ ],
+ "changes": [
+  "0.75 mm² wire: {'wire': 'w1', 'issue': 'current 18 A above 8.8 A'}. Next size 1.5 mm²",
+  "1.5 mm² wire: {'wire': 'w1', 'issue': 'current 18 A above 14.4 A'}. Next size 2.5 mm²"
+ ],
+ "results": [
+  [
+   "Wire",
+   "2.5",
+   "mm²"
+  ],
+  [
+   "Capacity",
+   20.0,
+   "A"
+  ],
+  [
+   "Bundle",
+   5.091169,
+   "mm"
+  ]
+ ],
+ "pictures": [
+  {
+   "kind": "outline",
+   "title": "Harness layout, mm",
+   "paths": [
+    [
+     [
+      0,
+      0
+     ],
+     [
+      1400,
+      0
+     ],
+     [
+      1400,
+      300
+     ]
+    ],
+    [
+     [
+      1400,
+      0
+     ],
+     [
+      2700,
+      0
+     ]
+    ]
+   ]
+  }
+ ],
+ "errors": [],
+ "outcome": "MET AFTER CHANGES",
+ "reference": [
+  {
+   "op": "ai.cluster_map",
+   "ok": true,
+   "fingerprint": "c8097a3ca7139f85d303c15029749cf500ad849cf6c7df08f629893400aacf00",
+   "same": true
+  },
+  {
+   "op": "ai.next_experiments",
+   "ok": true,
+   "fingerprint": "6c52cc0a51369b7e7b6bbe9e88a4075bee64a25fe5b00f0e5f120b47dd3edf54",
+   "same": true
+  }
+ ]
+}

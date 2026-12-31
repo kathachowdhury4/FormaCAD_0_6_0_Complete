@@ -1,0 +1,164 @@
+{
+ "number": 64,
+ "product": "cad",
+ "family": "Wiring harness",
+ "client": "Summit Engineering 064 (fictional)",
+ "country": "UK",
+ "sector": "Medical equipment",
+ "seed": 7064,
+ "brief": [
+  [
+   "System",
+   "Wiring harness"
+  ],
+  [
+   "Loads",
+   "8 A and 6 A"
+  ],
+  [
+   "Largest voltage drop",
+   "0.5 V"
+  ],
+  [
+   "Air temperature",
+   "50 °C"
+  ]
+ ],
+ "runs": [
+  {
+   "op": "cad.harness_engineering",
+   "why": "harness check",
+   "seconds": 0.0003,
+   "error": null,
+   "input_sha256": "4e5a7ded3484c7224d9c30b40f4fe2df95415baef561e25ad7981f77647812e9"
+  },
+  {
+   "op": "cad.harness_engineering",
+   "why": "harness check",
+   "seconds": 0.0002,
+   "error": null,
+   "input_sha256": "0c4dd3e1fe5e610512939c3cdaf76257c6a0df5837162fac1d5110e9fbde57f2"
+  }
+ ],
+ "checks": [
+  {
+   "kind": "independent",
+   "name": "Wire length",
+   "value": 2000.0,
+   "target": 2000.0,
+   "tol": 1e-09,
+   "unit": "mm",
+   "ok": true
+  },
+  {
+   "kind": "independent",
+   "name": "Voltage drop with hot-copper correction",
+   "value": 0.28388584,
+   "target": 0.2128,
+   "tol": 0.4,
+   "unit": "V",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Voltage drop",
+   "value": 0.28388584,
+   "target": 0.5,
+   "rule": "max",
+   "unit": "V",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Current capacity with derating",
+   "value": 12.331423275518523,
+   "target": 8.0,
+   "rule": "min",
+   "unit": "A",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "No open issue",
+   "text": "yes",
+   "ok": true
+  },
+  {
+   "kind": "independent",
+   "name": "Derated capacity",
+   "value": 12.331423275518523,
+   "target": 12.331423275518524,
+   "tol": 1e-06,
+   "unit": "A",
+   "ok": true
+  }
+ ],
+ "changes": [
+  "0.75 mm² wire: {'wire': 'w1', 'issue': 'current 8 A above 7.5 A'}. Next size 1.5 mm²"
+ ],
+ "results": [
+  [
+   "Wire",
+   "1.5",
+   "mm²"
+  ],
+  [
+   "Capacity",
+   12.331423,
+   "A"
+  ],
+  [
+   "Bundle",
+   4.072935,
+   "mm"
+  ]
+ ],
+ "pictures": [
+  {
+   "kind": "outline",
+   "title": "Harness layout, mm",
+   "paths": [
+    [
+     [
+      0,
+      0
+     ],
+     [
+      1700,
+      0
+     ],
+     [
+      1700,
+      300
+     ]
+    ],
+    [
+     [
+      1700,
+      0
+     ],
+     [
+      2500,
+      0
+     ]
+    ]
+   ]
+  }
+ ],
+ "errors": [],
+ "outcome": "MET AFTER CHANGES",
+ "reference": [
+  {
+   "op": "cad.design_rules",
+   "ok": true,
+   "fingerprint": "e492d47eefbafdbb8cba73cc84d46000e1cc781b642b42b21f633f388f9c9417",
+   "same": true
+  },
+  {
+   "op": "cad.gdt_check",
+   "ok": true,
+   "fingerprint": "df30f6606ddcf94ef3ba62920409db67b29e942261f90553a9f44d151dfb9f0c",
+   "same": true
+  }
+ ]
+}

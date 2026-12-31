@@ -1,0 +1,167 @@
+{
+ "number": 25,
+ "product": "cad",
+ "family": "Parts list and ERP",
+ "client": "Summit Instruments 025 (fictional)",
+ "country": "AU",
+ "sector": "Energy equipment",
+ "seed": 7025,
+ "brief": [
+  [
+   "Order",
+   "10 units, electric drive"
+  ],
+  [
+   "Each unit",
+   "1 motors, 4 bolts per motor, kit with 3 bolts"
+  ],
+  [
+   "Delivery",
+   "parts list for the ERP system"
+  ]
+ ],
+ "runs": [
+  {
+   "op": "cad.variant_bom",
+   "why": "parts list",
+   "seconds": 0.0005,
+   "error": null,
+   "input_sha256": "686394012f5af41d9caaec3de54f79e25467d8c7c42d5c02ab858ea7429ab3d0"
+  },
+  {
+   "op": "cad.variant_bom",
+   "why": "one unit",
+   "seconds": 0.0001,
+   "error": null,
+   "input_sha256": "f545eb07f2340eb96525eb29f8a67c968de3974e90309f964a8ed9ccda03d6db"
+  },
+  {
+   "op": "cad.variant_bom",
+   "why": "wrong variant",
+   "seconds": 0.0002,
+   "error": null,
+   "input_sha256": "75df6fcfb36a025ee5274d7fc1f0c8fd922cb7f40bbcf9b1323901aa556b0737"
+  },
+  {
+   "op": "cad.bom_reconcile",
+   "why": "compare lists",
+   "seconds": 0.0001,
+   "error": null,
+   "input_sha256": "4037b81c3f793acccf6c8323bb3de4b463757da4ba00b2d3096f253feb408f3a"
+  },
+  {
+   "op": "cad.bom_reconcile",
+   "why": "compare equal lists",
+   "seconds": 0.0,
+   "error": null,
+   "input_sha256": "69e83246d081be511c6946bb85ff9ff581637ab99e5da6c977bb15fc33ed1371"
+  },
+  {
+   "op": "cad.erp_export",
+   "why": "ERP tables",
+   "seconds": 0.0001,
+   "error": null,
+   "input_sha256": "87dbd394755e2770bc63ea1e87ec2667fba1ccbd997bd3cf5dd00536ae0c118f"
+  },
+  {
+   "op": "cad.where_used",
+   "why": "where used",
+   "seconds": 0.0001,
+   "error": null,
+   "input_sha256": "8e3cc9b4bb61a7abca4a13eb9ba024e9c20e6a3298dc9d87805fb78e1e545a01"
+  }
+ ],
+ "checks": [
+  {
+   "kind": "independent",
+   "name": "Bolts",
+   "value": 70.0,
+   "target": 70.0,
+   "tol": 1e-12,
+   "unit": "",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Engine is not in the electric variant",
+   "text": "yes",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "A wrong variant is found",
+   "text": "2 differences",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Equal lists match",
+   "text": "yes",
+   "ok": true
+  },
+  {
+   "kind": "independent",
+   "name": "Lines in the ERP table",
+   "value": 3.0,
+   "target": 3.0,
+   "tol": 1e-12,
+   "unit": "",
+   "ok": true
+  }
+ ],
+ "changes": [],
+ "results": [
+  [
+   "Motors",
+   10.0,
+   ""
+  ],
+  [
+   "Bolts",
+   70.0,
+   ""
+  ],
+  [
+   "Mass of one unit",
+   60.14,
+   "kg"
+  ]
+ ],
+ "pictures": [
+  {
+   "kind": "bars",
+   "title": "Quantities for the order",
+   "rows": [
+    [
+     "unit",
+     10.0
+    ],
+    [
+     "motor",
+     10.0
+    ],
+    [
+     "bolt",
+     70.0
+    ]
+   ],
+   "xl": "Pieces"
+  }
+ ],
+ "errors": [],
+ "outcome": "MET FIRST TIME",
+ "reference": [
+  {
+   "op": "ai.multifidelity_gp",
+   "ok": true,
+   "fingerprint": "45a4d5b6355d65b02143551a78055f8c88de2dfe868cc1cbbc4df02e504281d4",
+   "same": true
+  },
+  {
+   "op": "science.linear_portfolio",
+   "ok": true,
+   "fingerprint": "43f3051911557a1c00f1878337285e5a3214014bbfeedfdc758ba6273fc86a45",
+   "same": true
+  }
+ ]
+}

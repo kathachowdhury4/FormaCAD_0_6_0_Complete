@@ -1,0 +1,169 @@
+{
+ "number": 11,
+ "product": "cad",
+ "family": "Portal frame",
+ "client": "Umber Engineering 011 (fictional)",
+ "country": "US",
+ "sector": "Machine building",
+ "seed": 7011,
+ "brief": [
+  [
+   "Structure",
+   "Steel portal frame"
+  ],
+  [
+   "Span and height",
+   "6.5 m, 3.75 m"
+  ],
+  [
+   "Roof load",
+   "18 kN/m"
+  ],
+  [
+   "Side load",
+   "6 kN"
+  ],
+  [
+   "Steel",
+   "yield 355 MPa"
+  ],
+  [
+   "Country",
+   "US"
+  ]
+ ],
+ "runs": [
+  {
+   "op": "cad.frame_code_check",
+   "why": "analysis and member design",
+   "seconds": 5.2874,
+   "error": null,
+   "input_sha256": "4a725a34f95eb83fa9c7341105405991202ac510ddad8eba85796ecf5c0624d7"
+  },
+  {
+   "op": "cad.section_library",
+   "why": "section data",
+   "seconds": 0.0008,
+   "error": null,
+   "input_sha256": "828055be660fe2ca4e5c0363f86b72e99f3fcd489a49502100b29375ac9306bf"
+  },
+  {
+   "op": "cad.section_library",
+   "why": "section data",
+   "seconds": 0.0005,
+   "error": null,
+   "input_sha256": "f77b0899b9507a7fc2d342a0cc6b63289d61f56203d4d09d5c0b69f799238d94"
+  },
+  {
+   "op": "cad.frame_detailing",
+   "why": "cut lengths",
+   "seconds": 0.4783,
+   "error": null,
+   "input_sha256": "53948ff1ec16d37a6653505164b584bcca2fff2afecf9dcc1a63c4830709b4c8"
+  }
+ ],
+ "checks": [
+  {
+   "kind": "requirement",
+   "name": "Every member checked and passed",
+   "text": "yes",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Largest utilisation",
+   "value": 0.8319586966036802,
+   "target": 1.0,
+   "rule": "max",
+   "unit": "",
+   "ok": true
+  },
+  {
+   "kind": "independent",
+   "name": "Steel mass from areas",
+   "value": 541.0916159085658,
+   "target": 541.0913155000001,
+   "tol": 0.01,
+   "unit": "kg",
+   "ok": true
+  }
+ ],
+ "changes": [
+  "1 rounds of heavier sections: utilisation 1.16 → 0.83"
+ ],
+ "results": [
+  [
+   "Equation set",
+   "AISC360",
+   ""
+  ],
+  [
+   "Support of the equations",
+   "national",
+   ""
+  ],
+  [
+   "column1",
+   "HEA180",
+   ""
+  ],
+  [
+   "beam",
+   "HEA200",
+   ""
+  ],
+  [
+   "column2",
+   "HEA180",
+   ""
+  ],
+  [
+   "Beam cut length",
+   6500.0,
+   "mm"
+  ]
+ ],
+ "pictures": [
+  {
+   "kind": "outline",
+   "title": "Frame, mm",
+   "paths": [
+    [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      3750
+     ],
+     [
+      6500,
+      3750
+     ],
+     [
+      6500,
+      0
+     ]
+    ]
+   ],
+   "thick": 1
+  }
+ ],
+ "errors": [],
+ "outcome": "MET AFTER CHANGES",
+ "reference": [
+  {
+   "op": "science.tet_refinement",
+   "ok": true,
+   "fingerprint": "7e4ef3a199897edc76d66035db808fe1cba077323ad3ccc05ef6812da6c1df76",
+   "same": true
+  },
+  {
+   "op": "science.sparse_spd",
+   "ok": true,
+   "fingerprint": "ddb8970f28ffdf030724ee3e465271a0064b40a57dabeb3fdea220dbf1c0ca1d",
+   "same": true
+  }
+ ]
+}

@@ -1,0 +1,145 @@
+{
+ "number": 189,
+ "product": "cad",
+ "family": "Compressed panel",
+ "client": "Westbrook Instruments 189 (fictional)",
+ "country": "PT",
+ "sector": "Energy equipment",
+ "seed": 7189,
+ "brief": [
+  [
+   "Part",
+   "Compressed panel"
+  ],
+  [
+   "Size",
+   "400 × 300 mm"
+  ],
+  [
+   "Stress",
+   "20 MPa"
+  ],
+  [
+   "Safety against buckling",
+   "1.5"
+  ]
+ ],
+ "runs": [
+  {
+   "op": "science.plate_buckling",
+   "why": "buckling",
+   "seconds": 0.0001,
+   "error": null,
+   "input_sha256": "11e47c4aa59455146601d4eef8d408a83e1aa0e2e954c78528acc76075879c59"
+  },
+  {
+   "op": "science.plate_buckling",
+   "why": "buckling",
+   "seconds": 0.0001,
+   "error": null,
+   "input_sha256": "2a603378315bcc87c1f6673075de4b7a2d55881f42836c021ce386157adb5b57"
+  },
+  {
+   "op": "science.plate_buckling",
+   "why": "buckling",
+   "seconds": 0.0,
+   "error": null,
+   "input_sha256": "8ff9413cf6f951ef1b8c932ab4d6e38ca8e3fd141df8e601b1e21f3252d867d6"
+  }
+ ],
+ "checks": [
+  {
+   "kind": "independent",
+   "name": "Critical stress",
+   "value": 48.81689419658794,
+   "target": 48.81689419658791,
+   "tol": 1e-06,
+   "unit": "MPa",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Safety against buckling",
+   "value": 2.440844709829397,
+   "target": 1.5,
+   "rule": "min",
+   "unit": "",
+   "ok": true
+  }
+ ],
+ "changes": [
+  "Safety 0.61 with 2 mm: 3 mm",
+  "Safety 1.37 with 3 mm: 4 mm"
+ ],
+ "results": [
+  [
+   "Thickness",
+   4,
+   "mm"
+  ],
+  [
+   "Critical stress",
+   48.816894,
+   "MPa"
+  ],
+  [
+   "Half waves",
+   "[1, 1]",
+   ""
+  ]
+ ],
+ "pictures": [
+  {
+   "kind": "series",
+   "title": "Critical stress against thickness",
+   "x": [
+    1.6,
+    2.0,
+    2.4000000000000004,
+    2.8000000000000003,
+    3.2,
+    3.6,
+    4.0,
+    4.4,
+    4.800000000000001,
+    5.2,
+    5.6,
+    6.0,
+    6.4
+   ],
+   "y": [
+    7.810703071454067,
+    12.20422354914698,
+    17.574081910771653,
+    23.920278156328077,
+    31.242812285816267,
+    39.54168429923621,
+    48.81689419658792,
+    59.06844197787138,
+    70.29632764308661,
+    82.50055119223356,
+    95.68111262531227,
+    109.8380119423228,
+    124.97124914326507
+   ],
+   "xl": "Thickness, mm",
+   "yl": "Critical stress, MPa"
+  }
+ ],
+ "errors": [],
+ "outcome": "MET AFTER CHANGES",
+ "reference": [
+  {
+   "op": "quality.iso_fit_limits",
+   "ok": true,
+   "fingerprint": "1b45c236dffed24d31bd6f6506e9150aef85fb7389de5d130f246840ca4c677a",
+   "same": true
+  },
+  {
+   "op": "ai.governed_model",
+   "ok": true,
+   "fingerprint": "a1373924f02aa7ecd8aee4527991ab86d7c21c24bc08a22f0e4957d6b311b78a",
+   "same": true
+  }
+ ]
+}

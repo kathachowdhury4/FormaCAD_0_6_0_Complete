@@ -1,0 +1,187 @@
+{
+ "number": 239,
+ "product": "cad",
+ "family": "Steel column",
+ "client": "Aster Instruments 239 (fictional)",
+ "country": "PT",
+ "sector": "Marine equipment",
+ "seed": 7239,
+ "brief": [
+  [
+   "Part",
+   "Steel column, HEB"
+  ],
+  [
+   "Length",
+   "3.5 m, pinned"
+  ],
+  [
+   "Load",
+   "1500 kN"
+  ],
+  [
+   "Steel",
+   "yield 250 MPa"
+  ],
+  [
+   "Country",
+   "PT"
+  ]
+ ],
+ "runs": [
+  {
+   "op": "cad.section_library",
+   "why": "candidates",
+   "seconds": 0.0007,
+   "error": null,
+   "input_sha256": "f77b0899b9507a7fc2d342a0cc6b63289d61f56203d4d09d5c0b69f799238d94"
+  },
+  {
+   "op": "cad.steel_member_code_check",
+   "why": "member check",
+   "seconds": 2.4128,
+   "error": null,
+   "input_sha256": "688bd3bb2e5092817e02916df615575c7567e27b6c47c0d4160de64976ee3752"
+  },
+  {
+   "op": "cad.steel_member_code_check",
+   "why": "member check",
+   "seconds": 1.7536,
+   "error": null,
+   "input_sha256": "dcc90936228d35b9d574c66226a4f94334ffc1990ef9e431b50577287380758f"
+  }
+ ],
+ "checks": [
+  {
+   "kind": "independent",
+   "name": "Weak-axis strength, EC3 formula",
+   "value": 2353.768205476269,
+   "target": 2353.7618776495337,
+   "tol": 0.02,
+   "unit": "kN",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Utilisation",
+   "value": 0.6372760055599804,
+   "target": 1.0,
+   "rule": "max",
+   "unit": "",
+   "ok": true
+  }
+ ],
+ "changes": [
+  "HEB100 utilisation 7.45: use HEB260"
+ ],
+ "results": [
+  [
+   "Section",
+   "HEB260",
+   ""
+  ],
+  [
+   "Equation set",
+   "EC3",
+   ""
+  ],
+  [
+   "Support of the equations",
+   "national",
+   ""
+  ],
+  [
+   "Weak-axis strength",
+   2353.768205,
+   "kN"
+  ],
+  [
+   "Slenderness",
+   53.163914,
+   ""
+  ],
+  [
+   "Still to confirm",
+   "national annex values",
+   ""
+  ]
+ ],
+ "pictures": [
+  {
+   "kind": "outline",
+   "title": "HEB260, mm",
+   "paths": [
+    [
+     [
+      0,
+      0
+     ],
+     [
+      260.0,
+      0
+     ],
+     [
+      260.0,
+      17.5
+     ],
+     [
+      135.0,
+      17.5
+     ],
+     [
+      135.0,
+      242.5
+     ],
+     [
+      260.0,
+      242.5
+     ],
+     [
+      260.0,
+      260.0
+     ],
+     [
+      0,
+      260.0
+     ],
+     [
+      0,
+      242.5
+     ],
+     [
+      125.0,
+      242.5
+     ],
+     [
+      125.0,
+      17.5
+     ],
+     [
+      0,
+      17.5
+     ],
+     [
+      0,
+      0
+     ]
+    ]
+   ]
+  }
+ ],
+ "errors": [],
+ "outcome": "MET AFTER CHANGES",
+ "reference": [
+  {
+   "op": "science.elliptic_rectangle",
+   "ok": true,
+   "fingerprint": "e8df018d19d70d8d3d876a956a977f817c38e5ae425fc568e9d7030cd8b95c21",
+   "same": true
+  },
+  {
+   "op": "science.darcy_series",
+   "ok": true,
+   "fingerprint": "3b60cfaa1cc535b73373cf781c228c0bda9049416441553c27d335953f0f1aae",
+   "same": true
+  }
+ ]
+}

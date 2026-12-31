@@ -1,0 +1,291 @@
+{
+ "number": 98,
+ "product": "cad",
+ "family": "Cut list",
+ "client": "Harbour Automation 098 (fictional)",
+ "country": "ZA",
+ "sector": "Machine building",
+ "seed": 7098,
+ "brief": [
+  [
+   "Order",
+   "Cut list for a steel frame"
+  ],
+  [
+   "Section",
+   "HEA200"
+  ],
+  [
+   "Pieces",
+   "9 in 3 lengths"
+  ],
+  [
+   "Stock length",
+   "6000 mm"
+  ]
+ ],
+ "runs": [
+  {
+   "op": "cad.cut_stock",
+   "why": "cut plan",
+   "seconds": 0.0002,
+   "error": null,
+   "input_sha256": "4b40cd8a2e3998fbb62a720ad4a0a9a5d91f39cfa0587a1f881901f7231e4cc2"
+  }
+ ],
+ "checks": [
+  {
+   "kind": "independent",
+   "name": "Every piece is cut once",
+   "value": 9.0,
+   "target": 9.0,
+   "tol": 1e-12,
+   "unit": "",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Longest filled bar",
+   "value": 5906.0,
+   "target": 6000.0,
+   "rule": "max",
+   "unit": "mm",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Bars at least total length / stock length",
+   "value": 4.0,
+   "target": 4.0,
+   "rule": "min",
+   "unit": "",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Plan proved shortest or bound reported",
+   "text": "shortest",
+   "ok": true
+  }
+ ],
+ "changes": [],
+ "results": [
+  [
+   "Stock bars",
+   4,
+   ""
+  ],
+  [
+   "Lower bound",
+   4,
+   ""
+  ],
+  [
+   "Waste",
+   21.25,
+   "%"
+  ]
+ ],
+ "pictures": [
+  {
+   "kind": "outline",
+   "title": "Stock bars and cuts, mm",
+   "paths": [
+    [
+     [
+      0,
+      0
+     ],
+     [
+      6000,
+      0
+     ],
+     [
+      6000,
+      300
+     ],
+     [
+      0,
+      300
+     ],
+     [
+      0,
+      0
+     ]
+    ],
+    [
+     [
+      2400,
+      0
+     ],
+     [
+      2400,
+      300
+     ]
+    ],
+    [
+     [
+      4800,
+      0
+     ],
+     [
+      4800,
+      300
+     ]
+    ],
+    [
+     [
+      5900,
+      0
+     ],
+     [
+      5900,
+      300
+     ]
+    ],
+    [
+     [
+      0,
+      -450
+     ],
+     [
+      6000,
+      -450
+     ],
+     [
+      6000,
+      -150
+     ],
+     [
+      0,
+      -150
+     ],
+     [
+      0,
+      -450
+     ]
+    ],
+    [
+     [
+      2400,
+      -450
+     ],
+     [
+      2400,
+      -150
+     ]
+    ],
+    [
+     [
+      4800,
+      -450
+     ],
+     [
+      4800,
+      -150
+     ]
+    ],
+    [
+     [
+      5900,
+      -450
+     ],
+     [
+      5900,
+      -150
+     ]
+    ],
+    [
+     [
+      0,
+      -900
+     ],
+     [
+      6000,
+      -900
+     ],
+     [
+      6000,
+      -600
+     ],
+     [
+      0,
+      -600
+     ],
+     [
+      0,
+      -900
+     ]
+    ],
+    [
+     [
+      2400,
+      -900
+     ],
+     [
+      2400,
+      -600
+     ]
+    ],
+    [
+     [
+      4750,
+      -900
+     ],
+     [
+      4750,
+      -600
+     ]
+    ],
+    [
+     [
+      0,
+      -1350
+     ],
+     [
+      6000,
+      -1350
+     ],
+     [
+      6000,
+      -1050
+     ],
+     [
+      0,
+      -1050
+     ],
+     [
+      0,
+      -1350
+     ]
+    ],
+    [
+     [
+      2350,
+      -1350
+     ],
+     [
+      2350,
+      -1050
+     ]
+    ]
+   ]
+  }
+ ],
+ "errors": [],
+ "outcome": "MET FIRST TIME",
+ "reference": [
+  {
+   "op": "cad.assembly_repeat",
+   "ok": true,
+   "fingerprint": "ce7744f415da69be76a113a22ed96066765a68a4815d95b025c5803d82d44eae",
+   "same": null
+  },
+  {
+   "op": "cad.part_scene",
+   "ok": true,
+   "fingerprint": "903d0c65da4f37136c42b17f4ab7ef640d91727249dfcafbd2d61e2b2a4eddc3",
+   "same": null
+  }
+ ]
+}

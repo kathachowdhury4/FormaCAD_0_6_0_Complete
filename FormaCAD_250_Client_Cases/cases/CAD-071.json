@@ -1,0 +1,193 @@
+{
+ "number": 71,
+ "product": "cad",
+ "family": "Fillet weld",
+ "client": "Riverton Automation 071 (fictional)",
+ "country": "TW",
+ "sector": "Process plant",
+ "seed": 7071,
+ "brief": [
+  [
+   "Joint",
+   "Double fillet weld"
+  ],
+  [
+   "Length",
+   "150 mm"
+  ],
+  [
+   "Forces",
+   "80 along, 30 across, 60 normal, kN"
+  ],
+  [
+   "Ultimate strength",
+   "410 MPa"
+  ]
+ ],
+ "runs": [
+  {
+   "op": "cad.weld_size",
+   "why": "weld size",
+   "seconds": 0.0002,
+   "error": null,
+   "input_sha256": "5dfda36188fc16b6b5e8d2daedc1e6e4cff9bb54653ce2d48beda97de00de644"
+  }
+ ],
+ "checks": [
+  {
+   "kind": "independent",
+   "name": "Stress ratio, directional method",
+   "value": 0.44276160629398487,
+   "target": 0.44276160629398487,
+   "tol": 0.02,
+   "unit": "",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Utilisation",
+   "value": 0.44276160629398487,
+   "target": 1.0,
+   "rule": "max",
+   "unit": "",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Throat at least 3 mm",
+   "value": 3.0,
+   "target": 3.0,
+   "rule": "min",
+   "unit": "mm",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Weld can be made",
+   "text": "yes",
+   "ok": true
+  }
+ ],
+ "changes": [],
+ "results": [
+  [
+   "Throat",
+   3.0,
+   "mm"
+  ],
+  [
+   "Leg",
+   4.242641,
+   "mm"
+  ],
+  [
+   "Length",
+   150,
+   "mm"
+  ]
+ ],
+ "pictures": [
+  {
+   "kind": "outline",
+   "title": "Joint section, mm",
+   "paths": [
+    [
+     [
+      -30,
+      -15
+     ],
+     [
+      30,
+      -15
+     ],
+     [
+      30,
+      0
+     ],
+     [
+      -30,
+      0
+     ],
+     [
+      -30,
+      -15
+     ]
+    ],
+    [
+     [
+      -7.5,
+      0
+     ],
+     [
+      7.5,
+      0
+     ],
+     [
+      7.5,
+      50
+     ],
+     [
+      -7.5,
+      50
+     ],
+     [
+      -7.5,
+      0
+     ]
+    ],
+    [
+     [
+      7.5,
+      0
+     ],
+     [
+      11.742640687119286,
+      0
+     ],
+     [
+      7.5,
+      4.242640687119286
+     ],
+     [
+      7.5,
+      0
+     ]
+    ],
+    [
+     [
+      -7.5,
+      0
+     ],
+     [
+      -11.742640687119286,
+      0
+     ],
+     [
+      -7.5,
+      4.242640687119286
+     ],
+     [
+      -7.5,
+      0
+     ]
+    ]
+   ]
+  }
+ ],
+ "errors": [],
+ "outcome": "MET FIRST TIME",
+ "reference": [
+  {
+   "op": "cad.section_library",
+   "ok": true,
+   "fingerprint": "f029c9cf1f71dc976997a7cd2a7eb6129b696cfa1d834a70123740c152ede826",
+   "same": true
+  },
+  {
+   "op": "cad.frame_detailing",
+   "ok": true,
+   "fingerprint": "8f7f100a392eb37ba3992b953a08f51aca62416efc9ae4d6b5bd7d75564ec6e5",
+   "same": true
+  }
+ ]
+}

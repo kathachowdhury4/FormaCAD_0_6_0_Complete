@@ -1,0 +1,153 @@
+{
+ "number": 21,
+ "product": "cad",
+ "family": "Compressed panel",
+ "client": "Pinnacle Systems 021 (fictional)",
+ "country": "AE",
+ "sector": "Machine building",
+ "seed": 7021,
+ "brief": [
+  [
+   "Part",
+   "Compressed panel"
+  ],
+  [
+   "Size",
+   "800 × 500 mm"
+  ],
+  [
+   "Stress",
+   "20 MPa"
+  ],
+  [
+   "Safety against buckling",
+   "1.5"
+  ]
+ ],
+ "runs": [
+  {
+   "op": "science.plate_buckling",
+   "why": "buckling",
+   "seconds": 0.0002,
+   "error": null,
+   "input_sha256": "55a148b9cfbcb97e9ada2897b0d4654895c85f57bb28fce2c26106dc7eba9ce1"
+  },
+  {
+   "op": "science.plate_buckling",
+   "why": "buckling",
+   "seconds": 0.0001,
+   "error": null,
+   "input_sha256": "7523aec9b7639a62299aa55a7f289ce265a912fa17cb210473747afaea91f25e"
+  },
+  {
+   "op": "science.plate_buckling",
+   "why": "buckling",
+   "seconds": 0.0,
+   "error": null,
+   "input_sha256": "e6c8ff37cd65909d3b09afccfc4b009c747b075980acd35355989a4f47e44e0e"
+  },
+  {
+   "op": "science.plate_buckling",
+   "why": "buckling",
+   "seconds": 0.0,
+   "error": null,
+   "input_sha256": "2d6cc5fc8bf4e64160888ebfa09a76205639e052f16e1d856a35a5ee679e9b31"
+  }
+ ],
+ "checks": [
+  {
+   "kind": "independent",
+   "name": "Critical stress",
+   "value": 38.28647307284125,
+   "target": 38.28647307284125,
+   "tol": 1e-06,
+   "unit": "MPa",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Safety against buckling",
+   "value": 1.9143236536420625,
+   "target": 1.5,
+   "rule": "min",
+   "unit": "",
+   "ok": true
+  }
+ ],
+ "changes": [
+  "Safety 0.48 with 3 mm: 4 mm",
+  "Safety 0.85 with 4 mm: 5 mm",
+  "Safety 1.33 with 5 mm: 6 mm"
+ ],
+ "results": [
+  [
+   "Thickness",
+   6,
+   "mm"
+  ],
+  [
+   "Critical stress",
+   38.286473,
+   "MPa"
+  ],
+  [
+   "Half waves",
+   "[2, 1]",
+   ""
+  ]
+ ],
+ "pictures": [
+  {
+   "kind": "series",
+   "title": "Critical stress against thickness",
+   "x": [
+    2.4000000000000004,
+    3.0,
+    3.6000000000000005,
+    4.2,
+    4.800000000000001,
+    5.4,
+    6.0,
+    6.6000000000000005,
+    7.200000000000001,
+    7.800000000000001,
+    8.399999999999999,
+    9.0,
+    9.600000000000001
+   ],
+   "y": [
+    6.1258356916546015,
+    9.571618268210312,
+    13.783130306222855,
+    18.76037180569222,
+    24.503342766618406,
+    31.012043189001414,
+    38.28647307284125,
+    46.326632418137926,
+    55.13252122489142,
+    64.70413949310172,
+    75.04148722276881,
+    86.14456441389281,
+    98.01337106647362
+   ],
+   "xl": "Thickness, mm",
+   "yl": "Critical stress, MPa"
+  }
+ ],
+ "errors": [],
+ "outcome": "MET AFTER CHANGES",
+ "reference": [
+  {
+   "op": "cad.linked_assembly",
+   "ok": true,
+   "fingerprint": "54eb154a4fda0aab4f9e2490d6d33976e68fd0d54db310163517f78a77011280",
+   "same": true
+  },
+  {
+   "op": "cad.reference_pattern",
+   "ok": true,
+   "fingerprint": "f5f3aaec972b3577b7ec6b6ac6b3fb3536447d5ac9238235a6acb70ce248a75c",
+   "same": true
+  }
+ ]
+}

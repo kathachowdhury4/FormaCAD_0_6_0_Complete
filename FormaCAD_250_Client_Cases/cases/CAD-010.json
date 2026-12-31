@@ -1,0 +1,212 @@
+{
+ "number": 10,
+ "product": "cad",
+ "family": "Sheet metal tray",
+ "client": "Northway Engineering 010 (fictional)",
+ "country": "KR",
+ "sector": "Farm machinery",
+ "seed": 7010,
+ "brief": [
+  [
+   "Part",
+   "Sheet metal tray"
+  ],
+  [
+   "Base",
+   "90 × 150 mm"
+  ],
+  [
+   "Walls",
+   "32 mm"
+  ],
+  [
+   "Sheet",
+   "1.5 mm"
+  ]
+ ],
+ "runs": [
+  {
+   "op": "cad.sheet_network",
+   "why": "unfold",
+   "seconds": 0.0041,
+   "error": null,
+   "input_sha256": "aa5f5435e28083ce1f271d02ec3067a6c977abc1c0fa7786cbfd2eb9e02a846c"
+  },
+  {
+   "op": "cad.bend_sequence",
+   "why": "bend order",
+   "seconds": 0.0401,
+   "error": null,
+   "input_sha256": "aa5f5435e28083ce1f271d02ec3067a6c977abc1c0fa7786cbfd2eb9e02a846c"
+  }
+ ],
+ "checks": [
+  {
+   "kind": "requirement",
+   "name": "Flat part without overlap",
+   "text": "yes",
+   "ok": true
+  },
+  {
+   "kind": "independent",
+   "name": "Same allowance in both directions",
+   "value": 4.178318229274424,
+   "target": 4.178318229274424,
+   "tol": 1e-06,
+   "unit": "mm",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Allowance above the inner arc",
+   "value": 4.178318229274424,
+   "target": 3.141592653589793,
+   "rule": "min",
+   "unit": "mm",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Allowance below the centre arc",
+   "value": 4.178318229274424,
+   "target": 4.319689899685965,
+   "rule": "max",
+   "unit": "mm",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "A bend order without tool contact exists",
+   "text": "a → b → c → d",
+   "ok": true
+  }
+ ],
+ "changes": [],
+ "results": [
+  [
+   "Blank",
+   "162.4 × 222.4",
+   "mm"
+  ],
+  [
+   "Allowance",
+   4.178318,
+   "mm"
+  ],
+  [
+   "Part flips",
+   0,
+   ""
+  ]
+ ],
+ "pictures": [
+  {
+   "kind": "outline",
+   "title": "Flat pattern, mm",
+   "paths": [
+    [
+     [
+      0.0,
+      -4.178318229274425
+     ],
+     [
+      0.0,
+      0.0
+     ],
+     [
+      -4.178318229274425,
+      0.0
+     ],
+     [
+      -36.178318229274424,
+      0.0
+     ],
+     [
+      -36.178318229274424,
+      150.0
+     ],
+     [
+      -4.178318229274425,
+      150.0
+     ],
+     [
+      0.0,
+      150.0
+     ],
+     [
+      0.0,
+      154.17831822927442
+     ],
+     [
+      0.0,
+      186.17831822927442
+     ],
+     [
+      90.0,
+      186.17831822927442
+     ],
+     [
+      90.0,
+      154.17831822927442
+     ],
+     [
+      90.0,
+      150.0
+     ],
+     [
+      94.17831822927442,
+      150.0
+     ],
+     [
+      126.17831822927442,
+      150.0
+     ],
+     [
+      126.17831822927442,
+      0.0
+     ],
+     [
+      94.17831822927442,
+      0.0
+     ],
+     [
+      90.0,
+      0.0
+     ],
+     [
+      90.0,
+      -4.178318229274425
+     ],
+     [
+      90.0,
+      -36.178318229274424
+     ],
+     [
+      0.0,
+      -36.178318229274424
+     ],
+     [
+      0.0,
+      -4.178318229274425
+     ]
+    ]
+   ]
+  }
+ ],
+ "errors": [],
+ "outcome": "MET FIRST TIME",
+ "reference": [
+  {
+   "op": "science.friction_contact_equilibrium",
+   "ok": true,
+   "fingerprint": "011bfd8c4c64d242db4f137e6b00dc1f9d9d3a4287019e7494949d4fab6afc77",
+   "same": true
+  },
+  {
+   "op": "science.mixed_structure",
+   "ok": true,
+   "fingerprint": "7bc24d3d79c44a0912d1ee07d9039a8b823f368ca4c954abf8f0e1fe536ed99e",
+   "same": true
+  }
+ ]
+}

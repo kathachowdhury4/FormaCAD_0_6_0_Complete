@@ -1,0 +1,128 @@
+{
+ "number": 217,
+ "product": "cad",
+ "family": "Compressed panel",
+ "client": "Tamarind Mobility 217 (fictional)",
+ "country": "KR",
+ "sector": "Rail vehicles",
+ "seed": 7217,
+ "brief": [
+  [
+   "Part",
+   "Compressed panel"
+  ],
+  [
+   "Size",
+   "1200 × 300 mm"
+  ],
+  [
+   "Stress",
+   "40 MPa"
+  ],
+  [
+   "Safety against buckling",
+   "1.5"
+  ]
+ ],
+ "runs": [
+  {
+   "op": "science.plate_buckling",
+   "why": "buckling",
+   "seconds": 0.0001,
+   "error": null,
+   "input_sha256": "e69f0be43017e29e141b2753288f972c71439cb5ca80a0b6d582cdd7dc9dc074"
+  }
+ ],
+ "checks": [
+  {
+   "kind": "independent",
+   "name": "Critical stress",
+   "value": 72.30479414717477,
+   "target": 72.30479414717479,
+   "tol": 1e-06,
+   "unit": "MPa",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Safety against buckling",
+   "value": 1.8076198536793693,
+   "target": 1.5,
+   "rule": "min",
+   "unit": "",
+   "ok": true
+  }
+ ],
+ "changes": [],
+ "results": [
+  [
+   "Thickness",
+   3,
+   "mm"
+  ],
+  [
+   "Critical stress",
+   72.304794,
+   "MPa"
+  ],
+  [
+   "Half waves",
+   "[4, 1]",
+   ""
+  ]
+ ],
+ "pictures": [
+  {
+   "kind": "series",
+   "title": "Critical stress against thickness",
+   "x": [
+    1.2000000000000002,
+    1.5,
+    1.8000000000000003,
+    2.1,
+    2.4000000000000004,
+    2.7,
+    3.0,
+    3.3000000000000003,
+    3.6000000000000005,
+    3.9000000000000004,
+    4.199999999999999,
+    4.5,
+    4.800000000000001
+   ],
+   "y": [
+    11.568767063547968,
+    18.076198536793697,
+    26.02972589298293,
+    35.42934913211565,
+    46.27506825419187,
+    58.566883259211586,
+    72.30479414717479,
+    87.48880091808151,
+    104.11890357193172,
+    122.19510210872541,
+    141.7173965284625,
+    162.68578683114325,
+    185.1002730167675
+   ],
+   "xl": "Thickness, mm",
+   "yl": "Critical stress, MPa"
+  }
+ ],
+ "errors": [],
+ "outcome": "MET FIRST TIME",
+ "reference": [
+  {
+   "op": "cad.scan_chart",
+   "ok": true,
+   "fingerprint": "b59efc75856ab77dfbac2381c393d477af38942cf5cafb124f8a31c8e90fe62e",
+   "same": true
+  },
+  {
+   "op": "science.nonlinear_plate",
+   "ok": true,
+   "fingerprint": "1c8a7e2bbc2d70063e73df11c0b717f459f274027b0845ef2cb29c6036d129c0",
+   "same": true
+  }
+ ]
+}

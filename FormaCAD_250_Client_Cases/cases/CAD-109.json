@@ -1,0 +1,167 @@
+{
+ "number": 109,
+ "product": "cad",
+ "family": "Parts list and ERP",
+ "client": "Juniper Mobility 109 (fictional)",
+ "country": "MX",
+ "sector": "Steel construction",
+ "seed": 7109,
+ "brief": [
+  [
+   "Order",
+   "5 units, electric drive"
+  ],
+  [
+   "Each unit",
+   "3 motors, 4 bolts per motor, kit with 5 bolts"
+  ],
+  [
+   "Delivery",
+   "parts list for the ERP system"
+  ]
+ ],
+ "runs": [
+  {
+   "op": "cad.variant_bom",
+   "why": "parts list",
+   "seconds": 0.0002,
+   "error": null,
+   "input_sha256": "ee9085bfa7cbd02456b068c3195e8a2a8805680bf014ff54666bd0f92cae3869"
+  },
+  {
+   "op": "cad.variant_bom",
+   "why": "one unit",
+   "seconds": 0.0002,
+   "error": null,
+   "input_sha256": "9a4362ae8026c46936b6260c295b0d74a07fdf50db2545ca1710274b4743b922"
+  },
+  {
+   "op": "cad.variant_bom",
+   "why": "wrong variant",
+   "seconds": 0.0001,
+   "error": null,
+   "input_sha256": "05ab807543afa790ea2be39d2bcbad98d2fe09739ae86c151abb0b4f98352efe"
+  },
+  {
+   "op": "cad.bom_reconcile",
+   "why": "compare lists",
+   "seconds": 0.0001,
+   "error": null,
+   "input_sha256": "4b8ec97a87db82ed3df7a2be28f80d21e4b2e1ca1dab0ae12ec1b11ff46f586d"
+  },
+  {
+   "op": "cad.bom_reconcile",
+   "why": "compare equal lists",
+   "seconds": 0.0,
+   "error": null,
+   "input_sha256": "9a2c6fb4609a2c9014ad658246c6615e1d4da531555c102b5ac0c497f987edbe"
+  },
+  {
+   "op": "cad.erp_export",
+   "why": "ERP tables",
+   "seconds": 0.0001,
+   "error": null,
+   "input_sha256": "00d7792b8bc4903662c0eadd7c5533a722647706a1a12ee44c05c1a6f50ca9b9"
+  },
+  {
+   "op": "cad.where_used",
+   "why": "where used",
+   "seconds": 0.0,
+   "error": null,
+   "input_sha256": "b12ec192a1ff6b673179b81b170e42aca59543e224028a3456985fff1c404ffb"
+  }
+ ],
+ "checks": [
+  {
+   "kind": "independent",
+   "name": "Bolts",
+   "value": 85.0,
+   "target": 85.0,
+   "tol": 1e-12,
+   "unit": "",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Engine is not in the electric variant",
+   "text": "yes",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "A wrong variant is found",
+   "text": "2 differences",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Equal lists match",
+   "text": "yes",
+   "ok": true
+  },
+  {
+   "kind": "independent",
+   "name": "Lines in the ERP table",
+   "value": 3.0,
+   "target": 3.0,
+   "tol": 1e-12,
+   "unit": "",
+   "ok": true
+  }
+ ],
+ "changes": [],
+ "results": [
+  [
+   "Motors",
+   15.0,
+   ""
+  ],
+  [
+   "Bolts",
+   85.0,
+   ""
+  ],
+  [
+   "Mass of one unit",
+   75.34,
+   "kg"
+  ]
+ ],
+ "pictures": [
+  {
+   "kind": "bars",
+   "title": "Quantities for the order",
+   "rows": [
+    [
+     "unit",
+     5.0
+    ],
+    [
+     "motor",
+     15.0
+    ],
+    [
+     "bolt",
+     85.0
+    ]
+   ],
+   "xl": "Pieces"
+  }
+ ],
+ "errors": [],
+ "outcome": "MET FIRST TIME",
+ "reference": [
+  {
+   "op": "science.plastic_tetrahedra",
+   "ok": true,
+   "fingerprint": "96a3430cc13333e196b381dd16456a4405cea53bb49004eb0f2aa6b5dad40409",
+   "same": true
+  },
+  {
+   "op": "science.shell_hinges",
+   "ok": true,
+   "fingerprint": "9e8f12c814b4fb622747eba0ecd117c009f4dd785511a5dbcb0ab540ec817120",
+   "same": true
+  }
+ ]
+}

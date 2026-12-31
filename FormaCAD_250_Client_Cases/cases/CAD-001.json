@@ -1,0 +1,195 @@
+{
+ "number": 1,
+ "product": "cad",
+ "family": "Stored model",
+ "client": "Aster Machines 001 (fictional)",
+ "country": "US",
+ "sector": "Machine building",
+ "seed": 7001,
+ "brief": [
+  [
+   "Part",
+   "Tapered drive shaft"
+  ],
+  [
+   "Torque",
+   "1400 N m"
+  ],
+  [
+   "Length and radii",
+   "1.8 m, 25 to 60 mm"
+  ],
+  [
+   "Temperature rise",
+   "120 K"
+  ],
+  [
+   "Measured value",
+   "0.01189 rad"
+  ],
+  [
+   "Permission for the upgrade",
+   "yes"
+  ]
+ ],
+ "runs": [
+  {
+   "op": "models.principles",
+   "why": "which science is needed",
+   "seconds": 0.0002,
+   "error": null,
+   "input_sha256": "f3fc568911b49a14c99827334b0928fab8aa7a4ca3716f2ef8bcd7229abc0e46"
+  },
+  {
+   "op": "models.search",
+   "why": "find the model",
+   "seconds": 0.0685,
+   "error": null,
+   "input_sha256": "bb3a8df174af327848d37e94620a4691a09d8809c5c12d73cd1e44209fce6044"
+  },
+  {
+   "op": "models.describe",
+   "why": "equation and tested range",
+   "seconds": 0.004,
+   "error": null,
+   "input_sha256": "240c7a6d56a38e2fcd5ab5c9aa0489144b0c887e6a58557bcd3973e75a6f8aed"
+  },
+  {
+   "op": "models.run",
+   "why": "core, then upgrade",
+   "seconds": 0.3759,
+   "error": null,
+   "input_sha256": "2257f5773cbb78e0d77fca815eca8ad4986b64894208f644b9a884adcf78aec7"
+  },
+  {
+   "op": "models.run",
+   "why": "wrong request, must be refused",
+   "seconds": 0.3312,
+   "error": null,
+   "refused": "Solver rejected request: InputError: Invalid T: expected 10..5000.0"
+  }
+ ],
+ "checks": [
+  {
+   "kind": "requirement",
+   "name": "Guide names the needed steps and gives reasons",
+   "text": "yes",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "All client values belong to the model",
+   "text": "yes",
+   "ok": true
+  },
+  {
+   "kind": "independent",
+   "name": "Twist angle, core",
+   "value": 0.01133894246424278,
+   "target": 0.011338905501169253,
+   "tol": 0.002,
+   "unit": "rad",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Core against its own reference",
+   "value": 3.2598449225777474e-06,
+   "target": 0.002,
+   "rule": "max",
+   "unit": "",
+   "ok": true
+  },
+  {
+   "kind": "independent",
+   "name": "Twist angle, with the added effect",
+   "value": 0.011910653848994516,
+   "target": 0.011910615022236615,
+   "tol": 0.005,
+   "unit": "rad",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Upgrade used only if it is closer to the measurement",
+   "text": "yes",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Value outside the tested range is refused",
+   "text": "refused",
+   "ok": true
+  }
+ ],
+ "changes": [],
+ "results": [
+  [
+   "Twist angle",
+   0.011911,
+   "rad"
+  ],
+  [
+   "Chosen model",
+   "upgraded",
+   ""
+  ],
+  [
+   "Core value",
+   0.011339,
+   "rad"
+  ],
+  [
+   "Upgraded value",
+   0.011911,
+   "rad"
+  ],
+  [
+   "Measured",
+   0.011892,
+   "rad"
+  ],
+  [
+   "Reason",
+   "distance from the measured value: 1.83e-05 instead of 0.000553",
+   ""
+  ]
+ ],
+ "pictures": [
+  {
+   "kind": "bars",
+   "title": "Twist angle by source",
+   "rows": [
+    [
+     "Core model",
+     0.01133894246424278
+    ],
+    [
+     "With added effect",
+     0.011910653848994516
+    ],
+    [
+     "Measured",
+     0.011892389631471595
+    ]
+   ],
+   "xl": "rad"
+  }
+ ],
+ "errors": [],
+ "outcome": "MET FIRST TIME",
+ "reference": [
+  {
+   "op": "cad.harmonic_disk_uv",
+   "ok": true,
+   "fingerprint": "927769dc250a7ca92f2f60fd7d04e84aa81e93fd3fe338282cfcc84c832f7d0a",
+   "same": true
+  },
+  {
+   "op": "cad.point_plane_icp",
+   "ok": true,
+   "fingerprint": "763dc9a135a027092829965634ae8e565e0656bddaa477553f115be9a155bddb",
+   "same": true
+  }
+ ]
+}

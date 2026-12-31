@@ -1,0 +1,213 @@
+{
+ "number": 101,
+ "product": "cad",
+ "family": "Crank and rocker",
+ "client": "Delmar Systems 101 (fictional)",
+ "country": "UK",
+ "sector": "Rail vehicles",
+ "seed": 7101,
+ "brief": [
+  [
+   "Mechanism",
+   "Crank and rocker"
+  ],
+  [
+   "Lengths",
+   "100, 35, 85, 90 mm"
+  ],
+  [
+   "Motion",
+   "full turn of the crank"
+  ],
+  [
+   "Transmission angle",
+   "at least 40 degrees"
+  ]
+ ],
+ "runs": [
+  {
+   "op": "cad.four_bar",
+   "why": "positions",
+   "seconds": 0.0004,
+   "error": null,
+   "input_sha256": "d851125f219d7d2f12e03156d5380da8d88a2818456314312e1e8deae6cf2aec"
+  }
+ ],
+ "checks": [
+  {
+   "kind": "requirement",
+   "name": "Closed in every position",
+   "text": "yes",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Grashof condition",
+   "text": "yes",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Transmission angle",
+   "value": 43.49035834703276,
+   "target": 40.0,
+   "rule": "min",
+   "unit": "degrees",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Largest length error of coupler and rocker",
+   "value": 2.842170943040401e-14,
+   "target": 1e-06,
+   "rule": "max",
+   "unit": "mm",
+   "ok": true
+  }
+ ],
+ "changes": [],
+ "results": [
+  [
+   "Crank",
+   35,
+   "mm"
+  ],
+  [
+   "Rocker swing",
+   47.288003,
+   "degrees"
+  ]
+ ],
+ "pictures": [
+  {
+   "kind": "outline",
+   "title": "Positions, mm",
+   "paths": [
+    [
+     [
+      0,
+      0
+     ],
+     [
+      35.0,
+      0.0
+     ],
+     [
+      60.769230769230774,
+      80.99967126823498
+     ],
+     [
+      100.0,
+      0
+     ]
+    ],
+    [
+     [
+      0,
+      0
+     ],
+     [
+      17.500000000000004,
+      30.31088913245535
+     ],
+     [
+      80.12920360091876,
+      87.77899207934813
+     ],
+     [
+      100.0,
+      0
+     ]
+    ],
+    [
+     [
+      0,
+      0
+     ],
+     [
+      -17.499999999999993,
+      30.310889132455355
+     ],
+     [
+      53.494053236833786,
+      77.05320834112976
+     ],
+     [
+      100.0,
+      0
+     ]
+    ],
+    [
+     [
+      0,
+      0
+     ],
+     [
+      -35.0,
+      4.2862637970157365e-15
+     ],
+     [
+      29.259259259259252,
+      55.63944283915237
+     ],
+     [
+      100.0,
+      0
+     ]
+    ],
+    [
+     [
+      0,
+      0
+     ],
+     [
+      -17.500000000000014,
+      -30.310889132455344
+     ],
+     [
+      22.02377358829356,
+      44.94116280861339
+     ],
+     [
+      100.0,
+      0
+     ]
+    ],
+    [
+     [
+      0,
+      0
+     ],
+     [
+      17.500000000000004,
+      -30.31088913245535
+     ],
+     [
+      28.02613620490648,
+      54.03483071506126
+     ],
+     [
+      100.0,
+      0
+     ]
+    ]
+   ]
+  }
+ ],
+ "errors": [],
+ "outcome": "MET FIRST TIME",
+ "reference": [
+  {
+   "op": "cad.part_strength",
+   "ok": true,
+   "fingerprint": "8f58650a942121aea44fb71ef6a2ee4904ab85227079328e228e071dae246c8e",
+   "same": null
+  },
+  {
+   "op": "cad.part_numbers",
+   "ok": true,
+   "fingerprint": "505b2167de4b0c5a45c06ffca7fcf8a3c8493804d39752f66c3810d426cb17a3",
+   "same": null
+  }
+ ]
+}

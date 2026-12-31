@@ -1,0 +1,343 @@
+{
+ "number": 14,
+ "product": "cad",
+ "family": "Cut list",
+ "client": "Quarry Equipment 014 (fictional)",
+ "country": "NZ",
+ "sector": "Rail vehicles",
+ "seed": 7014,
+ "brief": [
+  [
+   "Order",
+   "Cut list for a steel frame"
+  ],
+  [
+   "Section",
+   "HEA200"
+  ],
+  [
+   "Pieces",
+   "12 in 3 lengths"
+  ],
+  [
+   "Stock length",
+   "6000 mm"
+  ]
+ ],
+ "runs": [
+  {
+   "op": "cad.cut_stock",
+   "why": "cut plan",
+   "seconds": 0.0003,
+   "error": null,
+   "input_sha256": "56897d2bd606d7c90c2b817883ff83e64b258a348132955dd8356d85e759b626"
+  }
+ ],
+ "checks": [
+  {
+   "kind": "independent",
+   "name": "Every piece is cut once",
+   "value": 12.0,
+   "target": 12.0,
+   "tol": 1e-12,
+   "unit": "",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Longest filled bar",
+   "value": 5203.0,
+   "target": 6000.0,
+   "rule": "max",
+   "unit": "mm",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Bars at least total length / stock length",
+   "value": 5.0,
+   "target": 5.0,
+   "rule": "min",
+   "unit": "",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Plan proved shortest or bound reported",
+   "text": "shortest",
+   "ok": true
+  }
+ ],
+ "changes": [],
+ "results": [
+  [
+   "Stock bars",
+   5,
+   ""
+  ],
+  [
+   "Lower bound",
+   5,
+   ""
+  ],
+  [
+   "Waste",
+   17.0,
+   "%"
+  ]
+ ],
+ "pictures": [
+  {
+   "kind": "outline",
+   "title": "Stock bars and cuts, mm",
+   "paths": [
+    [
+     [
+      0,
+      0
+     ],
+     [
+      6000,
+      0
+     ],
+     [
+      6000,
+      300
+     ],
+     [
+      0,
+      300
+     ],
+     [
+      0,
+      0
+     ]
+    ],
+    [
+     [
+      2600,
+      0
+     ],
+     [
+      2600,
+      300
+     ]
+    ],
+    [
+     [
+      5200,
+      0
+     ],
+     [
+      5200,
+      300
+     ]
+    ],
+    [
+     [
+      0,
+      -450
+     ],
+     [
+      6000,
+      -450
+     ],
+     [
+      6000,
+      -150
+     ],
+     [
+      0,
+      -150
+     ],
+     [
+      0,
+      -450
+     ]
+    ],
+    [
+     [
+      2600,
+      -450
+     ],
+     [
+      2600,
+      -150
+     ]
+    ],
+    [
+     [
+      5200,
+      -450
+     ],
+     [
+      5200,
+      -150
+     ]
+    ],
+    [
+     [
+      0,
+      -900
+     ],
+     [
+      6000,
+      -900
+     ],
+     [
+      6000,
+      -600
+     ],
+     [
+      0,
+      -600
+     ],
+     [
+      0,
+      -900
+     ]
+    ],
+    [
+     [
+      2600,
+      -900
+     ],
+     [
+      2600,
+      -600
+     ]
+    ],
+    [
+     [
+      5200,
+      -900
+     ],
+     [
+      5200,
+      -600
+     ]
+    ],
+    [
+     [
+      0,
+      -1350
+     ],
+     [
+      6000,
+      -1350
+     ],
+     [
+      6000,
+      -1050
+     ],
+     [
+      0,
+      -1050
+     ],
+     [
+      0,
+      -1350
+     ]
+    ],
+    [
+     [
+      1700,
+      -1350
+     ],
+     [
+      1700,
+      -1050
+     ]
+    ],
+    [
+     [
+      3400,
+      -1350
+     ],
+     [
+      3400,
+      -1050
+     ]
+    ],
+    [
+     [
+      5100,
+      -1350
+     ],
+     [
+      5100,
+      -1050
+     ]
+    ],
+    [
+     [
+      0,
+      -1800
+     ],
+     [
+      6000,
+      -1800
+     ],
+     [
+      6000,
+      -1500
+     ],
+     [
+      0,
+      -1500
+     ],
+     [
+      0,
+      -1800
+     ]
+    ],
+    [
+     [
+      1700,
+      -1800
+     ],
+     [
+      1700,
+      -1500
+     ]
+    ],
+    [
+     [
+      2950,
+      -1800
+     ],
+     [
+      2950,
+      -1500
+     ]
+    ],
+    [
+     [
+      4200,
+      -1800
+     ],
+     [
+      4200,
+      -1500
+     ]
+    ]
+   ]
+  }
+ ],
+ "errors": [],
+ "outcome": "MET FIRST TIME",
+ "reference": [
+  {
+   "op": "science.paris_crack_life",
+   "ok": true,
+   "fingerprint": "b349943139ef37cdd01463f26d371f387e72bd342c7a796e41d39882c86a4281",
+   "same": true
+  },
+  {
+   "op": "science.adaptive_diffusion",
+   "ok": true,
+   "fingerprint": "097b7b5b6532fa412a3efe7c0c5a61bd76fb150e0bfefb7183d98a5b609c4c31",
+   "same": true
+  }
+ ]
+}

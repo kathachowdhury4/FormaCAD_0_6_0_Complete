@@ -1,0 +1,150 @@
+{
+ "number": 2,
+ "product": "cad",
+ "family": "Cooling curve",
+ "client": "Harbour Machines 002 (fictional)",
+ "country": "IN",
+ "sector": "Steel construction",
+ "seed": 7002,
+ "brief": [
+  [
+   "Task",
+   "Cooling of a part: temperature in time"
+  ],
+  [
+   "Start and room",
+   "400 °C and 20 °C"
+  ],
+  [
+   "Largest error",
+   "0.001 °C"
+  ],
+  [
+   "Rule",
+   "Mathematics runs as the core model only"
+  ]
+ ],
+ "runs": [
+  {
+   "op": "ai.model_selector",
+   "why": "core, although upgraders are asked for",
+   "seconds": 0.0075,
+   "error": null,
+   "input_sha256": "bad016598e67ceb346e37c0dac427cc0af67df549bc6b4f890bf1b2db9a670e2"
+  }
+ ],
+ "checks": [
+  {
+   "kind": "requirement",
+   "name": "Mathematics stays at the core, with or without permission",
+   "text": "yes",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Largest error against the exact formula",
+   "value": 5.782681000709999e-10,
+   "target": 0.001,
+   "rule": "max",
+   "unit": "°C",
+   "ok": true
+  },
+  {
+   "kind": "independent",
+   "name": "End temperature",
+   "value": 71.42740763016312,
+   "target": 71.42740762991284,
+   "tol": 0.001,
+   "unit": "°C",
+   "ok": true
+  }
+ ],
+ "changes": [],
+ "results": [
+  [
+   "Chosen model",
+   "core",
+   ""
+  ],
+  [
+   "Largest error",
+   0.0,
+   "°C"
+  ],
+  [
+   "Reason",
+   "core is final, mathematics: the equation of the user is solved as given",
+   ""
+  ]
+ ],
+ "pictures": [
+  {
+   "kind": "series",
+   "title": "Temperature in time",
+   "x": [
+    0.0,
+    2.0,
+    4.0,
+    6.0,
+    8.0,
+    10.0,
+    12.0,
+    14.0,
+    16.0,
+    18.0,
+    20.0,
+    22.0,
+    24.0,
+    26.0,
+    28.0,
+    30.0,
+    32.0,
+    34.0,
+    36.0,
+    38.0,
+    40.0
+   ],
+   "y": [
+    400.0,
+    363.8382188534939,
+    331.1176861690548,
+    301.51092385859505,
+    274.7216174934856,
+    250.48165069102072,
+    228.5484217159778,
+    208.70241544072437,
+    190.7450063644098,
+    174.4964707013773,
+    159.7941876452628,
+    146.49101180551725,
+    134.45380052694267,
+    123.56208135323537,
+    113.70684629806009,
+    104.78946085657932,
+    96.72067683809654,
+    89.4197391401429,
+    82.81357752429848,
+    76.83607530469723,
+    71.42740763016312
+   ],
+   "xl": "Time",
+   "yl": "Temperature, °C"
+  }
+ ],
+ "errors": [],
+ "outcome": "MET FIRST TIME",
+ "reference": [
+  {
+   "op": "science.maxwell_history",
+   "ok": true,
+   "fingerprint": "5a792344eef1ecb238d26020325fab1154f0360f6764b86c50529d6c55c122a0",
+   "same": true
+  },
+  {
+   "op": "science.faceted_shell_equilibrium",
+   "ok": true,
+   "fingerprint": "cd9847986a3421352370eb42c314c13ab0a7a5a7ad5bd1ecea95c1831a823edf",
+   "same": true
+  }
+ ]
+}

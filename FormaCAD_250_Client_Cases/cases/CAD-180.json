@@ -1,0 +1,187 @@
+{
+ "number": 180,
+ "product": "cad",
+ "family": "Steel column",
+ "client": "Juniper Automation 180 (fictional)",
+ "country": "FR",
+ "sector": "Medical equipment",
+ "seed": 7180,
+ "brief": [
+  [
+   "Part",
+   "Steel column, HEB"
+  ],
+  [
+   "Length",
+   "2.75 m, pinned"
+  ],
+  [
+   "Load",
+   "400 kN"
+  ],
+  [
+   "Steel",
+   "yield 355 MPa"
+  ],
+  [
+   "Country",
+   "FR"
+  ]
+ ],
+ "runs": [
+  {
+   "op": "cad.section_library",
+   "why": "candidates",
+   "seconds": 0.0006,
+   "error": null,
+   "input_sha256": "f77b0899b9507a7fc2d342a0cc6b63289d61f56203d4d09d5c0b69f799238d94"
+  },
+  {
+   "op": "cad.steel_member_code_check",
+   "why": "member check",
+   "seconds": 1.6793,
+   "error": null,
+   "input_sha256": "0bd1f28db3d55bd6a256b0a210dd03368e340d53a16d867e8b401342162bdb3c"
+  },
+  {
+   "op": "cad.steel_member_code_check",
+   "why": "member check",
+   "seconds": 1.6996,
+   "error": null,
+   "input_sha256": "ad8fd1ccba2800c4d9560c10c26d1bc5b6f3ff66caab468ca848780dce0f26bd"
+  }
+ ],
+ "checks": [
+  {
+   "kind": "independent",
+   "name": "Weak-axis strength, EC3 formula",
+   "value": 536.5271254590172,
+   "target": 536.5270122351768,
+   "tol": 0.02,
+   "unit": "kN",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Utilisation",
+   "value": 0.7455354650667223,
+   "target": 1.0,
+   "rule": "max",
+   "unit": "",
+   "ok": true
+  }
+ ],
+ "changes": [
+  "HEB100 utilisation 1.27: use HEB120"
+ ],
+ "results": [
+  [
+   "Section",
+   "HEB120",
+   ""
+  ],
+  [
+   "Equation set",
+   "EC3",
+   ""
+  ],
+  [
+   "Support of the equations",
+   "national",
+   ""
+  ],
+  [
+   "Weak-axis strength",
+   536.527125,
+   "kN"
+  ],
+  [
+   "Slenderness",
+   90.005135,
+   ""
+  ],
+  [
+   "Still to confirm",
+   "national annex values",
+   ""
+  ]
+ ],
+ "pictures": [
+  {
+   "kind": "outline",
+   "title": "HEB120, mm",
+   "paths": [
+    [
+     [
+      0,
+      0
+     ],
+     [
+      120.0,
+      0
+     ],
+     [
+      120.0,
+      11.0
+     ],
+     [
+      63.25,
+      11.0
+     ],
+     [
+      63.25,
+      109.0
+     ],
+     [
+      120.0,
+      109.0
+     ],
+     [
+      120.0,
+      120.0
+     ],
+     [
+      0,
+      120.0
+     ],
+     [
+      0,
+      109.0
+     ],
+     [
+      56.75,
+      109.0
+     ],
+     [
+      56.75,
+      11.0
+     ],
+     [
+      0,
+      11.0
+     ],
+     [
+      0,
+      0
+     ]
+    ]
+   ]
+  }
+ ],
+ "errors": [],
+ "outcome": "MET AFTER CHANGES",
+ "reference": [
+  {
+   "op": "ai.model_selector",
+   "ok": true,
+   "fingerprint": "1bb735177d28822af67c696eba971e202a65ce8db1cd1f64f8d4df545d075a5e",
+   "same": false
+  },
+  {
+   "op": "science.flow_case",
+   "ok": true,
+   "fingerprint": "fa06c25a6c3bb7433255f35fbca3a4cbd2288667a5c635e52dd9e26c1dc9d934",
+   "same": true
+  }
+ ]
+}

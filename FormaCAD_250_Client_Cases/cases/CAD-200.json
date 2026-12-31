@@ -1,0 +1,211 @@
+{
+ "number": 200,
+ "product": "cad",
+ "family": "L-bracket",
+ "client": "Aster Engineering 200 (fictional)",
+ "country": "PT",
+ "sector": "Packaging machines",
+ "seed": 7200,
+ "brief": [
+  [
+   "Part",
+   "L-bracket"
+  ],
+  [
+   "Leg lengths",
+   "100 and 70 mm"
+  ],
+  [
+   "Width",
+   "70 mm"
+  ],
+  [
+   "Thickness",
+   "12 mm"
+  ],
+  [
+   "Bore",
+   "10 H7"
+  ],
+  [
+   "Inner corner radius",
+   "6 mm"
+  ]
+ ],
+ "runs": [
+  {
+   "op": "cad.persistent_names",
+   "why": "face names",
+   "seconds": 0.0973,
+   "error": null,
+   "input_sha256": "b4e05be18919008a382f70cdb3bc1bdb953bd53f354ef3b93377d9b35faca59f"
+  },
+  {
+   "op": "cad.persistent_names",
+   "why": "after rounding the corner",
+   "seconds": 0.1226,
+   "error": null,
+   "input_sha256": "5f8f83d7e2135211b8f01c8443172c5ba72f7fbec5c9da805ecad300fff4c50b"
+  },
+  {
+   "op": "cad.topology_audit",
+   "why": "volume",
+   "seconds": 0.1313,
+   "error": null,
+   "input_sha256": "5f8f83d7e2135211b8f01c8443172c5ba72f7fbec5c9da805ecad300fff4c50b"
+  },
+  {
+   "op": "cad.gdt_check",
+   "why": "tolerance scheme",
+   "seconds": 0.0811,
+   "error": null,
+   "input_sha256": "d368afe5b334566e8c0d392841fa51e55c2c7094b59cf04a48874282afc6de53"
+  },
+  {
+   "op": "quality.iso_fit_limits",
+   "why": "bore limits",
+   "seconds": 0.0002,
+   "error": null,
+   "input_sha256": "b03ac3e7eb3aa5279992223819002a1d9696e9d7f8eac14a46389d043226c7c7"
+  }
+ ],
+ "checks": [
+  {
+   "kind": "independent",
+   "name": "Volume with rounded corner",
+   "value": 132318.31883216155,
+   "target": 132318.3188321615,
+   "tol": 1e-05,
+   "unit": "mm³",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Tolerance scheme is complete",
+   "text": "complete",
+   "ok": true
+  },
+  {
+   "kind": "independent",
+   "name": "H7 upper limit",
+   "value": 15.0,
+   "target": 15.0,
+   "tol": 1e-09,
+   "unit": "µm",
+   "ok": true
+  }
+ ],
+ "changes": [],
+ "results": [
+  [
+   "Volume",
+   132318.318832,
+   "mm³"
+  ],
+  [
+   "Mass",
+   1.038699,
+   "kg"
+  ],
+  [
+   "Bore limits",
+   "10.000 to 10.015",
+   "mm"
+  ],
+  [
+   "Faces kept their names",
+   12,
+   "of 12"
+  ]
+ ],
+ "pictures": [
+  {
+   "kind": "outline",
+   "title": "Side view, mm",
+   "paths": [
+    [
+     [
+      0,
+      0
+     ],
+     [
+      100,
+      0
+     ],
+     [
+      100,
+      12
+     ],
+     [
+      18,
+      12
+     ],
+     [
+      18.0,
+      12.0
+     ],
+     [
+      16.829458067903232,
+      12.115288317580617
+     ],
+     [
+      15.703899405809462,
+      12.45672280493228
+     ],
+     [
+      14.666578601882387,
+      13.011182326184729
+     ],
+     [
+      13.757359312880716,
+      13.757359312880714
+     ],
+     [
+      13.011182326184729,
+      14.666578601882385
+     ],
+     [
+      12.45672280493228,
+      15.70389940580946
+     ],
+     [
+      12.115288317580617,
+      16.82945806790323
+     ],
+     [
+      12.0,
+      18.0
+     ],
+     [
+      12,
+      70
+     ],
+     [
+      0,
+      70
+     ],
+     [
+      0,
+      0
+     ]
+    ]
+   ]
+  }
+ ],
+ "errors": [],
+ "outcome": "MET FIRST TIME",
+ "reference": [
+  {
+   "op": "ai.model_from_text",
+   "ok": true,
+   "fingerprint": "28b0557a0a0499068d3895f09e553899ab4aa8331536d1822d5c98c68925b79e",
+   "same": true
+  },
+  {
+   "op": "ai.model_graph",
+   "ok": true,
+   "fingerprint": "7c8fb2f719ef1b99ce644167b921737d15b41760840e340a0ba82504f8caa044",
+   "same": true
+  }
+ ]
+}

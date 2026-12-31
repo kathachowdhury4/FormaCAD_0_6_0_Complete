@@ -1,0 +1,321 @@
+{
+ "number": 42,
+ "product": "cad",
+ "family": "Cut list",
+ "client": "Northway Equipment 042 (fictional)",
+ "country": "DE",
+ "sector": "Process plant",
+ "seed": 7042,
+ "brief": [
+  [
+   "Order",
+   "Cut list for a steel frame"
+  ],
+  [
+   "Section",
+   "IPE200"
+  ],
+  [
+   "Pieces",
+   "12 in 3 lengths"
+  ],
+  [
+   "Stock length",
+   "6000 mm"
+  ]
+ ],
+ "runs": [
+  {
+   "op": "cad.cut_stock",
+   "why": "cut plan",
+   "seconds": 0.0001,
+   "error": null,
+   "input_sha256": "57caff0920fcb21a04236ee89d83ef7103c9e1c77186f056f41db1f3c7784722"
+  }
+ ],
+ "checks": [
+  {
+   "kind": "independent",
+   "name": "Every piece is cut once",
+   "value": 12.0,
+   "target": 12.0,
+   "tol": 1e-12,
+   "unit": "",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Longest filled bar",
+   "value": 5856.0,
+   "target": 6000.0,
+   "rule": "max",
+   "unit": "mm",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Bars at least total length / stock length",
+   "value": 4.0,
+   "target": 4.0,
+   "rule": "min",
+   "unit": "",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Plan proved shortest or bound reported",
+   "text": "shortest",
+   "ok": true
+  }
+ ],
+ "changes": [],
+ "results": [
+  [
+   "Stock bars",
+   4,
+   ""
+  ],
+  [
+   "Lower bound",
+   4,
+   ""
+  ],
+  [
+   "Waste",
+   20.208333,
+   "%"
+  ]
+ ],
+ "pictures": [
+  {
+   "kind": "outline",
+   "title": "Stock bars and cuts, mm",
+   "paths": [
+    [
+     [
+      0,
+      0
+     ],
+     [
+      6000,
+      0
+     ],
+     [
+      6000,
+      300
+     ],
+     [
+      0,
+      300
+     ],
+     [
+      0,
+      0
+     ]
+    ],
+    [
+     [
+      1950,
+      0
+     ],
+     [
+      1950,
+      300
+     ]
+    ],
+    [
+     [
+      3900,
+      0
+     ],
+     [
+      3900,
+      300
+     ]
+    ],
+    [
+     [
+      5850,
+      0
+     ],
+     [
+      5850,
+      300
+     ]
+    ],
+    [
+     [
+      0,
+      -450
+     ],
+     [
+      6000,
+      -450
+     ],
+     [
+      6000,
+      -150
+     ],
+     [
+      0,
+      -150
+     ],
+     [
+      0,
+      -450
+     ]
+    ],
+    [
+     [
+      1900,
+      -450
+     ],
+     [
+      1900,
+      -150
+     ]
+    ],
+    [
+     [
+      3800,
+      -450
+     ],
+     [
+      3800,
+      -150
+     ]
+    ],
+    [
+     [
+      5700,
+      -450
+     ],
+     [
+      5700,
+      -150
+     ]
+    ],
+    [
+     [
+      0,
+      -900
+     ],
+     [
+      6000,
+      -900
+     ],
+     [
+      6000,
+      -600
+     ],
+     [
+      0,
+      -600
+     ],
+     [
+      0,
+      -900
+     ]
+    ],
+    [
+     [
+      1900,
+      -900
+     ],
+     [
+      1900,
+      -600
+     ]
+    ],
+    [
+     [
+      3800,
+      -900
+     ],
+     [
+      3800,
+      -600
+     ]
+    ],
+    [
+     [
+      4750,
+      -900
+     ],
+     [
+      4750,
+      -600
+     ]
+    ],
+    [
+     [
+      5700,
+      -900
+     ],
+     [
+      5700,
+      -600
+     ]
+    ],
+    [
+     [
+      0,
+      -1350
+     ],
+     [
+      6000,
+      -1350
+     ],
+     [
+      6000,
+      -1050
+     ],
+     [
+      0,
+      -1050
+     ],
+     [
+      0,
+      -1350
+     ]
+    ],
+    [
+     [
+      950,
+      -1350
+     ],
+     [
+      950,
+      -1050
+     ]
+    ],
+    [
+     [
+      1900,
+      -1350
+     ],
+     [
+      1900,
+      -1050
+     ]
+    ]
+   ]
+  }
+ ],
+ "errors": [],
+ "outcome": "MET FIRST TIME",
+ "reference": [
+  {
+   "op": "science.oscillator",
+   "ok": true,
+   "fingerprint": "8e618428f3a5d8cb7ccb909065b1b606b9d26c768145f900af417aec0875dd2e",
+   "same": true
+  },
+  {
+   "op": "cad.topology_audit",
+   "ok": true,
+   "fingerprint": "cf0657522761103a10479801ff0456d96fa1c2bc51978e6cf5e169f7cb9b7ae8",
+   "same": true
+  }
+ ]
+}

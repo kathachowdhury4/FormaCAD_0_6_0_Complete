@@ -1,0 +1,167 @@
+{
+ "number": 18,
+ "product": "cad",
+ "family": "Loaded bar, finite elements",
+ "client": "Tamarind Automation 018 (fictional)",
+ "country": "MY",
+ "sector": "Marine equipment",
+ "seed": 7018,
+ "brief": [
+  [
+   "Part",
+   "Tension or compression bar"
+  ],
+  [
+   "Size",
+   "100 × 20 × 10 mm"
+  ],
+  [
+   "Pressure on the end",
+   "20 MPa"
+  ],
+  [
+   "Material",
+   "modulus 70 GPa"
+  ]
+ ],
+ "runs": [
+  {
+   "op": "science.block_analysis",
+   "why": "finite elements",
+   "seconds": 0.1275,
+   "error": null,
+   "input_sha256": "22780635e659792dfa400e9fe1981721aa26f686292b086da09f98de7b1cb0eb"
+  },
+  {
+   "op": "science.block_mesh",
+   "why": "mesh check",
+   "seconds": 0.0087,
+   "error": null,
+   "input_sha256": "7dab3bb486e1313827ccb743978e6ff7254054cc379babc24a60a986e049143a"
+  },
+  {
+   "op": "science.cantilever_beam",
+   "why": "side load",
+   "seconds": 0.0008,
+   "error": null,
+   "input_sha256": "cb0c2e165c2498c34757577ec93ea93e2a60b20fa5bc08107b756f52bf08bc80"
+  }
+ ],
+ "checks": [
+  {
+   "kind": "independent",
+   "name": "End movement against p·L/E",
+   "value": 28.089892290801377,
+   "target": 28.57142857142857,
+   "tol": 0.06,
+   "unit": "µm",
+   "ok": true
+  },
+  {
+   "kind": "independent",
+   "name": "Support force equals the load",
+   "value": 4000.0000000000673,
+   "target": 4000.0,
+   "tol": 1e-06,
+   "unit": "N",
+   "ok": true
+  },
+  {
+   "kind": "independent",
+   "name": "Side load: F·L³/3EI",
+   "value": 285.7142857150532,
+   "target": 285.7142857142857,
+   "tol": 1e-06,
+   "unit": "µm",
+   "ok": true
+  }
+ ],
+ "changes": [],
+ "results": [
+  [
+   "Nodes",
+   144,
+   ""
+  ],
+  [
+   "End movement",
+   28.089892,
+   "µm"
+  ],
+  [
+   "Mean stress",
+   20.0,
+   "MPa"
+  ]
+ ],
+ "pictures": [
+  {
+   "kind": "series",
+   "title": "Side load: deflection along the bar",
+   "x": [
+    0.0,
+    5.0,
+    10.0,
+    15.0,
+    20.0,
+    25.0,
+    30.0,
+    35.0,
+    40.0,
+    45.0,
+    50.0,
+    55.0,
+    60.0,
+    65.0,
+    70.0,
+    75.0,
+    80.0,
+    85.0,
+    90.0,
+    95.0,
+    100.0
+   ],
+   "y": [
+    0.0,
+    1.0535714285738886,
+    4.142857142866891,
+    9.160714285736015,
+    16.000000000038273,
+    24.553571428630697,
+    34.7142857143703,
+    46.375000000114106,
+    59.428571428719124,
+    73.76785714304233,
+    89.28571428594051,
+    105.8750000002706,
+    123.42857142888953,
+    141.83928571465424,
+    161.0000000004215,
+    180.803571429048,
+    201.14285714339036,
+    221.91071428630522,
+    243.0000000006495,
+    264.3035714292799,
+    285.7142857150532
+   ],
+   "xl": "Length, mm",
+   "yl": "Deflection, µm"
+  }
+ ],
+ "errors": [],
+ "outcome": "MET FIRST TIME",
+ "reference": [
+  {
+   "op": "science.elastic_contact",
+   "ok": true,
+   "fingerprint": "2e08088d7814d7880c855c386f054475409e6f728c071dced8c867f8d295a21c",
+   "same": true
+  },
+  {
+   "op": "science.j2_material",
+   "ok": true,
+   "fingerprint": "e8a68062be660bed51c5f16122c607eee141f1410aedb3124a32fcef587ee64b",
+   "same": true
+  }
+ ]
+}

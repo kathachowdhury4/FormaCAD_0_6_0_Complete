@@ -1,0 +1,195 @@
+{
+ "number": 57,
+ "product": "cad",
+ "family": "Stored model",
+ "client": "Tamarind Machines 057 (fictional)",
+ "country": "BR",
+ "sector": "Electrical cabinets",
+ "seed": 7057,
+ "brief": [
+  [
+   "Plant",
+   "Vessel with a living culture"
+  ],
+  [
+   "Feed",
+   "15 g/L sugar"
+  ],
+  [
+   "Growth",
+   "at most 0.4 per hour"
+  ],
+  [
+   "Yield",
+   "0.55 g/g"
+  ],
+  [
+   "Measured value",
+   "6.92 g/L"
+  ],
+  [
+   "Permission for the upgrade",
+   "yes"
+  ]
+ ],
+ "runs": [
+  {
+   "op": "models.principles",
+   "why": "which science is needed",
+   "seconds": 0.1863,
+   "error": null,
+   "input_sha256": "89c4ecf623d212d809910e6e464594ee0bd2ab999d41b01294802678d8d748ca"
+  },
+  {
+   "op": "models.search",
+   "why": "find the model",
+   "seconds": 0.0553,
+   "error": null,
+   "input_sha256": "ebe1b9ddfd26d2fa927bc7fee01d77a62434f4ff98dd339a5b062a1373a3c116"
+  },
+  {
+   "op": "models.describe",
+   "why": "equation and tested range",
+   "seconds": 0.0043,
+   "error": null,
+   "input_sha256": "68503513d1f3fa9d51954b3f6e3c0e3451bb732d619383c545558015e6d0002a"
+  },
+  {
+   "op": "models.run",
+   "why": "core, then upgrade",
+   "seconds": 0.9183,
+   "error": null,
+   "input_sha256": "6fe4d6c1f49b3dfc8b32d379b065b63600dffac71beaf08df3818a07ce566b48"
+  },
+  {
+   "op": "models.run",
+   "why": "wrong request, must be refused",
+   "seconds": 0.4152,
+   "error": null,
+   "refused": "Solver rejected request: InputError: Invalid Df: expected 0.2..0.7"
+  }
+ ],
+ "checks": [
+  {
+   "kind": "requirement",
+   "name": "Guide names the needed steps and gives reasons",
+   "text": "yes",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "All client values belong to the model",
+   "text": "yes",
+   "ok": true
+  },
+  {
+   "kind": "independent",
+   "name": "Cells at steady state, core",
+   "value": 7.921823204419972,
+   "target": 7.921823204419891,
+   "tol": 0.002,
+   "unit": "g/L",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Core against its own reference",
+   "value": 7.624019241670406e-15,
+   "target": 0.002,
+   "rule": "max",
+   "unit": "",
+   "ok": true
+  },
+  {
+   "kind": "independent",
+   "name": "Cells at steady state, with the added effect",
+   "value": 6.919630110135362,
+   "target": 6.919630110135295,
+   "tol": 0.005,
+   "unit": "g/L",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Upgrade used only if it is closer to the measurement",
+   "text": "yes",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Value outside the tested range is refused",
+   "text": "refused",
+   "ok": true
+  }
+ ],
+ "changes": [],
+ "results": [
+  [
+   "Cells at steady state",
+   6.91963,
+   "g/L"
+  ],
+  [
+   "Chosen model",
+   "upgraded",
+   ""
+  ],
+  [
+   "Core value",
+   7.921823,
+   "g/L"
+  ],
+  [
+   "Upgraded value",
+   6.91963,
+   "g/L"
+  ],
+  [
+   "Measured",
+   6.920316,
+   "g/L"
+  ],
+  [
+   "Reason",
+   "distance from the measured value: 0.000685 instead of 1",
+   ""
+  ]
+ ],
+ "pictures": [
+  {
+   "kind": "bars",
+   "title": "Cells at steady state by source",
+   "rows": [
+    [
+     "Core model",
+     7.921823204419972
+    ],
+    [
+     "With added effect",
+     6.919630110135362
+    ],
+    [
+     "Measured",
+     6.920315559764024
+    ]
+   ],
+   "xl": "g/L"
+  }
+ ],
+ "errors": [],
+ "outcome": "MET FIRST TIME",
+ "reference": [
+  {
+   "op": "cad.pushpull",
+   "ok": true,
+   "fingerprint": "354ae8a410dac74a027ca78d876238bd013c33d86fc9b9cdbf5287ed771ec796",
+   "same": true
+  },
+  {
+   "op": "cam.holes",
+   "ok": true,
+   "fingerprint": "b0e2723a6278c0834b778a1aee3f187c16fef31c32180b4c52e126046582fee3",
+   "same": true
+  }
+ ]
+}

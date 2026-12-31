@@ -1,0 +1,167 @@
+{
+ "number": 158,
+ "product": "cad",
+ "family": "Loaded bar, finite elements",
+ "client": "Eastgate Works 158 (fictional)",
+ "country": "AU",
+ "sector": "Process plant",
+ "seed": 7158,
+ "brief": [
+  [
+   "Part",
+   "Tension or compression bar"
+  ],
+  [
+   "Size",
+   "60 × 15 × 10 mm"
+  ],
+  [
+   "Pressure on the end",
+   "5 MPa"
+  ],
+  [
+   "Material",
+   "modulus 200 GPa"
+  ]
+ ],
+ "runs": [
+  {
+   "op": "science.block_analysis",
+   "why": "finite elements",
+   "seconds": 0.1242,
+   "error": null,
+   "input_sha256": "a5016459725c76e0efb7da7c3fa69709d0cb009ac25fdd1b55ba88580956f3fc"
+  },
+  {
+   "op": "science.block_mesh",
+   "why": "mesh check",
+   "seconds": 0.0086,
+   "error": null,
+   "input_sha256": "d3285e52f7fd08124292e6c7a4a872121d4a0639c911dc66eb0741cf18814e81"
+  },
+  {
+   "op": "science.cantilever_beam",
+   "why": "side load",
+   "seconds": 0.0009,
+   "error": null,
+   "input_sha256": "22f0ce7d50c6802002ea37d8153cf0bf4c6829de7a4ec5fb392f21f9431027ac"
+  }
+ ],
+ "checks": [
+  {
+   "kind": "independent",
+   "name": "End movement against p·L/E",
+   "value": 1.473728050478327,
+   "target": 1.5,
+   "tol": 0.06,
+   "unit": "µm",
+   "ok": true
+  },
+  {
+   "kind": "independent",
+   "name": "Support force equals the load",
+   "value": 749.9999999999948,
+   "target": 750.0,
+   "tol": 1e-06,
+   "unit": "N",
+   "ok": true
+  },
+  {
+   "kind": "independent",
+   "name": "Side load: F·L³/3EI",
+   "value": 28.79999999999857,
+   "target": 28.799999999999994,
+   "tol": 1e-06,
+   "unit": "µm",
+   "ok": true
+  }
+ ],
+ "changes": [],
+ "results": [
+  [
+   "Nodes",
+   144,
+   ""
+  ],
+  [
+   "End movement",
+   1.473728,
+   "µm"
+  ],
+  [
+   "Mean stress",
+   5.0,
+   "MPa"
+  ]
+ ],
+ "pictures": [
+  {
+   "kind": "series",
+   "title": "Side load: deflection along the bar",
+   "x": [
+    0.0,
+    3.0,
+    6.0,
+    9.000000000000002,
+    12.0,
+    15.0,
+    18.000000000000004,
+    21.0,
+    24.0,
+    27.0,
+    30.0,
+    33.0,
+    36.00000000000001,
+    39.0,
+    42.0,
+    45.0,
+    48.0,
+    51.00000000000001,
+    54.0,
+    57.0,
+    60.0
+   ],
+   "y": [
+    0.0,
+    0.10619999999989846,
+    0.41759999999962266,
+    0.923399999999216,
+    1.6127999999987215,
+    2.4749999999981815,
+    3.4991999999976344,
+    4.674599999997118,
+    5.990399999996667,
+    7.435799999996309,
+    8.999999999996062,
+    10.672199999995936,
+    12.441599999995933,
+    14.297399999996042,
+    16.228799999996255,
+    18.224999999996548,
+    20.275199999996886,
+    22.368599999997258,
+    24.49439999999766,
+    26.641799999998103,
+    28.79999999999857
+   ],
+   "xl": "Length, mm",
+   "yl": "Deflection, µm"
+  }
+ ],
+ "errors": [],
+ "outcome": "MET FIRST TIME",
+ "reference": [
+  {
+   "op": "quality.cylinder",
+   "ok": true,
+   "fingerprint": "e9a017c2d7ff81ab506dbe459ab3ce4298ca75cee1980095601a1077ecc76c10",
+   "same": true
+  },
+  {
+   "op": "quality.tolerance_stack",
+   "ok": true,
+   "fingerprint": "8e16e4c49e7965bc90202226bce8a81ab5aae28c2be6c92459b546a0fc860984",
+   "same": true
+  }
+ ]
+}

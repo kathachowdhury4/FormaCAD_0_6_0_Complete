@@ -1,0 +1,167 @@
+{
+ "number": 39,
+ "product": "cad",
+ "family": "Portal frame",
+ "client": "Riverton Engineering 039 (fictional)",
+ "country": "UK",
+ "sector": "Farm machinery",
+ "seed": 7039,
+ "brief": [
+  [
+   "Structure",
+   "Steel portal frame"
+  ],
+  [
+   "Span and height",
+   "4.0 m, 3.75 m"
+  ],
+  [
+   "Roof load",
+   "25 kN/m"
+  ],
+  [
+   "Side load",
+   "6 kN"
+  ],
+  [
+   "Steel",
+   "yield 235 MPa"
+  ],
+  [
+   "Country",
+   "UK"
+  ]
+ ],
+ "runs": [
+  {
+   "op": "cad.frame_code_check",
+   "why": "analysis and member design",
+   "seconds": 1.8413,
+   "error": null,
+   "input_sha256": "0f804f44477dc32b300a9795b910de59fe3bcc1b02e0e87af04260b09a3f17d1"
+  },
+  {
+   "op": "cad.section_library",
+   "why": "section data",
+   "seconds": 0.0009,
+   "error": null,
+   "input_sha256": "828055be660fe2ca4e5c0363f86b72e99f3fcd489a49502100b29375ac9306bf"
+  },
+  {
+   "op": "cad.section_library",
+   "why": "section data",
+   "seconds": 0.0009,
+   "error": null,
+   "input_sha256": "f77b0899b9507a7fc2d342a0cc6b63289d61f56203d4d09d5c0b69f799238d94"
+  },
+  {
+   "op": "cad.frame_detailing",
+   "why": "cut lengths",
+   "seconds": 0.153,
+   "error": null,
+   "input_sha256": "0d3fe2c6fecf28acac0f04d06b0ccc746384561756571b39318f9f6a78826a23"
+  }
+ ],
+ "checks": [
+  {
+   "kind": "requirement",
+   "name": "Every member checked and passed",
+   "text": "yes",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Largest utilisation",
+   "value": 0.8739136008971942,
+   "target": 1.0,
+   "rule": "max",
+   "unit": "",
+   "ok": true
+  },
+  {
+   "kind": "independent",
+   "name": "Steel mass from areas",
+   "value": 350.00896271936585,
+   "target": 350.0088135,
+   "tol": 0.01,
+   "unit": "kg",
+   "ok": true
+  }
+ ],
+ "changes": [],
+ "results": [
+  [
+   "Equation set",
+   "EC3",
+   ""
+  ],
+  [
+   "Support of the equations",
+   "national",
+   ""
+  ],
+  [
+   "column1",
+   "HEA160",
+   ""
+  ],
+  [
+   "beam",
+   "HEA160",
+   ""
+  ],
+  [
+   "column2",
+   "HEA160",
+   ""
+  ],
+  [
+   "Beam cut length",
+   4152.0,
+   "mm"
+  ]
+ ],
+ "pictures": [
+  {
+   "kind": "outline",
+   "title": "Frame, mm",
+   "paths": [
+    [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      3750
+     ],
+     [
+      4000,
+      3750
+     ],
+     [
+      4000,
+      0
+     ]
+    ]
+   ],
+   "thick": 1
+  }
+ ],
+ "errors": [],
+ "outcome": "MET FIRST TIME",
+ "reference": [
+  {
+   "op": "science.plate_buckling",
+   "ok": true,
+   "fingerprint": "c0c4e196da1342d391941183791b514c6b7f3939147a698bc665677e7c926630",
+   "same": true
+  },
+  {
+   "op": "science.fatigue",
+   "ok": true,
+   "fingerprint": "753a330410dc07386b7489b791316702422ecb5a1b61e29dae0757e7cc1ddd7b",
+   "same": true
+  }
+ ]
+}

@@ -1,0 +1,156 @@
+{
+ "number": 175,
+ "product": "cad",
+ "family": "Pipe network",
+ "client": "Zenith Equipment 175 (fictional)",
+ "country": "DE",
+ "sector": "Machine building",
+ "seed": 7175,
+ "brief": [
+  [
+   "System",
+   "Branched pipe network"
+  ],
+  [
+   "Outlets",
+   "1 and 1 m³/h"
+  ],
+  [
+   "Pressure",
+   "1.6 MPa"
+  ],
+  [
+   "Obstacle",
+   "one cabinet, 20 mm clearance"
+  ]
+ ],
+ "runs": [
+  {
+   "op": "cad.pipe_network",
+   "why": "routing",
+   "seconds": 0.0282,
+   "error": null,
+   "input_sha256": "0c139a56f9fcd49a61d86974278283478d0f76c1deae327a36540f4e404bb089"
+  }
+ ],
+ "checks": [
+  {
+   "kind": "requirement",
+   "name": "Every outlet is reached",
+   "text": "yes",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Clearance to the cabinet",
+   "value": 25.3200196225229,
+   "target": 20.0,
+   "rule": "min",
+   "unit": "mm",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Wall against p·D / 2(S + 0.4p)",
+   "value": 2.9,
+   "target": 0.3479515291402193,
+   "rule": "min",
+   "unit": "mm",
+   "ok": true
+  },
+  {
+   "kind": "independent",
+   "name": "Length along all corner points",
+   "value": 1427.9498262451639,
+   "target": 1427.989797311649,
+   "tol": 0.12,
+   "unit": "mm",
+   "ok": true
+  }
+ ],
+ "changes": [],
+ "results": [
+  [
+   "Runs",
+   2,
+   ""
+  ],
+  [
+   "Straight pipe",
+   1412.192784,
+   "mm"
+  ],
+  [
+   "Needed wall",
+   0.347952,
+   "mm"
+  ]
+ ],
+ "pictures": [
+  {
+   "kind": "iso",
+   "title": "Network, mm",
+   "paths": [
+    [
+     [
+      600.0,
+      400.0,
+      300.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0
+     ]
+    ],
+    [
+     [
+      1000.0,
+      0.0,
+      0.0
+     ],
+     [
+      657.9046789496522,
+      231.38157489861283,
+      173.53618117395962
+     ],
+     [
+      530.5143852604174,
+      353.67625684027826,
+      265.2571926302087
+     ]
+    ]
+   ],
+   "boxes": [
+    [
+     [
+      400,
+      -200,
+      -200
+     ],
+     [
+      500,
+      200,
+      200
+     ]
+    ]
+   ]
+  }
+ ],
+ "errors": [],
+ "outcome": "MET FIRST TIME",
+ "reference": [
+  {
+   "op": "cad.sheet_network",
+   "ok": true,
+   "fingerprint": "9701075c8f2e440f408737d68fb6b48d02c8df6f1f79f0a342386dbbda4428eb",
+   "same": true
+  },
+  {
+   "op": "cad.bend_sequence",
+   "ok": true,
+   "fingerprint": "a5915b8cd505ea3ce83aa035f23f3df7debc00a75f33fac60c7f882bf2b746a8",
+   "same": true
+  }
+ ]
+}

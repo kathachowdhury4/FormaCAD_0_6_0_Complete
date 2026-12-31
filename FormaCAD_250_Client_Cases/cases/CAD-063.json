@@ -1,0 +1,156 @@
+{
+ "number": 63,
+ "product": "cad",
+ "family": "Pipe network",
+ "client": "Larkspur Structures 063 (fictional)",
+ "country": "IT",
+ "sector": "Energy equipment",
+ "seed": 7063,
+ "brief": [
+  [
+   "System",
+   "Branched pipe network"
+  ],
+  [
+   "Outlets",
+   "1 and 1 m³/h"
+  ],
+  [
+   "Pressure",
+   "1 MPa"
+  ],
+  [
+   "Obstacle",
+   "one cabinet, 20 mm clearance"
+  ]
+ ],
+ "runs": [
+  {
+   "op": "cad.pipe_network",
+   "why": "routing",
+   "seconds": 0.016,
+   "error": null,
+   "input_sha256": "51752082202d4914d210b176027e7c8ecac62a238ac6ca41a23f8dd7ab0fd45f"
+  }
+ ],
+ "checks": [
+  {
+   "kind": "requirement",
+   "name": "Every outlet is reached",
+   "text": "yes",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Clearance to the cabinet",
+   "value": 48.59658235653402,
+   "target": 20.0,
+   "rule": "min",
+   "unit": "mm",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Wall against p·D / 2(S + 0.4p)",
+   "value": 2.6,
+   "target": 0.17449421965317918,
+   "rule": "min",
+   "unit": "mm",
+   "ok": true
+  },
+  {
+   "kind": "independent",
+   "name": "Length along all corner points",
+   "value": 1276.7109803272665,
+   "target": 1276.7371837116068,
+   "tol": 0.12,
+   "unit": "mm",
+   "ok": true
+  }
+ ],
+ "changes": [],
+ "results": [
+  [
+   "Runs",
+   2,
+   ""
+  ],
+  [
+   "Straight pipe",
+   1264.903603,
+   "mm"
+  ],
+  [
+   "Needed wall",
+   0.174494,
+   "mm"
+  ]
+ ],
+ "pictures": [
+  {
+   "kind": "iso",
+   "title": "Network, mm",
+   "paths": [
+    [
+     [
+      500.0,
+      400.0,
+      200.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0
+     ]
+    ],
+    [
+     [
+      900.0,
+      0.0,
+      0.0
+     ],
+     [
+      552.2589583433801,
+      250.53916667470406,
+      125.26958333735203
+     ],
+     [
+      445.9989583433801,
+      356.79916667470405,
+      178.39958333735203
+     ]
+    ]
+   ],
+   "boxes": [
+    [
+     [
+      400,
+      -200,
+      -200
+     ],
+     [
+      500,
+      200,
+      200
+     ]
+    ]
+   ]
+  }
+ ],
+ "errors": [],
+ "outcome": "MET FIRST TIME",
+ "reference": [
+  {
+   "op": "cad.pipe_network",
+   "ok": true,
+   "fingerprint": "4a25da3a56dfd9dfa142e3b21ba6d0eaff4c7eabb8b37a1ce70d17fc60ac39f3",
+   "same": true
+  },
+  {
+   "op": "cad.harness_engineering",
+   "ok": true,
+   "fingerprint": "943311e34e8497eb15a18864e131ceb5f9b53c77824dfb5154834f303df37f31",
+   "same": true
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+{
+  "name": "end mill and insert holder synthetic fixture",
+  "industry": 19,
+  "features": [
+    {
+      "id": "base",
+      "op": "base",
+      "shape": {
+        "type": "box",
+        "width": 50,
+        "depth": 35,
+        "height": 18
+      }
+    },
+    {
+      "id": "bore",
+      "op": "cut",
+      "shape": {
+        "type": "cylinder",
+        "radius": 3.5,
+        "height": 18,
+        "at": [
+          25.0,
+          17.5,
+          0
+        ]
+      }
+    }
+  ],
+  "pmi": [
+    {
+      "id": "width",
+      "nominal_mm": 50,
+      "lower_mm": 49.9,
+      "upper_mm": 50.1,
+      "datum": "A"
+    }
+  ],
+  "mesh_tolerance": 0.25
+}

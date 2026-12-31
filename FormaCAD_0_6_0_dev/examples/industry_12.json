@@ -1,0 +1,54 @@
+{
+  "name": "mixed-part production work order synthetic fixture",
+  "industry": 12,
+  "features": [
+    {
+      "id": "base",
+      "op": "base",
+      "shape": {
+        "type": "box",
+        "width": 95,
+        "depth": 55,
+        "height": 12
+      }
+    },
+    {
+      "id": "hole1",
+      "op": "cut",
+      "shape": {
+        "type": "cylinder",
+        "radius": 3.025,
+        "height": 12,
+        "at": [
+          20.9,
+          13.75,
+          0
+        ]
+      }
+    },
+    {
+      "id": "hole2",
+      "op": "cut",
+      "shape": {
+        "type": "cylinder",
+        "radius": 3.025,
+        "height": 12,
+        "at": [
+          74.10000000000001,
+          41.25,
+          0
+        ]
+      }
+    }
+  ],
+  "pmi": [
+    {
+      "id": "width",
+      "nominal_mm": 95,
+      "lower_mm": 94.9,
+      "upper_mm": 95.1,
+      "datum": "A"
+    }
+  ],
+  "mesh_tolerance": 0.25
+}

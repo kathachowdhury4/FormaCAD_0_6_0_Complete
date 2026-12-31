@@ -1,0 +1,212 @@
+{
+ "number": 122,
+ "product": "cad",
+ "family": "Sheet metal tray",
+ "client": "Birch Equipment 122 (fictional)",
+ "country": "FR",
+ "sector": "Medical equipment",
+ "seed": 7122,
+ "brief": [
+  [
+   "Part",
+   "Sheet metal tray"
+  ],
+  [
+   "Base",
+   "170 × 130 mm"
+  ],
+  [
+   "Walls",
+   "24 mm"
+  ],
+  [
+   "Sheet",
+   "1 mm"
+  ]
+ ],
+ "runs": [
+  {
+   "op": "cad.sheet_network",
+   "why": "unfold",
+   "seconds": 0.0026,
+   "error": null,
+   "input_sha256": "72728ad31bb9ee9fac8f6f937999494b47a836f1fe445c6afda312855cee9b61"
+  },
+  {
+   "op": "cad.bend_sequence",
+   "why": "bend order",
+   "seconds": 0.0227,
+   "error": null,
+   "input_sha256": "72728ad31bb9ee9fac8f6f937999494b47a836f1fe445c6afda312855cee9b61"
+  }
+ ],
+ "checks": [
+  {
+   "kind": "requirement",
+   "name": "Flat part without overlap",
+   "text": "yes",
+   "ok": true
+  },
+  {
+   "kind": "independent",
+   "name": "Same allowance in both directions",
+   "value": 3.047344873982098,
+   "target": 3.047344873982098,
+   "tol": 1e-06,
+   "unit": "mm",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Allowance above the inner arc",
+   "value": 3.047344873982098,
+   "target": 2.356194490192345,
+   "rule": "min",
+   "unit": "mm",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Allowance below the centre arc",
+   "value": 3.047344873982098,
+   "target": 3.141592654589793,
+   "rule": "max",
+   "unit": "mm",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "A bend order without tool contact exists",
+   "text": "a → b → c → d",
+   "ok": true
+  }
+ ],
+ "changes": [],
+ "results": [
+  [
+   "Blank",
+   "224.1 × 184.1",
+   "mm"
+  ],
+  [
+   "Allowance",
+   3.047345,
+   "mm"
+  ],
+  [
+   "Part flips",
+   0,
+   ""
+  ]
+ ],
+ "pictures": [
+  {
+   "kind": "outline",
+   "title": "Flat pattern, mm",
+   "paths": [
+    [
+     [
+      0.0,
+      -3.0473448739820994
+     ],
+     [
+      0.0,
+      0.0
+     ],
+     [
+      -3.0473448739820994,
+      0.0
+     ],
+     [
+      -27.047344873982098,
+      0.0
+     ],
+     [
+      -27.047344873982098,
+      130.0
+     ],
+     [
+      -3.0473448739820994,
+      130.0
+     ],
+     [
+      0.0,
+      130.0
+     ],
+     [
+      0.0,
+      133.0473448739821
+     ],
+     [
+      0.0,
+      157.0473448739821
+     ],
+     [
+      170.0,
+      157.0473448739821
+     ],
+     [
+      170.0,
+      133.0473448739821
+     ],
+     [
+      170.0,
+      130.0
+     ],
+     [
+      173.0473448739821,
+      130.0
+     ],
+     [
+      197.0473448739821,
+      130.0
+     ],
+     [
+      197.0473448739821,
+      0.0
+     ],
+     [
+      173.0473448739821,
+      0.0
+     ],
+     [
+      170.0,
+      0.0
+     ],
+     [
+      170.0,
+      -3.0473448739820994
+     ],
+     [
+      170.0,
+      -27.047344873982098
+     ],
+     [
+      0.0,
+      -27.047344873982098
+     ],
+     [
+      0.0,
+      -3.0473448739820994
+     ]
+    ]
+   ]
+  }
+ ],
+ "errors": [],
+ "outcome": "MET FIRST TIME",
+ "reference": [
+  {
+   "op": "cad.sew_patches",
+   "ok": true,
+   "fingerprint": "549591818cc1b471c71fd3f1f37af7ae7257a7f8e75b6363316b42eb997ab234",
+   "same": true
+  },
+  {
+   "op": "cad.boolean_partition",
+   "ok": true,
+   "fingerprint": "3f96fac9a73b7fb7d1f042d17cd90b2f3a3548baf09807dd4cd1ae80fb62b7a7",
+   "same": true
+  }
+ ]
+}

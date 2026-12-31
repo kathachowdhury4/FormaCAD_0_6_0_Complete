@@ -1,0 +1,188 @@
+{
+ "number": 176,
+ "product": "cad",
+ "family": "Wiring harness",
+ "client": "Granite Equipment 176 (fictional)",
+ "country": "JP",
+ "sector": "Steel construction",
+ "seed": 7176,
+ "brief": [
+  [
+   "System",
+   "Wiring harness"
+  ],
+  [
+   "Loads",
+   "14 A and 4 A"
+  ],
+  [
+   "Largest voltage drop",
+   "0.15 V"
+  ],
+  [
+   "Air temperature",
+   "50 °C"
+  ]
+ ],
+ "runs": [
+  {
+   "op": "cad.harness_engineering",
+   "why": "harness check",
+   "seconds": 0.0003,
+   "error": null,
+   "input_sha256": "13e003272bd5910d21617ee302a8307fc217f23094d14cc30493ef6d53335664"
+  },
+  {
+   "op": "cad.harness_engineering",
+   "why": "harness check",
+   "seconds": 0.0002,
+   "error": null,
+   "input_sha256": "8c723f713efefbae8db8889880f6c242b549c77ece1bd8d3e4990dbb2bf46d97"
+  },
+  {
+   "op": "cad.harness_engineering",
+   "why": "harness check",
+   "seconds": 0.0002,
+   "error": null,
+   "input_sha256": "ba0c581ad8fbe41b651f4a2eee0a0947177e75226e8076cd214e73dabf55ea23"
+  },
+  {
+   "op": "cad.harness_engineering",
+   "why": "harness check",
+   "seconds": 0.0002,
+   "error": null,
+   "input_sha256": "9980dfaf53053a3ffdc469651db83feee57df6dfd4c2fc89d19a36ed5b6776a7"
+  },
+  {
+   "op": "cad.harness_engineering",
+   "why": "harness check",
+   "seconds": 0.0001,
+   "error": null,
+   "input_sha256": "86192327bb5f69396dbfa98472b45df39b98b3c5ca7ec176d327665d9ec8559f"
+  }
+ ],
+ "checks": [
+  {
+   "kind": "independent",
+   "name": "Wire length",
+   "value": 2000.0,
+   "target": 2000.0,
+   "tol": 1e-09,
+   "unit": "mm",
+   "ok": true
+  },
+  {
+   "kind": "independent",
+   "name": "Voltage drop with hot-copper correction",
+   "value": 0.12326621999999998,
+   "target": 0.09239999999999998,
+   "tol": 0.4,
+   "unit": "V",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Voltage drop",
+   "value": 0.12326621999999998,
+   "target": 0.15,
+   "rule": "max",
+   "unit": "V",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Current capacity with derating",
+   "value": 30.14347911793417,
+   "target": 14.0,
+   "rule": "min",
+   "unit": "A",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "No open issue",
+   "text": "yes",
+   "ok": true
+  },
+  {
+   "kind": "independent",
+   "name": "Derated capacity",
+   "value": 30.14347911793417,
+   "target": 30.14347911793417,
+   "tol": 1e-06,
+   "unit": "A",
+   "ok": true
+  }
+ ],
+ "changes": [
+  "0.75 mm² wire: {'wire': 'w1', 'issue': 'current 14 A above 7.5 A'}. Next size 1.5 mm²",
+  "1.5 mm² wire: {'wire': 'w1', 'issue': 'current 14 A above 12.3 A'}. Next size 2.5 mm²",
+  "2.5 mm² wire: {'wire': 'w1', 'issue': 'voltage drop 0.298 V'}. Next size 4 mm²",
+  "4 mm² wire: {'wire': 'w1', 'issue': 'voltage drop 0.185 V'}. Next size 6 mm²"
+ ],
+ "results": [
+  [
+   "Wire",
+   "6",
+   "mm²"
+  ],
+  [
+   "Capacity",
+   30.143479,
+   "A"
+  ],
+  [
+   "Bundle",
+   7.127636,
+   "mm"
+  ]
+ ],
+ "pictures": [
+  {
+   "kind": "outline",
+   "title": "Harness layout, mm",
+   "paths": [
+    [
+     [
+      0,
+      0
+     ],
+     [
+      600,
+      0
+     ],
+     [
+      600,
+      1400
+     ]
+    ],
+    [
+     [
+      600,
+      0
+     ],
+     [
+      1900,
+      0
+     ]
+    ]
+   ]
+  }
+ ],
+ "errors": [],
+ "outcome": "MET AFTER CHANGES",
+ "reference": [
+  {
+   "op": "cad.section_library",
+   "ok": true,
+   "fingerprint": "f029c9cf1f71dc976997a7cd2a7eb6129b696cfa1d834a70123740c152ede826",
+   "same": true
+  },
+  {
+   "op": "cad.frame_detailing",
+   "ok": true,
+   "fingerprint": "8f7f100a392eb37ba3992b953a08f51aca62416efc9ae4d6b5bd7d75564ec6e5",
+   "same": true
+  }
+ ]
+}

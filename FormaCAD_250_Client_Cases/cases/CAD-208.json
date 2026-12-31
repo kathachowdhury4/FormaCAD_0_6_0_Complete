@@ -1,0 +1,187 @@
+{
+ "number": 208,
+ "product": "cad",
+ "family": "Steel column",
+ "client": "Granite Systems 208 (fictional)",
+ "country": "IT",
+ "sector": "Energy equipment",
+ "seed": 7208,
+ "brief": [
+  [
+   "Part",
+   "Steel column, HEB"
+  ],
+  [
+   "Length",
+   "6.0 m, pinned"
+  ],
+  [
+   "Load",
+   "400 kN"
+  ],
+  [
+   "Steel",
+   "yield 275 MPa"
+  ],
+  [
+   "Country",
+   "IT"
+  ]
+ ],
+ "runs": [
+  {
+   "op": "cad.section_library",
+   "why": "candidates",
+   "seconds": 0.0006,
+   "error": null,
+   "input_sha256": "f77b0899b9507a7fc2d342a0cc6b63289d61f56203d4d09d5c0b69f799238d94"
+  },
+  {
+   "op": "cad.steel_member_code_check",
+   "why": "member check",
+   "seconds": 1.7671,
+   "error": null,
+   "input_sha256": "7f66ece5e2f86d82cebd4d7d9165acca51078b4ac6b86b236ca202b3d74fab45"
+  },
+  {
+   "op": "cad.steel_member_code_check",
+   "why": "member check",
+   "seconds": 1.7316,
+   "error": null,
+   "input_sha256": "ec76304ec42d0a7869528d838a05b3b7941bcacfcc9a27eca7a252c2b73ee13c"
+  }
+ ],
+ "checks": [
+  {
+   "kind": "independent",
+   "name": "Weak-axis strength, EC3 formula",
+   "value": 778.7452068825858,
+   "target": 778.7444660305745,
+   "tol": 0.02,
+   "unit": "kN",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Utilisation",
+   "value": 0.5136468211486654,
+   "target": 1.0,
+   "rule": "max",
+   "unit": "",
+   "ok": true
+  }
+ ],
+ "changes": [
+  "HEB100 utilisation 4.94: use HEB200"
+ ],
+ "results": [
+  [
+   "Section",
+   "HEB200",
+   ""
+  ],
+  [
+   "Equation set",
+   "EC3",
+   ""
+  ],
+  [
+   "Support of the equations",
+   "national",
+   ""
+  ],
+  [
+   "Weak-axis strength",
+   778.745207,
+   "kN"
+  ],
+  [
+   "Slenderness",
+   118.461873,
+   ""
+  ],
+  [
+   "Still to confirm",
+   "national annex values",
+   ""
+  ]
+ ],
+ "pictures": [
+  {
+   "kind": "outline",
+   "title": "HEB200, mm",
+   "paths": [
+    [
+     [
+      0,
+      0
+     ],
+     [
+      200.0,
+      0
+     ],
+     [
+      200.0,
+      15.0
+     ],
+     [
+      104.5,
+      15.0
+     ],
+     [
+      104.5,
+      185.0
+     ],
+     [
+      200.0,
+      185.0
+     ],
+     [
+      200.0,
+      200.0
+     ],
+     [
+      0,
+      200.0
+     ],
+     [
+      0,
+      185.0
+     ],
+     [
+      95.5,
+      185.0
+     ],
+     [
+      95.5,
+      15.0
+     ],
+     [
+      0,
+      15.0
+     ],
+     [
+      0,
+      0
+     ]
+    ]
+   ]
+  }
+ ],
+ "errors": [],
+ "outcome": "MET AFTER CHANGES",
+ "reference": [
+  {
+   "op": "cad.part_from_words",
+   "ok": true,
+   "fingerprint": "37d93e20800e60499438f79014a078117e6b092221a10f428026abb5c1882673",
+   "same": null
+  },
+  {
+   "op": "ai.learn_estimate",
+   "ok": true,
+   "fingerprint": "3303074f38b03fc4a793ee969a661bc2c2fa9ec2f89e140df64c92c2f233ccd1",
+   "same": null
+  }
+ ]
+}

@@ -1,0 +1,83 @@
+{
+ "number": 250,
+ "product": "cad",
+ "family": "Concrete beam",
+ "client": "Granite Systems 250 (fictional)",
+ "country": "IL",
+ "sector": "Process plant",
+ "seed": 7250,
+ "brief": [
+  [
+   "Part",
+   "Concrete beam"
+  ],
+  [
+   "Width",
+   "250 mm"
+  ],
+  [
+   "Design moment",
+   "190 kNm"
+  ],
+  [
+   "Design shear",
+   "110 kN"
+  ],
+  [
+   "Materials",
+   "concrete 35 MPa, bars 500 MPa"
+  ],
+  [
+   "Country",
+   "IL"
+  ]
+ ],
+ "runs": [
+  {
+   "op": "cad.concrete_beam_code_check",
+   "why": "wrong request, must be refused",
+   "seconds": 0.0001,
+   "error": null,
+   "refused": "No concrete equations are written for IL: no equations are written; SI 466 has its own strength values"
+  }
+ ],
+ "checks": [
+  {
+   "kind": "requirement",
+   "name": "Missing Israeli equations are refused, not guessed",
+   "text": "refused",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Reinforcement for the national code",
+   "text": "no result",
+   "ok": false
+  }
+ ],
+ "changes": [],
+ "results": [
+  [
+   "Result",
+   "No reinforcement: SI 466 equations are not written",
+   ""
+  ]
+ ],
+ "pictures": [],
+ "errors": [],
+ "outcome": "BRIEF NOT MET",
+ "reference": [
+  {
+   "op": "science.hertz",
+   "ok": true,
+   "fingerprint": "6fa7656d17b5866b889ec3b6051652500eced6e5574e1d8d27cdcf0fc1e1f3bf",
+   "same": true
+  },
+  {
+   "op": "science.heat_wall",
+   "ok": true,
+   "fingerprint": "47be9ca88c0d02eeeab286f6b043d9c3207b60cef0b6e90ce3403a89437aae94",
+   "same": true
+  }
+ ]
+}

@@ -1,0 +1,211 @@
+{
+ "number": 144,
+ "product": "cad",
+ "family": "L-bracket",
+ "client": "Granite Structures 144 (fictional)",
+ "country": "IR",
+ "sector": "Electrical cabinets",
+ "seed": 7144,
+ "brief": [
+  [
+   "Part",
+   "L-bracket"
+  ],
+  [
+   "Leg lengths",
+   "70 and 50 mm"
+  ],
+  [
+   "Width",
+   "40 mm"
+  ],
+  [
+   "Thickness",
+   "8 mm"
+  ],
+  [
+   "Bore",
+   "16 H7"
+  ],
+  [
+   "Inner corner radius",
+   "4 mm"
+  ]
+ ],
+ "runs": [
+  {
+   "op": "cad.persistent_names",
+   "why": "face names",
+   "seconds": 0.1036,
+   "error": null,
+   "input_sha256": "7aa6eb5b1d70a12aeecc7c0a8b665d169efa1d72f14ab468c6bb7e9034d206bb"
+  },
+  {
+   "op": "cad.persistent_names",
+   "why": "after rounding the corner",
+   "seconds": 0.1265,
+   "error": null,
+   "input_sha256": "89e167a6635f91483d5d4b513bc2ec706ada1d65011ed731c66b17e68f04905a"
+  },
+  {
+   "op": "cad.topology_audit",
+   "why": "volume",
+   "seconds": 0.1321,
+   "error": null,
+   "input_sha256": "89e167a6635f91483d5d4b513bc2ec706ada1d65011ed731c66b17e68f04905a"
+  },
+  {
+   "op": "cad.gdt_check",
+   "why": "tolerance scheme",
+   "seconds": 0.0806,
+   "error": null,
+   "input_sha256": "9a1afb8d21b549f34dce75115bc3d408d8bad70d489b20df1b31b610c63e97c2"
+  },
+  {
+   "op": "quality.iso_fit_limits",
+   "why": "bore limits",
+   "seconds": 0.0001,
+   "error": null,
+   "input_sha256": "069deef6c2aab3636b9d7757cc81af14c0fa10452baf017bc49c38686c45225f"
+  }
+ ],
+ "checks": [
+  {
+   "kind": "independent",
+   "name": "Volume with rounded corner",
+   "value": 34368.849736787655,
+   "target": 34368.849736787655,
+   "tol": 1e-05,
+   "unit": "mm³",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Tolerance scheme is complete",
+   "text": "complete",
+   "ok": true
+  },
+  {
+   "kind": "independent",
+   "name": "H7 upper limit",
+   "value": 18.0,
+   "target": 18.0,
+   "tol": 1e-09,
+   "unit": "µm",
+   "ok": true
+  }
+ ],
+ "changes": [],
+ "results": [
+  [
+   "Volume",
+   34368.849737,
+   "mm³"
+  ],
+  [
+   "Mass",
+   0.269795,
+   "kg"
+  ],
+  [
+   "Bore limits",
+   "16.000 to 16.018",
+   "mm"
+  ],
+  [
+   "Faces kept their names",
+   12,
+   "of 12"
+  ]
+ ],
+ "pictures": [
+  {
+   "kind": "outline",
+   "title": "Side view, mm",
+   "paths": [
+    [
+     [
+      0,
+      0
+     ],
+     [
+      70,
+      0
+     ],
+     [
+      70,
+      8
+     ],
+     [
+      12,
+      8
+     ],
+     [
+      12.0,
+      8.0
+     ],
+     [
+      11.219638711935486,
+      8.076858878387078
+     ],
+     [
+      10.469266270539642,
+      8.304481869954852
+     ],
+     [
+      9.777719067921591,
+      8.674121550789819
+     ],
+     [
+      9.17157287525381,
+      9.17157287525381
+     ],
+     [
+      8.674121550789819,
+      9.777719067921591
+     ],
+     [
+      8.304481869954852,
+      10.469266270539642
+     ],
+     [
+      8.076858878387078,
+      11.219638711935486
+     ],
+     [
+      8.0,
+      12.0
+     ],
+     [
+      8,
+      50
+     ],
+     [
+      0,
+      50
+     ],
+     [
+      0,
+      0
+     ]
+    ]
+   ]
+  }
+ ],
+ "errors": [],
+ "outcome": "MET FIRST TIME",
+ "reference": [
+  {
+   "op": "science.plate_buckling",
+   "ok": true,
+   "fingerprint": "c0c4e196da1342d391941183791b514c6b7f3939147a698bc665677e7c926630",
+   "same": true
+  },
+  {
+   "op": "science.fatigue",
+   "ok": true,
+   "fingerprint": "753a330410dc07386b7489b791316702422ecb5a1b61e29dae0757e7cc1ddd7b",
+   "same": true
+  }
+ ]
+}

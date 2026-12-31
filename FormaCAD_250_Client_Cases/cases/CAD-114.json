@@ -1,0 +1,159 @@
+{
+ "number": 114,
+ "product": "cad",
+ "family": "Cooling curve",
+ "client": "Umber Fabrication 114 (fictional)",
+ "country": "MY",
+ "sector": "Marine equipment",
+ "seed": 7114,
+ "brief": [
+  [
+   "Task",
+   "Cooling of a part: temperature in time"
+  ],
+  [
+   "Start and room",
+   "90 °C and 25 °C"
+  ],
+  [
+   "Largest error",
+   "0.01 °C"
+  ],
+  [
+   "Rule",
+   "Mathematics runs as the core model only"
+  ]
+ ],
+ "runs": [
+  {
+   "op": "ai.model_selector",
+   "why": "core, although upgraders are asked for",
+   "seconds": 0.0011,
+   "error": null,
+   "input_sha256": "1a2484005d1d3f465d86f4f01e46a285444842495f0c843aa41f850000a87ac9"
+  },
+  {
+   "op": "ai.model_selector",
+   "why": "core with tighter tolerance",
+   "seconds": 0.002,
+   "error": null,
+   "input_sha256": "68aba698e29f26af6e0db81f7f45a69eb9303278812cddfcff0506910e446455"
+  }
+ ],
+ "checks": [
+  {
+   "kind": "requirement",
+   "name": "Mathematics stays at the core, with or without permission",
+   "text": "yes",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Largest error against the exact formula",
+   "value": 1.7608670077606803e-08,
+   "target": 0.01,
+   "rule": "max",
+   "unit": "°C",
+   "ok": true
+  },
+  {
+   "kind": "independent",
+   "name": "End temperature",
+   "value": 48.91216368438039,
+   "target": 48.91216367614375,
+   "tol": 0.001,
+   "unit": "°C",
+   "ok": true
+  }
+ ],
+ "changes": [
+  "Core error 0.0232 °C is too large: tighter tolerance 1e-9 for the same core"
+ ],
+ "results": [
+  [
+   "Chosen model",
+   "core",
+   ""
+  ],
+  [
+   "Largest error",
+   0.0,
+   "°C"
+  ],
+  [
+   "Reason",
+   "core is final, mathematics: the equation of the user is solved as given",
+   ""
+  ]
+ ],
+ "pictures": [
+  {
+   "kind": "series",
+   "title": "Temperature in time",
+   "x": [
+    0.0,
+    1.0,
+    2.0,
+    3.0,
+    4.0,
+    5.0,
+    6.0,
+    7.0,
+    8.0,
+    9.0,
+    10.0,
+    11.0,
+    12.0,
+    13.0,
+    14.0,
+    15.0,
+    16.0,
+    17.0,
+    18.0,
+    19.0,
+    20.0
+   ],
+   "y": [
+    90.0,
+    86.8299125849463,
+    83.8144321547287,
+    80.9460184529313,
+    78.21749895023127,
+    75.62205090200325,
+    73.15318433833171,
+    70.80472581930617,
+    68.57080298720935,
+    66.44582986124621,
+    64.42449288321286,
+    62.5017376679936,
+    60.67275633997596,
+    58.93297549510212,
+    57.27804475200405,
+    55.70382592563202,
+    54.20638266291651,
+    52.7819705822589,
+    51.427027889966745,
+    50.1381665237353,
+    48.91216368438039
+   ],
+   "xl": "Time",
+   "yl": "Temperature, °C"
+  }
+ ],
+ "errors": [],
+ "outcome": "MET AFTER CHANGES",
+ "reference": [
+  {
+   "op": "cad.reconstruct_uv_surface",
+   "ok": true,
+   "fingerprint": "b23ae9d79bb58eee7cddafe96973dfe73da31d2507940c18a6a8504548ff64d0",
+   "same": true
+  },
+  {
+   "op": "science.mixed_finite_strain",
+   "ok": true,
+   "fingerprint": "c398586e31964b498d6100a55406879140146943016b0a967d135bdc2f52f9d0",
+   "same": true
+  }
+ ]
+}

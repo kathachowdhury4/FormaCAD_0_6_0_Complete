@@ -1,0 +1,155 @@
+{
+ "number": 146,
+ "product": "cad",
+ "family": "Pipe route",
+ "client": "Umber Engineering 146 (fictional)",
+ "country": "ZA",
+ "sector": "Machine building",
+ "seed": 7146,
+ "brief": [
+  [
+   "System",
+   "Cooling water pipe"
+  ],
+  [
+   "Route",
+   "5100 mm, 2300 mm, 1700 mm with two bends"
+  ],
+  [
+   "Flow",
+   "1 l/s"
+  ],
+  [
+   "Largest pressure loss",
+   "12000 Pa"
+  ]
+ ],
+ "runs": [
+  {
+   "op": "cad.pipe_route",
+   "why": "pipe solid",
+   "seconds": 1.1323,
+   "error": null,
+   "input_sha256": "497643227d4d19d82f4c1df378a5413516c5cd1a49971e10a5c9957cf5c5382f"
+  },
+  {
+   "op": "science.pipe_flow",
+   "why": "pressure loss",
+   "seconds": 0.0001,
+   "error": null,
+   "input_sha256": "b327615a53496960615d6b88f71a484f07147b5b80b52b63a030494b20334fe6"
+  }
+ ],
+ "checks": [
+  {
+   "kind": "independent",
+   "name": "Length with two bends",
+   "value": 9045.405292768311,
+   "target": 9045.405292768311,
+   "tol": 1e-09,
+   "unit": "mm",
+   "ok": true
+  },
+  {
+   "kind": "independent",
+   "name": "Volume of metal",
+   "value": 2940588.9679317586,
+   "target": 2940588.967931749,
+   "tol": 0.0001,
+   "unit": "mm³",
+   "ok": true
+  },
+  {
+   "kind": "independent",
+   "name": "Friction factor against the Haaland formula",
+   "value": 0.025913945777686746,
+   "target": 0.025602107540308717,
+   "tol": 0.03,
+   "unit": "",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Pressure loss",
+   "value": 2661.752434989082,
+   "target": 12000.0,
+   "rule": "max",
+   "unit": "Pa",
+   "ok": true
+  }
+ ],
+ "changes": [],
+ "results": [
+  [
+   "Pipe",
+   "42.4 × 2.6",
+   "mm"
+  ],
+  [
+   "Length",
+   9.045405,
+   "m"
+  ],
+  [
+   "Speed",
+   0.920077,
+   "m/s"
+  ],
+  [
+   "Reynolds number",
+   34158.415743,
+   ""
+  ],
+  [
+   "Loss",
+   2661.752435,
+   "Pa"
+  ]
+ ],
+ "pictures": [
+  {
+   "kind": "iso",
+   "title": "Pipe route, mm",
+   "paths": [
+    [
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      5100,
+      0,
+      0
+     ],
+     [
+      5100,
+      2300,
+      0
+     ],
+     [
+      5100,
+      2300,
+      1700
+     ]
+    ]
+   ]
+  }
+ ],
+ "errors": [],
+ "outcome": "MET FIRST TIME",
+ "reference": [
+  {
+   "op": "science.pipe_flow",
+   "ok": true,
+   "fingerprint": "9bc5ed6521403648070233bfae901b14d407ddd3271ae60dcbefe93c1e7a18a5",
+   "same": true
+  },
+  {
+   "op": "science.thermal_expansion",
+   "ok": true,
+   "fingerprint": "4d193ba08b9ca6a68e1ba7edc839d48aab78ce39c6563b7567910a77f7390f64",
+   "same": true
+  }
+ ]
+}

@@ -1,0 +1,212 @@
+{
+ "number": 150,
+ "product": "cad",
+ "family": "Sheet metal tray",
+ "client": "Yarrow Equipment 150 (fictional)",
+ "country": "CN",
+ "sector": "Energy equipment",
+ "seed": 7150,
+ "brief": [
+  [
+   "Part",
+   "Sheet metal tray"
+  ],
+  [
+   "Base",
+   "180 × 150 mm"
+  ],
+  [
+   "Walls",
+   "34 mm"
+  ],
+  [
+   "Sheet",
+   "2 mm"
+  ]
+ ],
+ "runs": [
+  {
+   "op": "cad.sheet_network",
+   "why": "unfold",
+   "seconds": 0.0032,
+   "error": null,
+   "input_sha256": "5bfb9367fb9a9c1867e0948b39ed262b08521729ad7b3985ad3e185e90b04a5a"
+  },
+  {
+   "op": "cad.bend_sequence",
+   "why": "bend order",
+   "seconds": 0.0252,
+   "error": null,
+   "input_sha256": "5bfb9367fb9a9c1867e0948b39ed262b08521729ad7b3985ad3e185e90b04a5a"
+  }
+ ],
+ "checks": [
+  {
+   "kind": "requirement",
+   "name": "Flat part without overlap",
+   "text": "yes",
+   "ok": true
+  },
+  {
+   "kind": "independent",
+   "name": "Same allowance in both directions",
+   "value": 3.7384952577718593,
+   "target": 3.7384952577718593,
+   "tol": 1e-06,
+   "unit": "mm",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Allowance above the inner arc",
+   "value": 3.7384952577718593,
+   "target": 2.356194490192345,
+   "rule": "min",
+   "unit": "mm",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Allowance below the centre arc",
+   "value": 3.7384952577718593,
+   "target": 3.9269908179872415,
+   "rule": "max",
+   "unit": "mm",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "A bend order without tool contact exists",
+   "text": "a → b → c → d",
+   "ok": true
+  }
+ ],
+ "changes": [],
+ "results": [
+  [
+   "Blank",
+   "255.5 × 225.5",
+   "mm"
+  ],
+  [
+   "Allowance",
+   3.738495,
+   "mm"
+  ],
+  [
+   "Part flips",
+   0,
+   ""
+  ]
+ ],
+ "pictures": [
+  {
+   "kind": "outline",
+   "title": "Flat pattern, mm",
+   "paths": [
+    [
+     [
+      0.0,
+      -3.7384952577718535
+     ],
+     [
+      0.0,
+      0.0
+     ],
+     [
+      -3.7384952577718535,
+      0.0
+     ],
+     [
+      -37.73849525777185,
+      0.0
+     ],
+     [
+      -37.73849525777185,
+      150.0
+     ],
+     [
+      -3.7384952577718535,
+      150.0
+     ],
+     [
+      0.0,
+      150.0
+     ],
+     [
+      0.0,
+      153.73849525777186
+     ],
+     [
+      0.0,
+      187.73849525777186
+     ],
+     [
+      180.0,
+      187.73849525777186
+     ],
+     [
+      180.0,
+      153.73849525777186
+     ],
+     [
+      180.0,
+      150.0
+     ],
+     [
+      183.73849525777186,
+      150.0
+     ],
+     [
+      217.73849525777186,
+      150.0
+     ],
+     [
+      217.73849525777186,
+      0.0
+     ],
+     [
+      183.73849525777186,
+      0.0
+     ],
+     [
+      180.0,
+      0.0
+     ],
+     [
+      180.0,
+      -3.7384952577718535
+     ],
+     [
+      180.0,
+      -37.73849525777185
+     ],
+     [
+      0.0,
+      -37.73849525777185
+     ],
+     [
+      0.0,
+      -3.7384952577718535
+     ]
+    ]
+   ]
+  }
+ ],
+ "errors": [],
+ "outcome": "MET FIRST TIME",
+ "reference": [
+  {
+   "op": "cad.pipe_route",
+   "ok": true,
+   "fingerprint": "9a9f47f4bc82b4d8fae6903b3baa524f5398134e70ca84d380b75bbfb11942dd",
+   "same": true
+  },
+  {
+   "op": "cad.model_difference",
+   "ok": true,
+   "fingerprint": "9b8b952df0385be44184f3b3382f03ac5b30f832f734ff7e5d02b5f153e72aa8",
+   "same": true
+  }
+ ]
+}

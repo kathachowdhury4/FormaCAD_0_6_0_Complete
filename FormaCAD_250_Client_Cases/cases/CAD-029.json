@@ -1,0 +1,195 @@
+{
+ "number": 29,
+ "product": "cad",
+ "family": "Stored model",
+ "client": "Westbrook Machines 029 (fictional)",
+ "country": "MY",
+ "sector": "Farm machinery",
+ "seed": 7029,
+ "brief": [
+  [
+   "Part",
+   "Cooling fin"
+  ],
+  [
+   "Air side",
+   "20 W/m²K at 295 K"
+  ],
+  [
+   "Fin",
+   "80 mm long, 200 mm² section"
+  ],
+  [
+   "Base temperature",
+   "400 K"
+  ],
+  [
+   "Measured value",
+   "16.82 W"
+  ],
+  [
+   "Permission for the upgrade",
+   "yes"
+  ]
+ ],
+ "runs": [
+  {
+   "op": "models.principles",
+   "why": "which science is needed",
+   "seconds": 0.07,
+   "error": null,
+   "input_sha256": "5e178acabe75315d80eeae809a21c38034e2121874ebcf2a5a9b86178546d743"
+  },
+  {
+   "op": "models.search",
+   "why": "find the model",
+   "seconds": 0.0679,
+   "error": null,
+   "input_sha256": "d4f161804e05ef71e4bd00894e98809da14080b6311a3162406b102b2d4d3e50"
+  },
+  {
+   "op": "models.describe",
+   "why": "equation and tested range",
+   "seconds": 0.0003,
+   "error": null,
+   "input_sha256": "ca4eebbe96f05be177b6e213187eb6b96dee1b900e932333df26aa39e48f55e2"
+  },
+  {
+   "op": "models.run",
+   "why": "core, then upgrade",
+   "seconds": 0.3042,
+   "error": null,
+   "input_sha256": "f8254b3dbd61fa8ce9936877f42225f5081b6c3d0bd8a0d2dcfae5660e697cc2"
+  },
+  {
+   "op": "models.run",
+   "why": "wrong request, must be refused",
+   "seconds": 0.3128,
+   "error": null,
+   "refused": "Solver rejected request: InputError: Invalid h: expected 10..300"
+  }
+ ],
+ "checks": [
+  {
+   "kind": "requirement",
+   "name": "Guide names the needed steps and gives reasons",
+   "text": "yes",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "All client values belong to the model",
+   "text": "yes",
+   "ok": true
+  },
+  {
+   "kind": "independent",
+   "name": "Heat of one fin, core",
+   "value": 16.752293682408492,
+   "target": 16.752314491382283,
+   "tol": 0.002,
+   "unit": "W",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Core against its own reference",
+   "value": 1.2421551542035567e-06,
+   "target": 0.002,
+   "rule": "max",
+   "unit": "",
+   "ok": true
+  },
+  {
+   "kind": "independent",
+   "name": "Heat of one fin, with the added effect",
+   "value": 16.83651857178603,
+   "target": 16.836539486122636,
+   "tol": 0.005,
+   "unit": "W",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Upgrade used only if it is closer to the measurement",
+   "text": "yes",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Value outside the tested range is refused",
+   "text": "refused",
+   "ok": true
+  }
+ ],
+ "changes": [],
+ "results": [
+  [
+   "Heat of one fin",
+   16.836519,
+   "W"
+  ],
+  [
+   "Chosen model",
+   "upgraded",
+   ""
+  ],
+  [
+   "Core value",
+   16.752294,
+   "W"
+  ],
+  [
+   "Upgraded value",
+   16.836519,
+   "W"
+  ],
+  [
+   "Measured",
+   16.822159,
+   "W"
+  ],
+  [
+   "Reason",
+   "distance from the measured value: 0.0144 instead of 0.0699",
+   ""
+  ]
+ ],
+ "pictures": [
+  {
+   "kind": "bars",
+   "title": "Heat of one fin by source",
+   "rows": [
+    [
+     "Core model",
+     16.752293682408492
+    ],
+    [
+     "With added effect",
+     16.83651857178603
+    ],
+    [
+     "Measured",
+     16.822158764902827
+    ]
+   ],
+   "xl": "W"
+  }
+ ],
+ "errors": [],
+ "outcome": "MET FIRST TIME",
+ "reference": [
+  {
+   "op": "science.elliptic_rectangle",
+   "ok": true,
+   "fingerprint": "e8df018d19d70d8d3d876a956a977f817c38e5ae425fc568e9d7030cd8b95c21",
+   "same": true
+  },
+  {
+   "op": "science.darcy_series",
+   "ok": true,
+   "fingerprint": "3b60cfaa1cc535b73373cf781c228c0bda9049416441553c27d335953f0f1aae",
+   "same": true
+  }
+ ]
+}

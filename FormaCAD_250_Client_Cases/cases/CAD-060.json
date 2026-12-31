@@ -1,0 +1,211 @@
+{
+ "number": 60,
+ "product": "cad",
+ "family": "L-bracket",
+ "client": "Pinnacle Fabrication 060 (fictional)",
+ "country": "IL",
+ "sector": "Steel construction",
+ "seed": 7060,
+ "brief": [
+  [
+   "Part",
+   "L-bracket"
+  ],
+  [
+   "Leg lengths",
+   "130 and 50 mm"
+  ],
+  [
+   "Width",
+   "40 mm"
+  ],
+  [
+   "Thickness",
+   "8 mm"
+  ],
+  [
+   "Bore",
+   "10 H7"
+  ],
+  [
+   "Inner corner radius",
+   "5 mm"
+  ]
+ ],
+ "runs": [
+  {
+   "op": "cad.persistent_names",
+   "why": "face names",
+   "seconds": 0.1533,
+   "error": null,
+   "input_sha256": "d5f70d820cacf16d57af28e031105858e83f90c4fceb3a6735549e5df343e235"
+  },
+  {
+   "op": "cad.persistent_names",
+   "why": "after rounding the corner",
+   "seconds": 0.1947,
+   "error": null,
+   "input_sha256": "5f32b8b1336038a2d132bdb42bcd0017fadbdb4dc77aa30095e55a306dab2f3d"
+  },
+  {
+   "op": "cad.topology_audit",
+   "why": "volume",
+   "seconds": 0.2028,
+   "error": null,
+   "input_sha256": "5f32b8b1336038a2d132bdb42bcd0017fadbdb4dc77aa30095e55a306dab2f3d"
+  },
+  {
+   "op": "cad.gdt_check",
+   "why": "tolerance scheme",
+   "seconds": 0.1223,
+   "error": null,
+   "input_sha256": "7166676c328eb2110c995db5147a8eb52a563356121a25fcd70940f5c6a1fcaf"
+  },
+  {
+   "op": "quality.iso_fit_limits",
+   "why": "bore limits",
+   "seconds": 0.0002,
+   "error": null,
+   "input_sha256": "b03ac3e7eb3aa5279992223819002a1d9696e9d7f8eac14a46389d043226c7c7"
+  }
+ ],
+ "checks": [
+  {
+   "kind": "independent",
+   "name": "Volume with rounded corner",
+   "value": 54626.28330588459,
+   "target": 54626.28330588459,
+   "tol": 1e-05,
+   "unit": "mm³",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Tolerance scheme is complete",
+   "text": "complete",
+   "ok": true
+  },
+  {
+   "kind": "independent",
+   "name": "H7 upper limit",
+   "value": 15.0,
+   "target": 15.0,
+   "tol": 1e-09,
+   "unit": "µm",
+   "ok": true
+  }
+ ],
+ "changes": [],
+ "results": [
+  [
+   "Volume",
+   54626.283306,
+   "mm³"
+  ],
+  [
+   "Mass",
+   0.428816,
+   "kg"
+  ],
+  [
+   "Bore limits",
+   "10.000 to 10.015",
+   "mm"
+  ],
+  [
+   "Faces kept their names",
+   12,
+   "of 12"
+  ]
+ ],
+ "pictures": [
+  {
+   "kind": "outline",
+   "title": "Side view, mm",
+   "paths": [
+    [
+     [
+      0,
+      0
+     ],
+     [
+      130,
+      0
+     ],
+     [
+      130,
+      8
+     ],
+     [
+      13,
+      8
+     ],
+     [
+      13.0,
+      8.0
+     ],
+     [
+      12.024548389919358,
+      8.096073597983848
+     ],
+     [
+      11.08658283817455,
+      8.380602337443566
+     ],
+     [
+      10.22214883490199,
+      8.842651938487274
+     ],
+     [
+      9.464466094067262,
+      9.464466094067262
+     ],
+     [
+      8.842651938487274,
+      10.222148834901988
+     ],
+     [
+      8.380602337443566,
+      11.08658283817455
+     ],
+     [
+      8.096073597983848,
+      12.024548389919358
+     ],
+     [
+      8.0,
+      13.0
+     ],
+     [
+      8,
+      50
+     ],
+     [
+      0,
+      50
+     ],
+     [
+      0,
+      0
+     ]
+    ]
+   ]
+  }
+ ],
+ "errors": [],
+ "outcome": "MET FIRST TIME",
+ "reference": [
+  {
+   "op": "ai.anomaly",
+   "ok": true,
+   "fingerprint": "44f103a95d30ef15d445a7aad93d26fa531d168646827aa26affaef8efa55160",
+   "same": true
+  },
+  {
+   "op": "cad.persistent_names",
+   "ok": true,
+   "fingerprint": "1b0d2f89ff9663e08b0d34a50271b8671197ed470231bd0e912f9d7701d6f81f",
+   "same": true
+  }
+ ]
+}

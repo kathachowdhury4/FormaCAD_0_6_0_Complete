@@ -1,0 +1,149 @@
+{
+ "number": 26,
+ "product": "cad",
+ "family": "Hopper",
+ "client": "Aster Instruments 026 (fictional)",
+ "country": "FR",
+ "sector": "Medical equipment",
+ "seed": 7026,
+ "brief": [
+  [
+   "Part",
+   "Hopper, solid model of the content"
+  ],
+  [
+   "Top and bottom",
+   "550 mm and 120 mm square"
+  ],
+  [
+   "Height",
+   "450 mm"
+  ],
+  [
+   "Wall angle",
+   "at least 55 degrees"
+  ]
+ ],
+ "runs": [
+  {
+   "op": "cad.polygon_loft",
+   "why": "loft",
+   "seconds": 0.0173,
+   "error": null,
+   "input_sha256": "c3286a975bd4a579902fe9613fda947beb07862e20c01b7360bbc6933985bcee"
+  },
+  {
+   "op": "cad.topology_audit",
+   "why": "solid check",
+   "seconds": 0.0174,
+   "error": null,
+   "input_sha256": "41225f68c81f23c4b77fac0071aafdcc60ac36008b35cbc96f5a0403aa3a8fa4"
+  },
+  {
+   "op": "cad.draft_screen",
+   "why": "wall slope",
+   "seconds": 0.0184,
+   "error": null,
+   "input_sha256": "41225f68c81f23c4b77fac0071aafdcc60ac36008b35cbc96f5a0403aa3a8fa4"
+  }
+ ],
+ "checks": [
+  {
+   "kind": "independent",
+   "name": "Volume of a truncated pyramid",
+   "value": 57435000.00000001,
+   "target": 57435000.0,
+   "tol": 1e-06,
+   "unit": "mm³",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Wall angle",
+   "value": 64.46256560936368,
+   "target": 55.0,
+   "rule": "min",
+   "unit": "degrees",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Closed solid",
+   "text": "yes",
+   "ok": true
+  },
+  {
+   "kind": "independent",
+   "name": "Slope from the face normals",
+   "value": 64.46256560936368,
+   "target": 64.46256560936368,
+   "tol": 0.01,
+   "unit": "degrees",
+   "ok": true
+  }
+ ],
+ "changes": [],
+ "results": [
+  [
+   "Height",
+   450,
+   "mm"
+  ],
+  [
+   "Content",
+   57.435,
+   "litres"
+  ],
+  [
+   "Wall angle",
+   64.462566,
+   "degrees"
+  ]
+ ],
+ "pictures": [
+  {
+   "kind": "outline",
+   "title": "Side view, mm",
+   "paths": [
+    [
+     [
+      -60.0,
+      0
+     ],
+     [
+      60.0,
+      0
+     ],
+     [
+      275.0,
+      450
+     ],
+     [
+      -275.0,
+      450
+     ],
+     [
+      -60.0,
+      0
+     ]
+    ]
+   ]
+  }
+ ],
+ "errors": [],
+ "outcome": "MET FIRST TIME",
+ "reference": [
+  {
+   "op": "science.scalar_root",
+   "ok": true,
+   "fingerprint": "62dcb946d3fdf7db74c207a2d2e8c314e0f3764c159ce86f94a1d22a555a43c8",
+   "same": true
+  },
+  {
+   "op": "ai.local_optimization",
+   "ok": true,
+   "fingerprint": "45a4d5b6355d65b02143551a78055f8c88de2dfe868cc1cbbc4df02e504281d4",
+   "same": true
+  }
+ ]
+}

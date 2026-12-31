@@ -1,0 +1,187 @@
+{
+ "number": 124,
+ "product": "cad",
+ "family": "Steel column",
+ "client": "Pinnacle Automation 124 (fictional)",
+ "country": "PK",
+ "sector": "Marine equipment",
+ "seed": 7124,
+ "brief": [
+  [
+   "Part",
+   "Steel column, HEB"
+  ],
+  [
+   "Length",
+   "4.75 m, pinned"
+  ],
+  [
+   "Load",
+   "2200 kN"
+  ],
+  [
+   "Steel",
+   "yield 355 MPa"
+  ],
+  [
+   "Country",
+   "PK"
+  ]
+ ],
+ "runs": [
+  {
+   "op": "cad.section_library",
+   "why": "candidates",
+   "seconds": 0.0005,
+   "error": null,
+   "input_sha256": "f77b0899b9507a7fc2d342a0cc6b63289d61f56203d4d09d5c0b69f799238d94"
+  },
+  {
+   "op": "cad.steel_member_code_check",
+   "why": "member check",
+   "seconds": 1.7029,
+   "error": null,
+   "input_sha256": "27fcb5a17f849896de1a295b5ae6c92685ac2bcdc53128158aa3e5bf95d19fba"
+  },
+  {
+   "op": "cad.steel_member_code_check",
+   "why": "member check",
+   "seconds": 1.6944,
+   "error": null,
+   "input_sha256": "4475fcaa414833d712289913bf5b165f0537f2580afeec36e1ec09f8c77eacb3"
+  }
+ ],
+ "checks": [
+  {
+   "kind": "independent",
+   "name": "Weak-axis strength, AISC360 formula",
+   "value": 2557.4195215589057,
+   "target": 2557.4145473058215,
+   "tol": 0.02,
+   "unit": "kN",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Utilisation",
+   "value": 0.8602421235366827,
+   "target": 1.0,
+   "rule": "max",
+   "unit": "",
+   "ok": true
+  }
+ ],
+ "changes": [
+  "HEB100 utilisation 19.05: use HEB260"
+ ],
+ "results": [
+  [
+   "Section",
+   "HEB260",
+   ""
+  ],
+  [
+   "Equation set",
+   "AISC360",
+   ""
+  ],
+  [
+   "Support of the equations",
+   "adopted",
+   ""
+  ],
+  [
+   "Weak-axis strength",
+   2557.419522,
+   "kN"
+  ],
+  [
+   "Slenderness",
+   72.151026,
+   ""
+  ],
+  [
+   "Still to confirm",
+   "edition named by the code",
+   ""
+  ]
+ ],
+ "pictures": [
+  {
+   "kind": "outline",
+   "title": "HEB260, mm",
+   "paths": [
+    [
+     [
+      0,
+      0
+     ],
+     [
+      260.0,
+      0
+     ],
+     [
+      260.0,
+      17.5
+     ],
+     [
+      135.0,
+      17.5
+     ],
+     [
+      135.0,
+      242.5
+     ],
+     [
+      260.0,
+      242.5
+     ],
+     [
+      260.0,
+      260.0
+     ],
+     [
+      0,
+      260.0
+     ],
+     [
+      0,
+      242.5
+     ],
+     [
+      125.0,
+      242.5
+     ],
+     [
+      125.0,
+      17.5
+     ],
+     [
+      0,
+      17.5
+     ],
+     [
+      0,
+      0
+     ]
+    ]
+   ]
+  }
+ ],
+ "errors": [],
+ "outcome": "MET AFTER CHANGES",
+ "reference": [
+  {
+   "op": "cam.robot_path",
+   "ok": true,
+   "fingerprint": "33455f19cdac43583751e203a3ddf107bced31fe49fec02330aa894f77d04781",
+   "same": true
+  },
+  {
+   "op": "science.nonlinear_truss_transient",
+   "ok": true,
+   "fingerprint": "47674d06cc6fb38d539d9e284375ee3a2420df75bfa8abb539e1e1606d52bf47",
+   "same": true
+  }
+ ]
+}

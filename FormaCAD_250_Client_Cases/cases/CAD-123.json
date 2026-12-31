@@ -1,0 +1,169 @@
+{
+ "number": 123,
+ "product": "cad",
+ "family": "Portal frame",
+ "client": "Indigo Equipment 123 (fictional)",
+ "country": "BR",
+ "sector": "Packaging machines",
+ "seed": 7123,
+ "brief": [
+  [
+   "Structure",
+   "Steel portal frame"
+  ],
+  [
+   "Span and height",
+   "7.5 m, 4.0 m"
+  ],
+  [
+   "Roof load",
+   "18 kN/m"
+  ],
+  [
+   "Side load",
+   "10 kN"
+  ],
+  [
+   "Steel",
+   "yield 275 MPa"
+  ],
+  [
+   "Country",
+   "BR"
+  ]
+ ],
+ "runs": [
+  {
+   "op": "cad.frame_code_check",
+   "why": "analysis and member design",
+   "seconds": 6.8401,
+   "error": null,
+   "input_sha256": "0f4e701c6851c28f5022af487c11e94b0957e6ed375ea36d0ea08699cee32d46"
+  },
+  {
+   "op": "cad.section_library",
+   "why": "section data",
+   "seconds": 0.0006,
+   "error": null,
+   "input_sha256": "828055be660fe2ca4e5c0363f86b72e99f3fcd489a49502100b29375ac9306bf"
+  },
+  {
+   "op": "cad.section_library",
+   "why": "section data",
+   "seconds": 0.0004,
+   "error": null,
+   "input_sha256": "f77b0899b9507a7fc2d342a0cc6b63289d61f56203d4d09d5c0b69f799238d94"
+  },
+  {
+   "op": "cad.frame_detailing",
+   "why": "cut lengths",
+   "seconds": 0.4835,
+   "error": null,
+   "input_sha256": "14d71fdebcf9cea84e83606a450a7e6e8ae16dc90df475a949974e80eb53304d"
+  }
+ ],
+ "checks": [
+  {
+   "kind": "requirement",
+   "name": "Every member checked and passed",
+   "text": "yes",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Largest utilisation",
+   "value": 0.8430624903926939,
+   "target": 1.0,
+   "rule": "max",
+   "unit": "",
+   "ok": true
+  },
+  {
+   "kind": "independent",
+   "name": "Steel mass from areas",
+   "value": 856.4324420001541,
+   "target": 856.432331,
+   "tol": 0.01,
+   "unit": "kg",
+   "ok": true
+  }
+ ],
+ "changes": [
+  "3 rounds of heavier sections: utilisation 4.75 → 0.84"
+ ],
+ "results": [
+  [
+   "Equation set",
+   "NBR8800",
+   ""
+  ],
+  [
+   "Support of the equations",
+   "written",
+   ""
+  ],
+  [
+   "column1",
+   "HEA220",
+   ""
+  ],
+  [
+   "beam",
+   "HEA240",
+   ""
+  ],
+  [
+   "column2",
+   "HEA220",
+   ""
+  ],
+  [
+   "Beam cut length",
+   7500.0,
+   "mm"
+  ]
+ ],
+ "pictures": [
+  {
+   "kind": "outline",
+   "title": "Frame, mm",
+   "paths": [
+    [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      4000
+     ],
+     [
+      7500,
+      4000
+     ],
+     [
+      7500,
+      0
+     ]
+    ]
+   ],
+   "thick": 1
+  }
+ ],
+ "errors": [],
+ "outcome": "MET AFTER CHANGES",
+ "reference": [
+  {
+   "op": "science.elastic_contact",
+   "ok": true,
+   "fingerprint": "2e08088d7814d7880c855c386f054475409e6f728c071dced8c867f8d295a21c",
+   "same": true
+  },
+  {
+   "op": "science.j2_material",
+   "ok": true,
+   "fingerprint": "e8a68062be660bed51c5f16122c607eee141f1410aedb3124a32fcef587ee64b",
+   "same": true
+  }
+ ]
+}

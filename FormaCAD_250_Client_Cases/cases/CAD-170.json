@@ -1,0 +1,150 @@
+{
+ "number": 170,
+ "product": "cad",
+ "family": "Cooling curve",
+ "client": "Orchard Structures 170 (fictional)",
+ "country": "FR",
+ "sector": "Medical equipment",
+ "seed": 7170,
+ "brief": [
+  [
+   "Task",
+   "Cooling of a part: temperature in time"
+  ],
+  [
+   "Start and room",
+   "90 °C and 20 °C"
+  ],
+  [
+   "Largest error",
+   "0.01 °C"
+  ],
+  [
+   "Rule",
+   "Mathematics runs as the core model only"
+  ]
+ ],
+ "runs": [
+  {
+   "op": "ai.model_selector",
+   "why": "core, although upgraders are asked for",
+   "seconds": 0.0013,
+   "error": null,
+   "input_sha256": "5b4396f9ded0ecc2348d289506b731b8832f78cb5a2cb536ff7684b0692e3402"
+  }
+ ],
+ "checks": [
+  {
+   "kind": "requirement",
+   "name": "Mathematics stays at the core, with or without permission",
+   "text": "yes",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Largest error against the exact formula",
+   "value": 0.002940629937796757,
+   "target": 0.01,
+   "rule": "max",
+   "unit": "°C",
+   "ok": true
+  },
+  {
+   "kind": "independent",
+   "name": "End temperature",
+   "value": 29.474502642974876,
+   "target": 29.47346982656289,
+   "tol": 0.001,
+   "unit": "°C",
+   "ok": true
+  }
+ ],
+ "changes": [],
+ "results": [
+  [
+   "Chosen model",
+   "core",
+   ""
+  ],
+  [
+   "Largest error",
+   0.002941,
+   "°C"
+  ],
+  [
+   "Reason",
+   "core is final, mathematics: the equation of the user is solved as given",
+   ""
+  ]
+ ],
+ "pictures": [
+  {
+   "kind": "series",
+   "title": "Temperature in time",
+   "x": [
+    0.0,
+    2.0,
+    4.0,
+    6.0,
+    8.0,
+    10.0,
+    12.0,
+    14.0,
+    16.0,
+    18.0,
+    20.0,
+    22.0,
+    24.0,
+    26.0,
+    28.0,
+    30.0,
+    32.0,
+    34.0,
+    36.0,
+    38.0,
+    40.0
+   ],
+   "y": [
+    90.0,
+    83.3384351245938,
+    77.30936829713626,
+    71.85433481778244,
+    66.91982808512907,
+    62.45618689604804,
+    58.417595445686324,
+    54.762120722168156,
+    51.453251807552554,
+    48.45937916632165,
+    45.751142452608214,
+    43.301301397696264,
+    41.08473581002109,
+    39.07845990106926,
+    37.26237338858046,
+    35.61916538627256,
+    34.13277910371236,
+    32.78828829449503,
+    31.571897256244217,
+    30.470944769124966,
+    29.474502642974876
+   ],
+   "xl": "Time",
+   "yl": "Temperature, °C"
+  }
+ ],
+ "errors": [],
+ "outcome": "MET FIRST TIME",
+ "reference": [
+  {
+   "op": "cad.variant_bom",
+   "ok": true,
+   "fingerprint": "fe27e2e0638dc6c2616048c85480a4170c75e32c6ab084d3e2cfabe69c7fbae2",
+   "same": true
+  },
+  {
+   "op": "cad.bom_reconcile",
+   "ok": true,
+   "fingerprint": "b9fadcacda2685753fc2d253516f907ce534153f1b439a2c269ba40949cff8dd",
+   "same": true
+  }
+ ]
+}

@@ -1,0 +1,213 @@
+{
+ "number": 73,
+ "product": "cad",
+ "family": "Crank and rocker",
+ "client": "Granite Systems 073 (fictional)",
+ "country": "AU",
+ "sector": "Energy equipment",
+ "seed": 7073,
+ "brief": [
+  [
+   "Mechanism",
+   "Crank and rocker"
+  ],
+  [
+   "Lengths",
+   "100, 30, 95, 85 mm"
+  ],
+  [
+   "Motion",
+   "full turn of the crank"
+  ],
+  [
+   "Transmission angle",
+   "at least 40 degrees"
+  ]
+ ],
+ "runs": [
+  {
+   "op": "cad.four_bar",
+   "why": "positions",
+   "seconds": 0.0004,
+   "error": null,
+   "input_sha256": "7586da514e57acd2374c03c5711d7d557d1f6be7a4d3e5254694946a973f5b2e"
+  }
+ ],
+ "checks": [
+  {
+   "kind": "requirement",
+   "name": "Closed in every position",
+   "text": "yes",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Grashof condition",
+   "text": "yes",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Transmission angle",
+   "value": 45.34901483399048,
+   "target": 40.0,
+   "rule": "min",
+   "unit": "degrees",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Largest length error of coupler and rocker",
+   "value": 2.842170943040401e-14,
+   "target": 1e-06,
+   "rule": "max",
+   "unit": "mm",
+   "ok": true
+  }
+ ],
+ "changes": [],
+ "results": [
+  [
+   "Crank",
+   30,
+   "mm"
+  ],
+  [
+   "Rocker swing",
+   43.620871,
+   "degrees"
+  ]
+ ],
+ "pictures": [
+  {
+   "kind": "outline",
+   "title": "Positions, mm",
+   "paths": [
+    [
+     [
+      0,
+      0
+     ],
+     [
+      30.0,
+      0.0
+     ],
+     [
+      77.85714285714286,
+      82.06518066482899
+     ],
+     [
+      100.0,
+      0
+     ]
+    ],
+    [
+     [
+      0,
+      0
+     ],
+     [
+      15.000000000000004,
+      25.980762113533157
+     ],
+     [
+      89.91488980419167,
+      84.39958857920102
+     ],
+     [
+      100.0,
+      0
+     ]
+    ],
+    [
+     [
+      0,
+      0
+     ],
+     [
+      -14.999999999999993,
+      25.98076211353316
+     ],
+     [
+      64.87854228802004,
+      77.40467174651411
+     ],
+     [
+      100.0,
+      0
+     ]
+    ],
+    [
+     [
+      0,
+      0
+     ],
+     [
+      -30.0,
+      3.67394039744206e-15
+     ],
+     [
+      41.92307692307692,
+      62.06505462752096
+     ],
+     [
+      100.0,
+      0
+     ]
+    ],
+    [
+     [
+      0,
+      0
+     ],
+     [
+      -15.000000000000014,
+      -25.980762113533153
+     ],
+     [
+      35.01354404291521,
+      54.78832487070468
+     ],
+     [
+      100.0,
+      0
+     ]
+    ],
+    [
+     [
+      0,
+      0
+     ],
+     [
+      15.000000000000004,
+      -25.980762113533157
+     ],
+     [
+      44.45219880340328,
+      64.33849378267543
+     ],
+     [
+      100.0,
+      0
+     ]
+    ]
+   ]
+  }
+ ],
+ "errors": [],
+ "outcome": "MET FIRST TIME",
+ "reference": [
+  {
+   "op": "cad.frame_code_check",
+   "ok": true,
+   "fingerprint": "edeb6d08d5f4b3154a25310c1f4e09b47b4c13400937e407ab0f57d15d4e889a",
+   "same": true
+  },
+  {
+   "op": "cad.steel_member_code_check",
+   "ok": true,
+   "fingerprint": "b758a1d07c54fdb7d759b9a5208f29807db0b3b3e29a04971b18a859129aad83",
+   "same": true
+  }
+ ]
+}

@@ -1,0 +1,183 @@
+{
+ "number": 205,
+ "product": "cad",
+ "family": "Bent sheet angle",
+ "client": "Kestrel Automation 205 (fictional)",
+ "country": "MX",
+ "sector": "Steel construction",
+ "seed": 7205,
+ "brief": [
+  [
+   "Part",
+   "Bent sheet angle"
+  ],
+  [
+   "Flanges",
+   "25 and 50 mm"
+  ],
+  [
+   "Width",
+   "60 mm"
+  ],
+  [
+   "Sheet",
+   "1.5 mm, inner radius 4 mm"
+  ]
+ ],
+ "runs": [
+  {
+   "op": "cad.sheet_bend",
+   "why": "unfold",
+   "seconds": 0.0277,
+   "error": null,
+   "input_sha256": "673b7d1aaad5ea147d6f1663fbd8dd6abaa876cf257a87e1d17eb501e0d3c67b"
+  },
+  {
+   "op": "cad.multi_bend",
+   "why": "Z variant",
+   "seconds": 0.038,
+   "error": null,
+   "input_sha256": "5c1605595dd40ebf6b5dd6f8dcbfa7985518456d11323a54a17e6212a3c20731"
+  },
+  {
+   "op": "cad.sheet_network",
+   "why": "flat outline",
+   "seconds": 0.0009,
+   "error": null,
+   "input_sha256": "d81e15ffe813b9b8cddea30b5b697b70a924da279ee17ff7b26a3156752739d7"
+  }
+ ],
+ "checks": [
+  {
+   "kind": "independent",
+   "name": "Flat length",
+   "value": 82.06072948894305,
+   "target": 82.06072948894305,
+   "tol": 1e-09,
+   "unit": "mm",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "K factor is physical",
+   "value": 0.33000000000000007,
+   "target": 0.3,
+   "rule": "min",
+   "unit": "",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "K factor is physical",
+   "value": 0.33000000000000007,
+   "target": 0.5,
+   "rule": "max",
+   "unit": "",
+   "ok": true
+  },
+  {
+   "kind": "independent",
+   "name": "Volume of the bent part",
+   "value": 7421.515429704818,
+   "target": 7421.515429704818,
+   "tol": 1e-06,
+   "unit": "mm³",
+   "ok": true
+  },
+  {
+   "kind": "independent",
+   "name": "Two bends in the Z variant",
+   "value": 114.1214589778861,
+   "target": 114.12145897788612,
+   "tol": 1e-09,
+   "unit": "mm",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Flat part without overlap",
+   "text": "yes",
+   "ok": true
+  }
+ ],
+ "changes": [],
+ "results": [
+  [
+   "Flat length",
+   82.060729,
+   "mm"
+  ],
+  [
+   "Bend allowance",
+   7.060729,
+   "mm"
+  ],
+  [
+   "K factor",
+   0.33,
+   ""
+  ]
+ ],
+ "pictures": [
+  {
+   "kind": "outline",
+   "title": "Flat pattern, mm",
+   "paths": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      25.0
+     ],
+     [
+      0.0,
+      32.31991088286422
+     ],
+     [
+      0.0,
+      82.31991088286422
+     ],
+     [
+      60.0,
+      82.31991088286422
+     ],
+     [
+      60.0,
+      32.31991088286422
+     ],
+     [
+      60.0,
+      25.0
+     ],
+     [
+      60.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0
+     ]
+    ]
+   ]
+  }
+ ],
+ "errors": [],
+ "outcome": "MET FIRST TIME",
+ "reference": [
+  {
+   "op": "cad.sheet_metal_part",
+   "ok": true,
+   "fingerprint": "29103074e80c0be3d6a5fddc83730e1994205354c0698bf528594f2453920fb7",
+   "same": null
+  },
+  {
+   "op": "cad.flat_pattern_file",
+   "ok": true,
+   "fingerprint": "cb5051aac733a18f3f7e23f88abb4d9316a6270122433ce81eb7c9a0b574800a",
+   "same": null
+  }
+ ]
+}

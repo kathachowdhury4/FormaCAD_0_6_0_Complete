@@ -1,0 +1,76 @@
+{
+  "name": "bogie frame and suspension bracket synthetic fixture",
+  "industry": 6,
+  "features": [
+    {
+      "id": "base",
+      "op": "base",
+      "shape": {
+        "type": "box",
+        "width": 110,
+        "depth": 45,
+        "height": 15
+      }
+    },
+    {
+      "id": "lightening",
+      "op": "cut",
+      "shape": {
+        "type": "extrude",
+        "points": [
+          [
+            38.5,
+            15.749999999999998
+          ],
+          [
+            71.5,
+            15.749999999999998
+          ],
+          [
+            55.0,
+            31.499999999999996
+          ]
+        ],
+        "height": 15
+      }
+    },
+    {
+      "id": "hole1",
+      "op": "cut",
+      "shape": {
+        "type": "cylinder",
+        "radius": 2.475,
+        "height": 15,
+        "at": [
+          24.2,
+          11.25,
+          0
+        ]
+      }
+    },
+    {
+      "id": "hole2",
+      "op": "cut",
+      "shape": {
+        "type": "cylinder",
+        "radius": 2.475,
+        "height": 15,
+        "at": [
+          85.8,
+          33.75,
+          0
+        ]
+      }
+    }
+  ],
+  "pmi": [
+    {
+      "id": "width",
+      "nominal_mm": 110,
+      "lower_mm": 109.9,
+      "upper_mm": 110.1,
+      "datum": "A"
+    }
+  ],
+  "mesh_tolerance": 0.25
+}

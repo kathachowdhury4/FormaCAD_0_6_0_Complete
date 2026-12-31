@@ -1,0 +1,159 @@
+{
+ "number": 226,
+ "product": "cad",
+ "family": "Cooling curve",
+ "client": "Indigo Engineering 226 (fictional)",
+ "country": "RU",
+ "sector": "Rail vehicles",
+ "seed": 7226,
+ "brief": [
+  [
+   "Task",
+   "Cooling of a part: temperature in time"
+  ],
+  [
+   "Start and room",
+   "90 °C and 25 °C"
+  ],
+  [
+   "Largest error",
+   "0.001 °C"
+  ],
+  [
+   "Rule",
+   "Mathematics runs as the core model only"
+  ]
+ ],
+ "runs": [
+  {
+   "op": "ai.model_selector",
+   "why": "core, although upgraders are asked for",
+   "seconds": 0.0011,
+   "error": null,
+   "input_sha256": "32bc315d1e7117c05efcfd8e17df5c54fa13d63908d1ecaad0a84a39c5b471b0"
+  },
+  {
+   "op": "ai.model_selector",
+   "why": "core with tighter tolerance",
+   "seconds": 0.0031,
+   "error": null,
+   "input_sha256": "0bccea2370327b18b0c9330c8be990ede7a50650c82ef33e9c380c18719d6d81"
+  }
+ ],
+ "checks": [
+  {
+   "kind": "requirement",
+   "name": "Mathematics stays at the core, with or without permission",
+   "text": "yes",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Largest error against the exact formula",
+   "value": 1.4058187502996589e-08,
+   "target": 0.001,
+   "rule": "max",
+   "unit": "°C",
+   "ok": true
+  },
+  {
+   "kind": "independent",
+   "name": "End temperature",
+   "value": 33.79679341868678,
+   "target": 33.79679341037983,
+   "tol": 0.001,
+   "unit": "°C",
+   "ok": true
+  }
+ ],
+ "changes": [
+  "Core error 0.0028 °C is too large: tighter tolerance 1e-9 for the same core"
+ ],
+ "results": [
+  [
+   "Chosen model",
+   "core",
+   ""
+  ],
+  [
+   "Largest error",
+   0.0,
+   "°C"
+  ],
+  [
+   "Reason",
+   "core is final, mathematics: the equation of the user is solved as given",
+   ""
+  ]
+ ],
+ "pictures": [
+  {
+   "kind": "series",
+   "title": "Temperature in time",
+   "x": [
+    0.0,
+    0.5,
+    1.0,
+    1.5,
+    2.0,
+    2.5,
+    3.0,
+    3.5,
+    4.0,
+    4.5,
+    5.0,
+    5.5,
+    6.0,
+    6.5,
+    7.0,
+    7.5,
+    8.0,
+    8.5,
+    9.0,
+    9.5,
+    10.0
+   ],
+   "y": [
+    90.0,
+    83.81443215827919,
+    78.21749895064708,
+    73.15318433063271,
+    68.57080299759971,
+    64.42449287321703,
+    60.67275635181336,
+    57.27804474313866,
+    54.20638267288831,
+    51.42702788216875,
+    48.91216368272593,
+    46.63662043956542,
+    44.577623782930964,
+    42.71456654575073,
+    41.02880266439405,
+    39.50346041027894,
+    38.123273673770846,
+    36.874429071357525,
+    35.74442773430207,
+    34.72196025534705,
+    33.79679341868678
+   ],
+   "xl": "Time",
+   "yl": "Temperature, °C"
+  }
+ ],
+ "errors": [],
+ "outcome": "MET AFTER CHANGES",
+ "reference": [
+  {
+   "op": "cad.trimmed_patch",
+   "ok": true,
+   "fingerprint": "3b141f8c8ba2f2b70b475f02cb8e653ef15d0e3d5333950eef4f03179cd58665",
+   "same": true
+  },
+  {
+   "op": "cad.patch_intersection",
+   "ok": true,
+   "fingerprint": "632c6c4b03ddaca9fc5f6d4bbb74242ca4aafbdf9d5edd5f9a9a8cf66ed9e854",
+   "same": true
+  }
+ ]
+}

@@ -1,0 +1,169 @@
+{
+ "number": 247,
+ "product": "cad",
+ "family": "Portal frame",
+ "client": "Juniper Equipment 247 (fictional)",
+ "country": "AU",
+ "sector": "Electrical cabinets",
+ "seed": 7247,
+ "brief": [
+  [
+   "Structure",
+   "Steel portal frame"
+  ],
+  [
+   "Span and height",
+   "8.5 m, 3.5 m"
+  ],
+  [
+   "Roof load",
+   "12 kN/m"
+  ],
+  [
+   "Side load",
+   "10 kN"
+  ],
+  [
+   "Steel",
+   "yield 345 MPa"
+  ],
+  [
+   "Country",
+   "AU"
+  ]
+ ],
+ "runs": [
+  {
+   "op": "cad.frame_code_check",
+   "why": "analysis and member design",
+   "seconds": 5.2003,
+   "error": null,
+   "input_sha256": "65168d716a8f9ca9a4d034f87b6aaf11173010b611e393b175e690a20347aa50"
+  },
+  {
+   "op": "cad.section_library",
+   "why": "section data",
+   "seconds": 0.0006,
+   "error": null,
+   "input_sha256": "828055be660fe2ca4e5c0363f86b72e99f3fcd489a49502100b29375ac9306bf"
+  },
+  {
+   "op": "cad.section_library",
+   "why": "section data",
+   "seconds": 0.0004,
+   "error": null,
+   "input_sha256": "f77b0899b9507a7fc2d342a0cc6b63289d61f56203d4d09d5c0b69f799238d94"
+  },
+  {
+   "op": "cad.frame_detailing",
+   "why": "cut lengths",
+   "seconds": 0.4368,
+   "error": null,
+   "input_sha256": "aab4034d7f219490a82caef7b5dff3a6a302fdd9ec5280b5d5303711c2dbaf25"
+  }
+ ],
+ "checks": [
+  {
+   "kind": "requirement",
+   "name": "Every member checked and passed",
+   "text": "yes",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Largest utilisation",
+   "value": 0.9237585153933094,
+   "target": 1.0,
+   "rule": "max",
+   "unit": "",
+   "ok": true
+  },
+  {
+   "kind": "independent",
+   "name": "Steel mass from areas",
+   "value": 866.2404962274645,
+   "target": 866.2404349999999,
+   "tol": 0.01,
+   "unit": "kg",
+   "ok": true
+  }
+ ],
+ "changes": [
+  "2 rounds of heavier sections: utilisation 4.03 → 0.92"
+ ],
+ "results": [
+  [
+   "Equation set",
+   "AS4100",
+   ""
+  ],
+  [
+   "Support of the equations",
+   "national",
+   ""
+  ],
+  [
+   "column1",
+   "HEA220",
+   ""
+  ],
+  [
+   "beam",
+   "HEA240",
+   ""
+  ],
+  [
+   "column2",
+   "HEA220",
+   ""
+  ],
+  [
+   "Beam cut length",
+   8500.0,
+   "mm"
+  ]
+ ],
+ "pictures": [
+  {
+   "kind": "outline",
+   "title": "Frame, mm",
+   "paths": [
+    [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      3500
+     ],
+     [
+      8500,
+      3500
+     ],
+     [
+      8500,
+      0
+     ]
+    ]
+   ],
+   "thick": 1
+  }
+ ],
+ "errors": [],
+ "outcome": "MET AFTER CHANGES",
+ "reference": [
+  {
+   "op": "science.optical",
+   "ok": true,
+   "fingerprint": "423240b2f7608bf1981c585445df971e9490c1b10b58df97fc356919d14abe85",
+   "same": true
+  },
+  {
+   "op": "science.springback",
+   "ok": true,
+   "fingerprint": "a4f6b62c7b3e235cd491a6576579c15deb98b079bdbabfc85aa9ecb3deb12386",
+   "same": true
+  }
+ ]
+}

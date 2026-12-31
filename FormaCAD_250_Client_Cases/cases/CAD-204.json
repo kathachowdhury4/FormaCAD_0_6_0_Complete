@@ -1,0 +1,172 @@
+{
+ "number": 204,
+ "product": "cad",
+ "family": "Wiring harness",
+ "client": "Delmar Equipment 204 (fictional)",
+ "country": "TW",
+ "sector": "Machine building",
+ "seed": 7204,
+ "brief": [
+  [
+   "System",
+   "Wiring harness"
+  ],
+  [
+   "Loads",
+   "10 A and 6 A"
+  ],
+  [
+   "Largest voltage drop",
+   "0.4 V"
+  ],
+  [
+   "Air temperature",
+   "30 °C"
+  ]
+ ],
+ "runs": [
+  {
+   "op": "cad.harness_engineering",
+   "why": "harness check",
+   "seconds": 0.0002,
+   "error": null,
+   "input_sha256": "0acaa43ab31ee847f193616d9bdb6e535cc3b9201489e153dfb12406e3597341"
+  },
+  {
+   "op": "cad.harness_engineering",
+   "why": "harness check",
+   "seconds": 0.0002,
+   "error": null,
+   "input_sha256": "41ba3e7d20a7c71ee36bbbc2638272df793d24dd674aa37b46faf23066419b96"
+  },
+  {
+   "op": "cad.harness_engineering",
+   "why": "harness check",
+   "seconds": 0.0002,
+   "error": null,
+   "input_sha256": "a7bc566660e64469989a84addfd2573d2f1216efb49119337206252e7fe5e2c4"
+  }
+ ],
+ "checks": [
+  {
+   "kind": "independent",
+   "name": "Wire length",
+   "value": 2400.0,
+   "target": 2400.0,
+   "tol": 1e-09,
+   "unit": "mm",
+   "ok": true
+  },
+  {
+   "kind": "independent",
+   "name": "Voltage drop with hot-copper correction",
+   "value": 0.25549725599999995,
+   "target": 0.19152000000000002,
+   "tol": 0.4,
+   "unit": "V",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Voltage drop",
+   "value": 0.25549725599999995,
+   "target": 0.4,
+   "rule": "max",
+   "unit": "V",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Current capacity with derating",
+   "value": 20.0,
+   "target": 10.0,
+   "rule": "min",
+   "unit": "A",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "No open issue",
+   "text": "yes",
+   "ok": true
+  },
+  {
+   "kind": "independent",
+   "name": "Derated capacity",
+   "value": 20.0,
+   "target": 20.0,
+   "tol": 1e-06,
+   "unit": "A",
+   "ok": true
+  }
+ ],
+ "changes": [
+  "0.75 mm² wire: {'wire': 'w1', 'issue': 'current 10 A above 8.8 A'}. Next size 1.5 mm²",
+  "1.5 mm² wire: {'wire': 'w1', 'issue': 'voltage drop 0.426 V'}. Next size 2.5 mm²"
+ ],
+ "results": [
+  [
+   "Wire",
+   "2.5",
+   "mm²"
+  ],
+  [
+   "Capacity",
+   20.0,
+   "A"
+  ],
+  [
+   "Bundle",
+   5.091169,
+   "mm"
+  ]
+ ],
+ "pictures": [
+  {
+   "kind": "outline",
+   "title": "Harness layout, mm",
+   "paths": [
+    [
+     [
+      0,
+      0
+     ],
+     [
+      2000,
+      0
+     ],
+     [
+      2000,
+      400
+     ]
+    ],
+    [
+     [
+      2000,
+      0
+     ],
+     [
+      3100,
+      0
+     ]
+    ]
+   ]
+  }
+ ],
+ "errors": [],
+ "outcome": "MET AFTER CHANGES",
+ "reference": [
+  {
+   "op": "cad.drawing_sheet_live",
+   "ok": true,
+   "fingerprint": "3d5e43cd6272463dddd990285a445e23e4b5a4662e6f9da3c2a7c99d5d180f9a",
+   "same": null
+  },
+  {
+   "op": "cad.drawing_file",
+   "ok": true,
+   "fingerprint": "aa409a0f16779934ff7cafb06709066fa79d3b81fd09e3574fa4c46b3c59c2d4",
+   "same": null
+  }
+ ]
+}

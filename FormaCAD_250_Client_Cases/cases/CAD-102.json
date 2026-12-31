@@ -1,0 +1,167 @@
+{
+ "number": 102,
+ "product": "cad",
+ "family": "Loaded bar, finite elements",
+ "client": "Kestrel Systems 102 (fictional)",
+ "country": "CN",
+ "sector": "Energy equipment",
+ "seed": 7102,
+ "brief": [
+  [
+   "Part",
+   "Tension or compression bar"
+  ],
+  [
+   "Size",
+   "80 × 15 × 15 mm"
+  ],
+  [
+   "Pressure on the end",
+   "20 MPa"
+  ],
+  [
+   "Material",
+   "modulus 200 GPa"
+  ]
+ ],
+ "runs": [
+  {
+   "op": "science.block_analysis",
+   "why": "finite elements",
+   "seconds": 0.1261,
+   "error": null,
+   "input_sha256": "9869a7c9d06f94c476d91bc401d287059bfa7d851d4c751712d576e2c1555229"
+  },
+  {
+   "op": "science.block_mesh",
+   "why": "mesh check",
+   "seconds": 0.0085,
+   "error": null,
+   "input_sha256": "68ed7b6dd471154f018582e289760625542e7a232acb0e19dc5d98e8fb1d2b8d"
+  },
+  {
+   "op": "science.cantilever_beam",
+   "why": "side load",
+   "seconds": 0.0009,
+   "error": null,
+   "input_sha256": "460576213d42270b37ce7f9d7e5ea202f96b37e1a1a503fbe24c563f411858d6"
+  }
+ ],
+ "checks": [
+  {
+   "kind": "independent",
+   "name": "End movement against p·L/E",
+   "value": 7.862975818794108,
+   "target": 8.0,
+   "tol": 0.06,
+   "unit": "µm",
+   "ok": true
+  },
+  {
+   "kind": "independent",
+   "name": "Support force equals the load",
+   "value": 4500.000000000093,
+   "target": 4500.0,
+   "tol": 1e-06,
+   "unit": "N",
+   "ok": true
+  },
+  {
+   "kind": "independent",
+   "name": "Side load: F·L³/3EI",
+   "value": 20.227160493690427,
+   "target": 20.227160493827164,
+   "tol": 1e-06,
+   "unit": "µm",
+   "ok": true
+  }
+ ],
+ "changes": [],
+ "results": [
+  [
+   "Nodes",
+   144,
+   ""
+  ],
+  [
+   "End movement",
+   7.862976,
+   "µm"
+  ],
+  [
+   "Mean stress",
+   20.0,
+   "MPa"
+  ]
+ ],
+ "pictures": [
+  {
+   "kind": "series",
+   "title": "Side load: deflection along the bar",
+   "x": [
+    0.0,
+    4.0,
+    8.0,
+    12.0,
+    16.0,
+    20.0,
+    24.0,
+    28.0,
+    32.0,
+    36.00000000000001,
+    40.0,
+    44.0,
+    48.0,
+    52.00000000000001,
+    56.0,
+    60.0,
+    64.0,
+    68.0,
+    72.00000000000001,
+    76.0,
+    80.0
+   ],
+   "y": [
+    0.0,
+    0.07458765432051342,
+    0.2932938271586221,
+    0.6485333333291787,
+    1.132720987647036,
+    1.7382716049270472,
+    2.457599999984067,
+    3.283120987632954,
+    4.207249382688565,
+    5.222399999965765,
+    6.320987654279413,
+    7.495427160444371,
+    8.738133333275508,
+    10.041520987587683,
+    11.398004938195756,
+    12.799999999914585,
+    14.23992098755903,
+    15.710182715943969,
+    17.203199999884273,
+    18.71138765419481,
+    20.227160493690427
+   ],
+   "xl": "Length, mm",
+   "yl": "Deflection, µm"
+  }
+ ],
+ "errors": [],
+ "outcome": "MET FIRST TIME",
+ "reference": [
+  {
+   "op": "cad.material_list",
+   "ok": true,
+   "fingerprint": "028246aa6d761c36e06ed2e8f246a0abaf79e81b871b04c1baea8da82f17358a",
+   "same": null
+  },
+  {
+   "op": "ai.part_search",
+   "ok": true,
+   "fingerprint": "1125b7513520db3e787d423f38d56eab65adf080ac1cb3da5a8c7ac07605944d",
+   "same": null
+  }
+ ]
+}

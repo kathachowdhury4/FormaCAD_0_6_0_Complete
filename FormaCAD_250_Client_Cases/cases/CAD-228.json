@@ -1,0 +1,211 @@
+{
+ "number": 228,
+ "product": "cad",
+ "family": "L-bracket",
+ "client": "Westbrook Engineering 228 (fictional)",
+ "country": "KR",
+ "sector": "Medical equipment",
+ "seed": 7228,
+ "brief": [
+  [
+   "Part",
+   "L-bracket"
+  ],
+  [
+   "Leg lengths",
+   "100 and 70 mm"
+  ],
+  [
+   "Width",
+   "70 mm"
+  ],
+  [
+   "Thickness",
+   "10 mm"
+  ],
+  [
+   "Bore",
+   "12 H7"
+  ],
+  [
+   "Inner corner radius",
+   "5 mm"
+  ]
+ ],
+ "runs": [
+  {
+   "op": "cad.persistent_names",
+   "why": "face names",
+   "seconds": 0.094,
+   "error": null,
+   "input_sha256": "06381061e0501dd6f2ec9fa40bbd84c24bfce0fbff84d4ccbc0d0813ba89e2a9"
+  },
+  {
+   "op": "cad.persistent_names",
+   "why": "after rounding the corner",
+   "seconds": 0.1211,
+   "error": null,
+   "input_sha256": "f34e7b5e1eec8445567071e5f1d69c7e9e44fa69c1dad8973e8b7a9f43952c5e"
+  },
+  {
+   "op": "cad.topology_audit",
+   "why": "volume",
+   "seconds": 0.1629,
+   "error": null,
+   "input_sha256": "f34e7b5e1eec8445567071e5f1d69c7e9e44fa69c1dad8973e8b7a9f43952c5e"
+  },
+  {
+   "op": "cad.gdt_check",
+   "why": "tolerance scheme",
+   "seconds": 0.124,
+   "error": null,
+   "input_sha256": "8ffa5f0e51175ba5f53284d7844dc598a881899a7e1ad619ffd5d439bf17beb3"
+  },
+  {
+   "op": "quality.iso_fit_limits",
+   "why": "bore limits",
+   "seconds": 0.0002,
+   "error": null,
+   "input_sha256": "109ffd0f6e061aa98e7680df4dbc3a1e4d6af3808ab9879b57e44ff2922818d1"
+  }
+ ],
+ "checks": [
+  {
+   "kind": "independent",
+   "name": "Volume with rounded corner",
+   "value": 111244.57985876214,
+   "target": 111244.57985876214,
+   "tol": 1e-05,
+   "unit": "mm³",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Tolerance scheme is complete",
+   "text": "complete",
+   "ok": true
+  },
+  {
+   "kind": "independent",
+   "name": "H7 upper limit",
+   "value": 18.0,
+   "target": 18.0,
+   "tol": 1e-09,
+   "unit": "µm",
+   "ok": true
+  }
+ ],
+ "changes": [],
+ "results": [
+  [
+   "Volume",
+   111244.579859,
+   "mm³"
+  ],
+  [
+   "Mass",
+   0.87327,
+   "kg"
+  ],
+  [
+   "Bore limits",
+   "12.000 to 12.018",
+   "mm"
+  ],
+  [
+   "Faces kept their names",
+   12,
+   "of 12"
+  ]
+ ],
+ "pictures": [
+  {
+   "kind": "outline",
+   "title": "Side view, mm",
+   "paths": [
+    [
+     [
+      0,
+      0
+     ],
+     [
+      100,
+      0
+     ],
+     [
+      100,
+      10
+     ],
+     [
+      15,
+      10
+     ],
+     [
+      15.0,
+      10.0
+     ],
+     [
+      14.024548389919358,
+      10.096073597983848
+     ],
+     [
+      13.08658283817455,
+      10.380602337443566
+     ],
+     [
+      12.22214883490199,
+      10.842651938487274
+     ],
+     [
+      11.464466094067262,
+      11.464466094067262
+     ],
+     [
+      10.842651938487274,
+      12.222148834901988
+     ],
+     [
+      10.380602337443566,
+      13.08658283817455
+     ],
+     [
+      10.096073597983848,
+      14.024548389919358
+     ],
+     [
+      10.0,
+      15.0
+     ],
+     [
+      10,
+      70
+     ],
+     [
+      0,
+      70
+     ],
+     [
+      0,
+      0
+     ]
+    ]
+   ]
+  }
+ ],
+ "errors": [],
+ "outcome": "MET FIRST TIME",
+ "reference": [
+  {
+   "op": "science.elastic_contact",
+   "ok": true,
+   "fingerprint": "2e08088d7814d7880c855c386f054475409e6f728c071dced8c867f8d295a21c",
+   "same": true
+  },
+  {
+   "op": "science.j2_material",
+   "ok": true,
+   "fingerprint": "e8a68062be660bed51c5f16122c607eee141f1410aedb3124a32fcef587ee64b",
+   "same": true
+  }
+ ]
+}

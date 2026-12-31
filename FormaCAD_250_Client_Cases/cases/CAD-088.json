@@ -1,0 +1,211 @@
+{
+ "number": 88,
+ "product": "cad",
+ "family": "L-bracket",
+ "client": "Meridian Structures 088 (fictional)",
+ "country": "SG",
+ "sector": "Machine building",
+ "seed": 7088,
+ "brief": [
+  [
+   "Part",
+   "L-bracket"
+  ],
+  [
+   "Leg lengths",
+   "60 and 50 mm"
+  ],
+  [
+   "Width",
+   "70 mm"
+  ],
+  [
+   "Thickness",
+   "8 mm"
+  ],
+  [
+   "Bore",
+   "20 H7"
+  ],
+  [
+   "Inner corner radius",
+   "5 mm"
+  ]
+ ],
+ "runs": [
+  {
+   "op": "cad.persistent_names",
+   "why": "face names",
+   "seconds": 0.1168,
+   "error": null,
+   "input_sha256": "bbb9d66209284dd83f7f9a266aaa0fa04d320c84f7515fe1a539b4865b42c3b5"
+  },
+  {
+   "op": "cad.persistent_names",
+   "why": "after rounding the corner",
+   "seconds": 0.1428,
+   "error": null,
+   "input_sha256": "df2e5bc0ca4c865b13f2d85827551e5559feb66165a6e54f7818d8a930107eb5"
+  },
+  {
+   "op": "cad.topology_audit",
+   "why": "volume",
+   "seconds": 0.1361,
+   "error": null,
+   "input_sha256": "df2e5bc0ca4c865b13f2d85827551e5559feb66165a6e54f7818d8a930107eb5"
+  },
+  {
+   "op": "cad.gdt_check",
+   "why": "tolerance scheme",
+   "seconds": 0.0836,
+   "error": null,
+   "input_sha256": "10e9e8ba046660a595036fbaaeec4904b44117b341e4a03b47b40a317f80e47d"
+  },
+  {
+   "op": "quality.iso_fit_limits",
+   "why": "bore limits",
+   "seconds": 0.0002,
+   "error": null,
+   "input_sha256": "ccbf0379e8ffeb277b1bb4ebc87576ad25fcc6b93e7de2a1670a57c5b9ec040f"
+  }
+ ],
+ "checks": [
+  {
+   "kind": "independent",
+   "name": "Volume with rounded corner",
+   "value": 54982.27909118264,
+   "target": 54982.27909118263,
+   "tol": 1e-05,
+   "unit": "mm³",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Tolerance scheme is complete",
+   "text": "complete",
+   "ok": true
+  },
+  {
+   "kind": "independent",
+   "name": "H7 upper limit",
+   "value": 21.0,
+   "target": 21.0,
+   "tol": 1e-09,
+   "unit": "µm",
+   "ok": true
+  }
+ ],
+ "changes": [],
+ "results": [
+  [
+   "Volume",
+   54982.279091,
+   "mm³"
+  ],
+  [
+   "Mass",
+   0.431611,
+   "kg"
+  ],
+  [
+   "Bore limits",
+   "20.000 to 20.021",
+   "mm"
+  ],
+  [
+   "Faces kept their names",
+   12,
+   "of 12"
+  ]
+ ],
+ "pictures": [
+  {
+   "kind": "outline",
+   "title": "Side view, mm",
+   "paths": [
+    [
+     [
+      0,
+      0
+     ],
+     [
+      60,
+      0
+     ],
+     [
+      60,
+      8
+     ],
+     [
+      13,
+      8
+     ],
+     [
+      13.0,
+      8.0
+     ],
+     [
+      12.024548389919358,
+      8.096073597983848
+     ],
+     [
+      11.08658283817455,
+      8.380602337443566
+     ],
+     [
+      10.22214883490199,
+      8.842651938487274
+     ],
+     [
+      9.464466094067262,
+      9.464466094067262
+     ],
+     [
+      8.842651938487274,
+      10.222148834901988
+     ],
+     [
+      8.380602337443566,
+      11.08658283817455
+     ],
+     [
+      8.096073597983848,
+      12.024548389919358
+     ],
+     [
+      8.0,
+      13.0
+     ],
+     [
+      8,
+      50
+     ],
+     [
+      0,
+      50
+     ],
+     [
+      0,
+      0
+     ]
+    ]
+   ]
+  }
+ ],
+ "errors": [],
+ "outcome": "MET FIRST TIME",
+ "reference": [
+  {
+   "op": "ai.train_and_test",
+   "ok": true,
+   "fingerprint": "404d342af35cd0e519a116a8fea620f5ccb51be8565d8b7a05ba68743d58bb19",
+   "same": true
+  },
+  {
+   "op": "ai.deep_regression",
+   "ok": true,
+   "fingerprint": "987c402cfebdee2b1c806fd72b33cd2b1b107790aaf9b46c28460ae1479171e7",
+   "same": true
+  }
+ ]
+}

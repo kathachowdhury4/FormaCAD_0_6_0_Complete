@@ -1,0 +1,213 @@
+{
+ "number": 185,
+ "product": "cad",
+ "family": "Crank and rocker",
+ "client": "Tamarind Works 185 (fictional)",
+ "country": "IT",
+ "sector": "Machine building",
+ "seed": 7185,
+ "brief": [
+  [
+   "Mechanism",
+   "Crank and rocker"
+  ],
+  [
+   "Lengths",
+   "100, 25, 95, 80 mm"
+  ],
+  [
+   "Motion",
+   "full turn of the crank"
+  ],
+  [
+   "Transmission angle",
+   "at least 40 degrees"
+  ]
+ ],
+ "runs": [
+  {
+   "op": "cad.four_bar",
+   "why": "positions",
+   "seconds": 0.0004,
+   "error": null,
+   "input_sha256": "927d1a5b8f6926a4b7e2fc7800f572359511eb5015184c4b393c30a32dd18de1"
+  }
+ ],
+ "checks": [
+  {
+   "kind": "requirement",
+   "name": "Closed in every position",
+   "text": "yes",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Grashof condition",
+   "text": "yes",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Transmission angle",
+   "value": 49.85405233787154,
+   "target": 40.0,
+   "rule": "min",
+   "unit": "degrees",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Largest length error of coupler and rocker",
+   "value": 2.842170943040401e-14,
+   "target": 1e-06,
+   "rule": "max",
+   "unit": "mm",
+   "ok": true
+  }
+ ],
+ "changes": [],
+ "results": [
+  [
+   "Crank",
+   25,
+   "mm"
+  ],
+  [
+   "Rocker swing",
+   38.101656,
+   "degrees"
+  ]
+ ],
+ "pictures": [
+  {
+   "kind": "outline",
+   "title": "Positions, mm",
+   "paths": [
+    [
+     [
+      0,
+      0
+     ],
+     [
+      25.0,
+      0.0
+     ],
+     [
+      80.0,
+      77.45966692414834
+     ],
+     [
+      100.0,
+      0
+     ]
+    ],
+    [
+     [
+      0,
+      0
+     ],
+     [
+      12.500000000000004,
+      21.650635094610966
+     ],
+     [
+      88.1478511365469,
+      79.11716986418655
+     ],
+     [
+      100.0,
+      0
+     ]
+    ],
+    [
+     [
+      0,
+      0
+     ],
+     [
+      -12.499999999999995,
+      21.65063509461097
+     ],
+     [
+      67.39239398064106,
+      73.05302204348746
+     ],
+     [
+      100.0,
+      0
+     ]
+    ],
+    [
+     [
+      0,
+      0
+     ],
+     [
+      -25.0,
+      3.061616997868383e-15
+     ],
+     [
+      48.0,
+      60.794736614282655
+     ],
+     [
+      100.0,
+      0
+     ]
+    ],
+    [
+     [
+      0,
+      0
+     ],
+     [
+      -12.50000000000001,
+      -21.65063509461096
+     ],
+     [
+      42.60760601935894,
+      55.732513967798695
+     ],
+     [
+      100.0,
+      0
+     ]
+    ],
+    [
+     [
+      0,
+      0
+     ],
+     [
+      12.500000000000004,
+      -21.650635094610966
+     ],
+     [
+      52.62137963268386,
+      64.46135533860375
+     ],
+     [
+      100.0,
+      0
+     ]
+    ]
+   ]
+  }
+ ],
+ "errors": [],
+ "outcome": "MET FIRST TIME",
+ "reference": [
+  {
+   "op": "science.large_motion",
+   "ok": true,
+   "fingerprint": "73349206ef1ba64669b18e0ea3c2bda7a33817eb0c51ee49d4349f863ed6f56f",
+   "same": true
+  },
+  {
+   "op": "science.convergence_study",
+   "ok": true,
+   "fingerprint": "076741027a0e2ad6552b5194fd4ca079d5108f9542cd8f1fdc5a97acc584676d",
+   "same": true
+  }
+ ]
+}

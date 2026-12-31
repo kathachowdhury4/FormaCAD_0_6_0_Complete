@@ -1,0 +1,41 @@
+{
+  "name": "electronics enclosure and PCB assembly tooling synthetic fixture",
+  "industry": 41,
+  "features": [
+    {
+      "id": "base",
+      "op": "base",
+      "shape": {
+        "type": "box",
+        "width": 80,
+        "depth": 55,
+        "height": 12
+      }
+    },
+    {
+      "id": "recess",
+      "op": "cut",
+      "shape": {
+        "type": "box",
+        "width": 43.2,
+        "depth": 26.4,
+        "height": 4.800000000000001,
+        "at": [
+          18.400000000000002,
+          14.3,
+          7.199999999999999
+        ]
+      }
+    }
+  ],
+  "pmi": [
+    {
+      "id": "width",
+      "nominal_mm": 80,
+      "lower_mm": 79.9,
+      "upper_mm": 80.1,
+      "datum": "A"
+    }
+  ],
+  "mesh_tolerance": 0.25
+}

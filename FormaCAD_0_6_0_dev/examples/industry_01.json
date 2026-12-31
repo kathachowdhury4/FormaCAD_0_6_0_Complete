@@ -1,0 +1,76 @@
+{
+  "name": "airframe wing rib synthetic fixture",
+  "industry": 1,
+  "features": [
+    {
+      "id": "base",
+      "op": "base",
+      "shape": {
+        "type": "box",
+        "width": 90,
+        "depth": 45,
+        "height": 8
+      }
+    },
+    {
+      "id": "lightening",
+      "op": "cut",
+      "shape": {
+        "type": "extrude",
+        "points": [
+          [
+            31.499999999999996,
+            15.749999999999998
+          ],
+          [
+            58.5,
+            15.749999999999998
+          ],
+          [
+            45.0,
+            31.499999999999996
+          ]
+        ],
+        "height": 8
+      }
+    },
+    {
+      "id": "hole1",
+      "op": "cut",
+      "shape": {
+        "type": "cylinder",
+        "radius": 2.475,
+        "height": 8,
+        "at": [
+          19.8,
+          11.25,
+          0
+        ]
+      }
+    },
+    {
+      "id": "hole2",
+      "op": "cut",
+      "shape": {
+        "type": "cylinder",
+        "radius": 2.475,
+        "height": 8,
+        "at": [
+          70.2,
+          33.75,
+          0
+        ]
+      }
+    }
+  ],
+  "pmi": [
+    {
+      "id": "width",
+      "nominal_mm": 90,
+      "lower_mm": 89.9,
+      "upper_mm": 90.1,
+      "datum": "A"
+    }
+  ],
+  "mesh_tolerance": 0.25
+}

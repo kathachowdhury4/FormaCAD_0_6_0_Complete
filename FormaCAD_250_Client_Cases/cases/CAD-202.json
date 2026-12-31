@@ -1,0 +1,171 @@
+{
+ "number": 202,
+ "product": "cad",
+ "family": "Pipe route",
+ "client": "Orchard Equipment 202 (fictional)",
+ "country": "AE",
+ "sector": "Electrical cabinets",
+ "seed": 7202,
+ "brief": [
+  [
+   "System",
+   "Cooling water pipe"
+  ],
+  [
+   "Route",
+   "2700 mm, 1100 mm, 1000 mm with two bends"
+  ],
+  [
+   "Flow",
+   "5 l/s"
+  ],
+  [
+   "Largest pressure loss",
+   "20000 Pa"
+  ]
+ ],
+ "runs": [
+  {
+   "op": "cad.pipe_route",
+   "why": "pipe solid",
+   "seconds": 1.1742,
+   "error": null,
+   "input_sha256": "780427e41530d6dac4cf8478beadf17bb42782e7e6989be185436496da95c035"
+  },
+  {
+   "op": "science.pipe_flow",
+   "why": "pressure loss",
+   "seconds": 0.0001,
+   "error": null,
+   "input_sha256": "5512a51998b228c35ee15713972e53defebea311ceb864c7bf2155e1126ec612"
+  },
+  {
+   "op": "cad.pipe_route",
+   "why": "pipe solid",
+   "seconds": 0.9428,
+   "error": null,
+   "input_sha256": "bdeb4dae3ae9e91e10218091c4c912a051a41191ea4efc565791292960b9a1b2"
+  },
+  {
+   "op": "science.pipe_flow",
+   "why": "pressure loss",
+   "seconds": 0.0002,
+   "error": null,
+   "input_sha256": "8e3dd33e463867131b5e11cbe1386a4e9f9453f887d8f87d0b196ba736d63e48"
+  }
+ ],
+ "checks": [
+  {
+   "kind": "independent",
+   "name": "Length with two bends",
+   "value": 4737.8083877525805,
+   "target": 4737.8083877525805,
+   "tol": 1e-09,
+   "unit": "mm",
+   "ok": true
+  },
+  {
+   "kind": "independent",
+   "name": "Volume of metal",
+   "value": 1768548.2514599673,
+   "target": 1768548.2514599606,
+   "tol": 0.0001,
+   "unit": "mm³",
+   "ok": true
+  },
+  {
+   "kind": "independent",
+   "name": "Friction factor against the Haaland formula",
+   "value": 0.021624447535717933,
+   "target": 0.02147081511438205,
+   "tol": 0.03,
+   "unit": "",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Pressure loss",
+   "value": 13931.470321433822,
+   "target": 20000.0,
+   "rule": "max",
+   "unit": "Pa",
+   "ok": true
+  }
+ ],
+ "changes": [
+  "Loss 29645 Pa with 42.4 mm pipe: next size 48.3 mm"
+ ],
+ "results": [
+  [
+   "Pipe",
+   "48.3 × 2.6",
+   "mm"
+  ],
+  [
+   "Length",
+   4.737808,
+   "m"
+  ],
+  [
+   "Speed",
+   3.427091,
+   "m/s"
+  ],
+  [
+   "Reynolds number",
+   147412.18859,
+   ""
+  ],
+  [
+   "Loss",
+   13931.470321,
+   "Pa"
+  ]
+ ],
+ "pictures": [
+  {
+   "kind": "iso",
+   "title": "Pipe route, mm",
+   "paths": [
+    [
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      2700,
+      0,
+      0
+     ],
+     [
+      2700,
+      1100,
+      0
+     ],
+     [
+      2700,
+      1100,
+      1000
+     ]
+    ]
+   ]
+  }
+ ],
+ "errors": [],
+ "outcome": "MET AFTER CHANGES",
+ "reference": [
+  {
+   "op": "cad.assembly_solve",
+   "ok": true,
+   "fingerprint": "2719e010eb884da3a07546b80e65b6f55259cc1c7d922e760e08aac583c3a66a",
+   "same": null
+  },
+  {
+   "op": "cad.assembly_drag",
+   "ok": true,
+   "fingerprint": "cfdec5b45c202db5f039464db6addc5288f2b633140f55cb70afa30f2e5511f9",
+   "same": null
+  }
+ ]
+}

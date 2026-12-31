@@ -1,0 +1,7 @@
+line-length = 120
+target-version = "py311"
+extend-exclude = ["ui"]
+
+[lint]
+select = ["E9", "F", "B"]
+ignore = ["B008", "B904", "B905", "B023", "B006", "B007", "B018", "B026", "B028"]

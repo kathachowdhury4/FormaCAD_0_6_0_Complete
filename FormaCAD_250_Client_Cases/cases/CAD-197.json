@@ -1,0 +1,195 @@
+{
+ "number": 197,
+ "product": "cad",
+ "family": "Stored model",
+ "client": "Eastgate Structures 197 (fictional)",
+ "country": "UK",
+ "sector": "Rail vehicles",
+ "seed": 7197,
+ "brief": [
+  [
+   "Part",
+   "Cooling fin"
+  ],
+  [
+   "Air side",
+   "120 W/m²K at 295 K"
+  ],
+  [
+   "Fin",
+   "20 mm long, 100 mm² section"
+  ],
+  [
+   "Base temperature",
+   "370 K"
+  ],
+  [
+   "Measured value",
+   "19.9 W"
+  ],
+  [
+   "Permission for the upgrade",
+   "yes"
+  ]
+ ],
+ "runs": [
+  {
+   "op": "models.principles",
+   "why": "which science is needed",
+   "seconds": 0.0666,
+   "error": null,
+   "input_sha256": "5061cd620f1fb852e3bb8a47ddd611c1440171ed18cc20785291600f898c6ba6"
+  },
+  {
+   "op": "models.search",
+   "why": "find the model",
+   "seconds": 0.0678,
+   "error": null,
+   "input_sha256": "d4f161804e05ef71e4bd00894e98809da14080b6311a3162406b102b2d4d3e50"
+  },
+  {
+   "op": "models.describe",
+   "why": "equation and tested range",
+   "seconds": 0.0003,
+   "error": null,
+   "input_sha256": "ca4eebbe96f05be177b6e213187eb6b96dee1b900e932333df26aa39e48f55e2"
+  },
+  {
+   "op": "models.run",
+   "why": "core, then upgrade",
+   "seconds": 0.3048,
+   "error": null,
+   "input_sha256": "840e6500b5378b4b8dc860352ad31578fe2295db83f3597aab6d68623121286d"
+  },
+  {
+   "op": "models.run",
+   "why": "wrong request, must be refused",
+   "seconds": 0.2957,
+   "error": null,
+   "refused": "Solver rejected request: InputError: Invalid h: expected 10..300"
+  }
+ ],
+ "checks": [
+  {
+   "kind": "requirement",
+   "name": "Guide names the needed steps and gives reasons",
+   "text": "yes",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "All client values belong to the model",
+   "text": "yes",
+   "ok": true
+  },
+  {
+   "kind": "independent",
+   "name": "Heat of one fin, core",
+   "value": 19.642314881235734,
+   "target": 19.642333360034186,
+   "tol": 0.002,
+   "unit": "W",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Core against its own reference",
+   "value": 9.407639158766344e-07,
+   "target": 0.002,
+   "rule": "max",
+   "unit": "",
+   "ok": true
+  },
+  {
+   "kind": "independent",
+   "name": "Heat of one fin, with the added effect",
+   "value": 19.89113356393375,
+   "target": 19.89115228649011,
+   "tol": 0.005,
+   "unit": "W",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Upgrade used only if it is closer to the measurement",
+   "text": "yes",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Value outside the tested range is refused",
+   "text": "refused",
+   "ok": true
+  }
+ ],
+ "changes": [],
+ "results": [
+  [
+   "Heat of one fin",
+   19.891134,
+   "W"
+  ],
+  [
+   "Chosen model",
+   "upgraded",
+   ""
+  ],
+  [
+   "Core value",
+   19.642315,
+   "W"
+  ],
+  [
+   "Upgraded value",
+   19.891134,
+   "W"
+  ],
+  [
+   "Measured",
+   19.903674,
+   "W"
+  ],
+  [
+   "Reason",
+   "distance from the measured value: 0.0125 instead of 0.261",
+   ""
+  ]
+ ],
+ "pictures": [
+  {
+   "kind": "bars",
+   "title": "Heat of one fin by source",
+   "rows": [
+    [
+     "Core model",
+     19.642314881235734
+    ],
+    [
+     "With added effect",
+     19.89113356393375
+    ],
+    [
+     "Measured",
+     19.903674290206048
+    ]
+   ],
+   "xl": "W"
+  }
+ ],
+ "errors": [],
+ "outcome": "MET FIRST TIME",
+ "reference": [
+  {
+   "op": "ai.cluster_map",
+   "ok": true,
+   "fingerprint": "c8097a3ca7139f85d303c15029749cf500ad849cf6c7df08f629893400aacf00",
+   "same": true
+  },
+  {
+   "op": "ai.next_experiments",
+   "ok": true,
+   "fingerprint": "6c52cc0a51369b7e7b6bbe9e88a4075bee64a25fe5b00f0e5f120b47dd3edf54",
+   "same": true
+  }
+ ]
+}

@@ -1,0 +1,54 @@
+{
+  "name": "patient-specific implant trial and guide synthetic fixture",
+  "industry": 37,
+  "features": [
+    {
+      "id": "base",
+      "op": "base",
+      "shape": {
+        "type": "box",
+        "width": 44,
+        "depth": 32,
+        "height": 7
+      }
+    },
+    {
+      "id": "hole1",
+      "op": "cut",
+      "shape": {
+        "type": "cylinder",
+        "radius": 1.76,
+        "height": 7,
+        "at": [
+          9.68,
+          8.0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "hole2",
+      "op": "cut",
+      "shape": {
+        "type": "cylinder",
+        "radius": 1.76,
+        "height": 7,
+        "at": [
+          34.32,
+          24.0,
+          0
+        ]
+      }
+    }
+  ],
+  "pmi": [
+    {
+      "id": "width",
+      "nominal_mm": 44,
+      "lower_mm": 43.9,
+      "upper_mm": 44.1,
+      "datum": "A"
+    }
+  ],
+  "mesh_tolerance": 0.25
+}

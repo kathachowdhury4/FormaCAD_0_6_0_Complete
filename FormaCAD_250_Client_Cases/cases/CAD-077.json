@@ -1,0 +1,128 @@
+{
+ "number": 77,
+ "product": "cad",
+ "family": "Compressed panel",
+ "client": "Juniper Works 077 (fictional)",
+ "country": "SG",
+ "sector": "Electrical cabinets",
+ "seed": 7077,
+ "brief": [
+  [
+   "Part",
+   "Compressed panel"
+  ],
+  [
+   "Size",
+   "400 × 200 mm"
+  ],
+  [
+   "Stress",
+   "40 MPa"
+  ],
+  [
+   "Safety against buckling",
+   "1.5"
+  ]
+ ],
+ "runs": [
+  {
+   "op": "science.plate_buckling",
+   "why": "buckling",
+   "seconds": 0.0002,
+   "error": null,
+   "input_sha256": "714d0e76bc132117875c6055f5e33abdac831296aeaa703f38ae4fe573da3ae4"
+  }
+ ],
+ "checks": [
+  {
+   "kind": "independent",
+   "name": "Critical stress",
+   "value": 72.30479414717476,
+   "target": 72.30479414717479,
+   "tol": 1e-06,
+   "unit": "MPa",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Safety against buckling",
+   "value": 1.807619853679369,
+   "target": 1.5,
+   "rule": "min",
+   "unit": "",
+   "ok": true
+  }
+ ],
+ "changes": [],
+ "results": [
+  [
+   "Thickness",
+   2,
+   "mm"
+  ],
+  [
+   "Critical stress",
+   72.304794,
+   "MPa"
+  ],
+  [
+   "Half waves",
+   "[2, 1]",
+   ""
+  ]
+ ],
+ "pictures": [
+  {
+   "kind": "series",
+   "title": "Critical stress against thickness",
+   "x": [
+    0.8,
+    1.0,
+    1.2000000000000002,
+    1.4000000000000001,
+    1.6,
+    1.8,
+    2.0,
+    2.2,
+    2.4000000000000004,
+    2.6,
+    2.8,
+    3.0,
+    3.2
+   ],
+   "y": [
+    11.568767063547964,
+    18.076198536793697,
+    26.02972589298293,
+    35.429349132115654,
+    46.27506825419186,
+    58.566883259211586,
+    72.30479414717479,
+    87.48880091808151,
+    104.11890357193172,
+    122.19510210872541,
+    141.71739652846256,
+    162.68578683114325,
+    185.10027301676743
+   ],
+   "xl": "Thickness, mm",
+   "yl": "Critical stress, MPa"
+  }
+ ],
+ "errors": [],
+ "outcome": "MET FIRST TIME",
+ "reference": [
+  {
+   "op": "cad.semantic_pmi",
+   "ok": true,
+   "fingerprint": "0ddda93d25d6a3c8322fd29938894132a66ea1c792db7f8082838c0e6f27c985",
+   "same": true
+  },
+  {
+   "op": "cad.format_matrix",
+   "ok": true,
+   "fingerprint": "41982c803dcb0a6fcea79ad5d0dd852f23befd2246378c63548a8c2ec92c867a",
+   "same": true
+  }
+ ]
+}

@@ -1,0 +1,167 @@
+{
+ "number": 137,
+ "product": "cad",
+ "family": "Parts list and ERP",
+ "client": "Granite Mobility 137 (fictional)",
+ "country": "IT",
+ "sector": "Machine building",
+ "seed": 7137,
+ "brief": [
+  [
+   "Order",
+   "25 units, electric drive"
+  ],
+  [
+   "Each unit",
+   "1 motors, 4 bolts per motor, kit with 5 bolts"
+  ],
+  [
+   "Delivery",
+   "parts list for the ERP system"
+  ]
+ ],
+ "runs": [
+  {
+   "op": "cad.variant_bom",
+   "why": "parts list",
+   "seconds": 0.0002,
+   "error": null,
+   "input_sha256": "f1e5750be0c86b6573b0d49872fab15f8ba90f37893721268e1b6f4bffb019bb"
+  },
+  {
+   "op": "cad.variant_bom",
+   "why": "one unit",
+   "seconds": 0.0001,
+   "error": null,
+   "input_sha256": "9933f14e2d0d742cf55287f16e6cb5fc7af2cf988e2dc36742cf79007ba1a8f8"
+  },
+  {
+   "op": "cad.variant_bom",
+   "why": "wrong variant",
+   "seconds": 0.0001,
+   "error": null,
+   "input_sha256": "0d0d5191e40e5d1929659c2d33bff079bb6af84c18cc9e3702a44128eec5fd6e"
+  },
+  {
+   "op": "cad.bom_reconcile",
+   "why": "compare lists",
+   "seconds": 0.0001,
+   "error": null,
+   "input_sha256": "3800f3be4fa1a4c513f8ce021dfbc5111139136ef56d9b50ad2cb43562856115"
+  },
+  {
+   "op": "cad.bom_reconcile",
+   "why": "compare equal lists",
+   "seconds": 0.0,
+   "error": null,
+   "input_sha256": "838a3ba0a025817e99f7af1126c5f73e152d6eeb776c209fea3fd14ea9a4f048"
+  },
+  {
+   "op": "cad.erp_export",
+   "why": "ERP tables",
+   "seconds": 0.0001,
+   "error": null,
+   "input_sha256": "b784d0e4ba026e075f936c7e6dbebb531237bd80efc42cc68123efa0d00db63e"
+  },
+  {
+   "op": "cad.where_used",
+   "why": "where used",
+   "seconds": 0.0,
+   "error": null,
+   "input_sha256": "7a39c5e077a3c873c50f63ec6202c5ce77cc16ed8584dc1c526a6ff87cad60b0"
+  }
+ ],
+ "checks": [
+  {
+   "kind": "independent",
+   "name": "Bolts",
+   "value": 225.0,
+   "target": 225.0,
+   "tol": 1e-12,
+   "unit": "",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Engine is not in the electric variant",
+   "text": "yes",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "A wrong variant is found",
+   "text": "2 differences",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Equal lists match",
+   "text": "yes",
+   "ok": true
+  },
+  {
+   "kind": "independent",
+   "name": "Lines in the ERP table",
+   "value": 3.0,
+   "target": 3.0,
+   "tol": 1e-12,
+   "unit": "",
+   "ok": true
+  }
+ ],
+ "changes": [],
+ "results": [
+  [
+   "Motors",
+   25.0,
+   ""
+  ],
+  [
+   "Bolts",
+   225.0,
+   ""
+  ],
+  [
+   "Mass of one unit",
+   40.18,
+   "kg"
+  ]
+ ],
+ "pictures": [
+  {
+   "kind": "bars",
+   "title": "Quantities for the order",
+   "rows": [
+    [
+     "unit",
+     25.0
+    ],
+    [
+     "motor",
+     25.0
+    ],
+    [
+     "bolt",
+     225.0
+    ]
+   ],
+   "xl": "Pieces"
+  }
+ ],
+ "errors": [],
+ "outcome": "MET FIRST TIME",
+ "reference": [
+  {
+   "op": "cad.exchange_roundtrip",
+   "ok": true,
+   "fingerprint": "296d0e32a3df6224ebab9d2f5bbadd71a14e7017be3be2fb70b966b15906a789",
+   "same": true
+  },
+  {
+   "op": "cad.nurbs_surface",
+   "ok": true,
+   "fingerprint": "832563a06c71f46757ac2eee655818db52ca7fd703df025229942ad2dae1f734",
+   "same": true
+  }
+ ]
+}

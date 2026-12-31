@@ -1,0 +1,293 @@
+{
+ "number": 132,
+ "product": "cad",
+ "family": "Insulated wall",
+ "client": "Vantage Works 132 (fictional)",
+ "country": "KR",
+ "sector": "Medical equipment",
+ "seed": 7132,
+ "brief": [
+  [
+   "Part",
+   "Insulated oven wall"
+  ],
+  [
+   "Area",
+   "4 m²"
+  ],
+  [
+   "Inside and outside",
+   "300 °C and 20 °C"
+  ],
+  [
+   "Largest heat loss",
+   "360 W"
+  ]
+ ],
+ "runs": [
+  {
+   "op": "science.heat_wall",
+   "why": "heat loss",
+   "seconds": 0.0001,
+   "error": null,
+   "input_sha256": "2034906eed8bf7b02cf1941894f962cdcdbe1bb2bf3a7a62e0ef564481e348bc"
+  },
+  {
+   "op": "science.heat_wall",
+   "why": "heat loss",
+   "seconds": 0.0001,
+   "error": null,
+   "input_sha256": "116f23ff7e2bec956d32be88df08d1ec38c72a3c9237d9d843f9281c553d5120"
+  },
+  {
+   "op": "science.heat_wall",
+   "why": "heat loss",
+   "seconds": 0.0001,
+   "error": null,
+   "input_sha256": "cb51d8093141d2bf90307f852c1edd3aa400e5ad22054b1aa8288a8a0cb69d64"
+  },
+  {
+   "op": "science.heat_wall",
+   "why": "heat loss",
+   "seconds": 0.0001,
+   "error": null,
+   "input_sha256": "9da0c714edbadaf6f53f123a6ae76e7eda70bac97476e6f0d7b8414beba1c741"
+  },
+  {
+   "op": "science.heat_wall",
+   "why": "heat loss",
+   "seconds": 0.0,
+   "error": null,
+   "input_sha256": "cd6050c079fc0695f0124d23e10d4d4f82dbea136e7558bdfcca69d3de2fca4e"
+  },
+  {
+   "op": "science.heat_wall",
+   "why": "heat loss",
+   "seconds": 0.0,
+   "error": null,
+   "input_sha256": "47a483ff7606596f8f9bd1259f6cfe314c49d33ea3e3e9132bd481a4d0265111"
+  },
+  {
+   "op": "science.heat_wall",
+   "why": "heat loss",
+   "seconds": 0.0,
+   "error": null,
+   "input_sha256": "1edfb71701cd6344784ebb3df986d9b5b9edf57d271e64eb3c4cde1540428484"
+  },
+  {
+   "op": "science.heat_wall",
+   "why": "heat loss",
+   "seconds": 0.0,
+   "error": null,
+   "input_sha256": "aa53cce4e0d0cef1198c31fceb2262368d073c4d382efce29ad46e0eb343e778"
+  },
+  {
+   "op": "science.heat_wall",
+   "why": "heat loss",
+   "seconds": 0.0001,
+   "error": null,
+   "input_sha256": "e512bacbdd78079a78f411452474f042818ebf805966596c5b9e820de858f19c"
+  },
+  {
+   "op": "science.heat_wall",
+   "why": "heat loss",
+   "seconds": 0.0001,
+   "error": null,
+   "input_sha256": "63ef4518460c95eef2304798b06616d9210003981b562ef2c27ce15e6aedc0d4"
+  },
+  {
+   "op": "science.heat_wall",
+   "why": "heat loss",
+   "seconds": 0.0,
+   "error": null,
+   "input_sha256": "1f491d485ecb184910994d67d3fbe7e63fd459f6e2071b388cb2da0c2fba0829"
+  },
+  {
+   "op": "science.heat_wall",
+   "why": "heat loss",
+   "seconds": 0.0,
+   "error": null,
+   "input_sha256": "79f1ad5374ebcecbda19dce4afb402dd906cd4b50c9db935f2b95f90c63e2577"
+  },
+  {
+   "op": "science.heat_wall",
+   "why": "heat loss",
+   "seconds": 0.0,
+   "error": null,
+   "input_sha256": "ca9746484873a86a29b48cdd70b998806d8558c9953945ff3cb3f7c8437ab976"
+  },
+  {
+   "op": "science.heat_wall",
+   "why": "heat loss",
+   "seconds": 0.0,
+   "error": null,
+   "input_sha256": "da6eb3153ace4ab5700a4b41096776d06c0a1d2bf56bdce99c381d7ccdd592f0"
+  },
+  {
+   "op": "science.heat_wall",
+   "why": "heat loss",
+   "seconds": 0.0,
+   "error": null,
+   "input_sha256": "21cfd3187d6d1a03f5e75190eca2dbf8bb6c75da1f5811f715b68b2f422d7ad8"
+  },
+  {
+   "op": "science.heat_wall",
+   "why": "heat loss",
+   "seconds": 0.0,
+   "error": null,
+   "input_sha256": "1b139618db0e4d4333f8fcc97c831e72f2f6b696125a5f1af37e90bf3dda723d"
+  },
+  {
+   "op": "science.heat_wall",
+   "why": "heat loss",
+   "seconds": 0.0001,
+   "error": null,
+   "input_sha256": "0976924e3b9885b5cff2ca8cb36ec4f0467cb5b97860c64f4e15a51304a2e309"
+  },
+  {
+   "op": "science.heat_wall",
+   "why": "heat loss",
+   "seconds": 0.0,
+   "error": null,
+   "input_sha256": "261b3b3d9310b8b7354d765838cb62157c1c2d8d0b65779321f9108009fb89b8"
+  },
+  {
+   "op": "science.heat_wall",
+   "why": "heat loss",
+   "seconds": 0.0,
+   "error": null,
+   "input_sha256": "f610f4ff49d70a2b9e16e73cbb95314db6f2f9d0803a7f4dd2d6ea3207bd6844"
+  },
+  {
+   "op": "science.heat_wall",
+   "why": "heat loss",
+   "seconds": 0.0,
+   "error": null,
+   "input_sha256": "36a01264f5ddb5adc2fba0e315e991d49929d2fdfc0d279bfd4820ed8f769ff1"
+  },
+  {
+   "op": "science.heat_wall",
+   "why": "heat loss",
+   "seconds": 0.0,
+   "error": null,
+   "input_sha256": "066ea72c1a0583771cf188f9968b7f61aa8fe012132c3448ebab647915c474a1"
+  },
+  {
+   "op": "science.heat_wall",
+   "why": "heat loss",
+   "seconds": 0.0,
+   "error": null,
+   "input_sha256": "61f6da745d122f4f924861dd3179b5df0fe47a8d49e8a199e820f2bba0d03973"
+  },
+  {
+   "op": "science.thermal_expansion",
+   "why": "growth of the inner sheet",
+   "seconds": 0.0001,
+   "error": null,
+   "input_sha256": "a1edf1ba7d15ba800eaa403fc1f60e87ed472d05b1d2d1a45d89be021db693e0"
+  }
+ ],
+ "checks": [
+  {
+   "kind": "independent",
+   "name": "Heat loss",
+   "value": 353.85803552622343,
+   "target": 353.85803552622343,
+   "tol": 1e-09,
+   "unit": "W",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Heat loss",
+   "value": 353.85803552622343,
+   "target": 360.0,
+   "rule": "max",
+   "unit": "W",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Outside surface temperature",
+   "value": 31.058063610194495,
+   "target": 60.0,
+   "rule": "max",
+   "unit": "°C",
+   "ok": true
+  },
+  {
+   "kind": "independent",
+   "name": "Growth of a 2 m sheet",
+   "value": 6.720000000000001,
+   "target": 6.720000000000001,
+   "tol": 1e-09,
+   "unit": "mm",
+   "ok": true
+  }
+ ],
+ "changes": [
+  "Loss 2074 W with 30 mm: 40 mm",
+  "Loss 1684 W with 40 mm: 50 mm",
+  "Loss 1418 W with 50 mm: 60 mm",
+  "Loss 1224 W with 60 mm: 70 mm",
+  "Loss 1077 W with 70 mm: 80 mm",
+  "Loss 961 W with 80 mm: 90 mm"
+ ],
+ "results": [
+  [
+   "Insulation",
+   240.0,
+   "mm"
+  ],
+  [
+   "Heat loss",
+   353.858036,
+   "W"
+  ],
+  [
+   "Outside temperature",
+   31.058064,
+   "°C"
+  ]
+ ],
+ "pictures": [
+  {
+   "kind": "series",
+   "title": "Temperature through the wall",
+   "x": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "y": [
+    300.0,
+    296.4614196447378,
+    296.4535561328372,
+    31.06002948816962,
+    31.058063610194495,
+    20.0
+   ],
+   "xl": "Surface number from the inside",
+   "yl": "Temperature, °C"
+  }
+ ],
+ "errors": [],
+ "outcome": "MET AFTER CHANGES",
+ "reference": [
+  {
+   "op": "cad.face_correspondence",
+   "ok": true,
+   "fingerprint": "e123a54ea4bc421b799f97657d8f2dde1f81c1fc3ac518fe661617e15d33a016",
+   "same": true
+  },
+  {
+   "op": "science.periodic_transport",
+   "ok": true,
+   "fingerprint": "69eb1c5ea43ae8af9d619b65a44f31d6c11085dde2e8dafdd37077c486ba80b7",
+   "same": true
+  }
+ ]
+}

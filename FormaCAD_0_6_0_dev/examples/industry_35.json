@@ -1,0 +1,54 @@
+{
+  "name": "surgical instrument handle and fixture synthetic fixture",
+  "industry": 35,
+  "features": [
+    {
+      "id": "base",
+      "op": "base",
+      "shape": {
+        "type": "box",
+        "width": 55,
+        "depth": 25,
+        "height": 7
+      }
+    },
+    {
+      "id": "hole1",
+      "op": "cut",
+      "shape": {
+        "type": "cylinder",
+        "radius": 1.375,
+        "height": 7,
+        "at": [
+          12.1,
+          6.25,
+          0
+        ]
+      }
+    },
+    {
+      "id": "hole2",
+      "op": "cut",
+      "shape": {
+        "type": "cylinder",
+        "radius": 1.375,
+        "height": 7,
+        "at": [
+          42.9,
+          18.75,
+          0
+        ]
+      }
+    }
+  ],
+  "pmi": [
+    {
+      "id": "width",
+      "nominal_mm": 55,
+      "lower_mm": 54.9,
+      "upper_mm": 55.1,
+      "datum": "A"
+    }
+  ],
+  "mesh_tolerance": 0.25
+}

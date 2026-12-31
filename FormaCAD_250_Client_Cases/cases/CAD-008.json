@@ -1,0 +1,172 @@
+{
+ "number": 8,
+ "product": "cad",
+ "family": "Wiring harness",
+ "client": "Zenith Structures 008 (fictional)",
+ "country": "RU",
+ "sector": "Marine equipment",
+ "seed": 7008,
+ "brief": [
+  [
+   "System",
+   "Wiring harness"
+  ],
+  [
+   "Loads",
+   "18 A and 6 A"
+  ],
+  [
+   "Largest voltage drop",
+   "0.5 V"
+  ],
+  [
+   "Air temperature",
+   "30 °C"
+  ]
+ ],
+ "runs": [
+  {
+   "op": "cad.harness_engineering",
+   "why": "harness check",
+   "seconds": 0.0003,
+   "error": null,
+   "input_sha256": "412b0ec7d583b305b982eecbf0d553d90421dd3b92f2945adf089fc7c25588a1"
+  },
+  {
+   "op": "cad.harness_engineering",
+   "why": "harness check",
+   "seconds": 0.0002,
+   "error": null,
+   "input_sha256": "302149f0f27f905b78327fcd343fd35f4dc221f14b212ce292b123e6aa0f4f13"
+  },
+  {
+   "op": "cad.harness_engineering",
+   "why": "harness check",
+   "seconds": 0.0002,
+   "error": null,
+   "input_sha256": "270596416e7c16ea4ede2faa703001e36a1e0cd18ae8c2242b46933ef909eff6"
+  }
+ ],
+ "checks": [
+  {
+   "kind": "independent",
+   "name": "Wire length",
+   "value": 2600.0,
+   "target": 2600.0,
+   "tol": 1e-09,
+   "unit": "mm",
+   "ok": true
+  },
+  {
+   "kind": "independent",
+   "name": "Voltage drop with hot-copper correction",
+   "value": 0.49821964919999995,
+   "target": 0.3734640000000001,
+   "tol": 0.4,
+   "unit": "V",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Voltage drop",
+   "value": 0.49821964919999995,
+   "target": 0.5,
+   "rule": "max",
+   "unit": "V",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Current capacity with derating",
+   "value": 20.0,
+   "target": 18.0,
+   "rule": "min",
+   "unit": "A",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "No open issue",
+   "text": "yes",
+   "ok": true
+  },
+  {
+   "kind": "independent",
+   "name": "Derated capacity",
+   "value": 20.0,
+   "target": 20.0,
+   "tol": 1e-06,
+   "unit": "A",
+   "ok": true
+  }
+ ],
+ "changes": [
+  "0.75 mm² wire: {'wire': 'w1', 'issue': 'current 18 A above 8.8 A'}. Next size 1.5 mm²",
+  "1.5 mm² wire: {'wire': 'w1', 'issue': 'current 18 A above 14.4 A'}. Next size 2.5 mm²"
+ ],
+ "results": [
+  [
+   "Wire",
+   "2.5",
+   "mm²"
+  ],
+  [
+   "Capacity",
+   20.0,
+   "A"
+  ],
+  [
+   "Bundle",
+   5.091169,
+   "mm"
+  ]
+ ],
+ "pictures": [
+  {
+   "kind": "outline",
+   "title": "Harness layout, mm",
+   "paths": [
+    [
+     [
+      0,
+      0
+     ],
+     [
+      1200,
+      0
+     ],
+     [
+      1200,
+      1400
+     ]
+    ],
+    [
+     [
+      1200,
+      0
+     ],
+     [
+      1900,
+      0
+     ]
+    ]
+   ]
+  }
+ ],
+ "errors": [],
+ "outcome": "MET AFTER CHANGES",
+ "reference": [
+  {
+   "op": "science.antiplane_phase_field",
+   "ok": true,
+   "fingerprint": "257323769b671a44e2a011aabcef20193c5f1a6f489879764ee99f8a5ea6c9d6",
+   "same": true
+  },
+  {
+   "op": "cad.coincident_lineage",
+   "ok": true,
+   "fingerprint": "46b6f6bbccfd7bebbf1d6bb35aa4af635997d44e5eee686a99c88257a0f9b773",
+   "same": true
+  }
+ ]
+}

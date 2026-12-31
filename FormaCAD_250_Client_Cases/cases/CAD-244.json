@@ -1,0 +1,169 @@
+{
+ "number": 244,
+ "product": "cad",
+ "family": "Portal frame",
+ "client": "Meridian Structures 244 (fictional)",
+ "country": "KR",
+ "sector": "Energy equipment",
+ "seed": 7244,
+ "brief": [
+  [
+   "Structure",
+   "Steel portal frame"
+  ],
+  [
+   "Span and height",
+   "8.5 m, 4.25 m"
+  ],
+  [
+   "Roof load",
+   "18 kN/m"
+  ],
+  [
+   "Side load",
+   "6 kN"
+  ],
+  [
+   "Steel",
+   "yield 355 MPa"
+  ],
+  [
+   "Country",
+   "KR"
+  ]
+ ],
+ "runs": [
+  {
+   "op": "cad.frame_code_check",
+   "why": "analysis and member design",
+   "seconds": 5.7686,
+   "error": null,
+   "input_sha256": "4e3cb2ac58fef1d4bc47c038d2ad6d28bf7bda883e8df945ba1c8f5b33bd2f99"
+  },
+  {
+   "op": "cad.section_library",
+   "why": "section data",
+   "seconds": 0.0006,
+   "error": null,
+   "input_sha256": "828055be660fe2ca4e5c0363f86b72e99f3fcd489a49502100b29375ac9306bf"
+  },
+  {
+   "op": "cad.section_library",
+   "why": "section data",
+   "seconds": 0.0004,
+   "error": null,
+   "input_sha256": "f77b0899b9507a7fc2d342a0cc6b63289d61f56203d4d09d5c0b69f799238d94"
+  },
+  {
+   "op": "cad.frame_detailing",
+   "why": "cut lengths",
+   "seconds": 0.4813,
+   "error": null,
+   "input_sha256": "2dad05d2e31579286f1f54fbc32ec280104b041422673a9c9b6789903dcd2797"
+  }
+ ],
+ "checks": [
+  {
+   "kind": "requirement",
+   "name": "Every member checked and passed",
+   "text": "yes",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Largest utilisation",
+   "value": 0.8244219985658019,
+   "target": 1.0,
+   "rule": "max",
+   "unit": "",
+   "ok": true
+  },
+  {
+   "kind": "independent",
+   "name": "Steel mass from areas",
+   "value": 942.0023060947541,
+   "target": 942.0021979999999,
+   "tol": 0.01,
+   "unit": "kg",
+   "ok": true
+  }
+ ],
+ "changes": [
+  "2 rounds of heavier sections: utilisation 3.59 → 0.82"
+ ],
+ "results": [
+  [
+   "Equation set",
+   "AISC360",
+   ""
+  ],
+  [
+   "Support of the equations",
+   "unconfirmed",
+   ""
+  ],
+  [
+   "column1",
+   "HEA220",
+   ""
+  ],
+  [
+   "beam",
+   "HEA240",
+   ""
+  ],
+  [
+   "column2",
+   "HEA220",
+   ""
+  ],
+  [
+   "Beam cut length",
+   8500.0,
+   "mm"
+  ]
+ ],
+ "pictures": [
+  {
+   "kind": "outline",
+   "title": "Frame, mm",
+   "paths": [
+    [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      4250
+     ],
+     [
+      8500,
+      4250
+     ],
+     [
+      8500,
+      0
+     ]
+    ]
+   ],
+   "thick": 1
+  }
+ ],
+ "errors": [],
+ "outcome": "MET AFTER CHANGES",
+ "reference": [
+  {
+   "op": "cad.bezier_join",
+   "ok": true,
+   "fingerprint": "3db285ed4973f459b20e30e2dfb53de2586c3abe5d11a78fa398216fb461b82e",
+   "same": true
+  },
+  {
+   "op": "cad.four_bar",
+   "ok": true,
+   "fingerprint": "2749d7f9b70a2e19f4da05751c0313f7613cd933122b159fef03f265a3b84dd4",
+   "same": true
+  }
+ ]
+}

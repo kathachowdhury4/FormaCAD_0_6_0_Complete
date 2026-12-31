@@ -1,0 +1,41 @@
+{
+  "name": "pump-body casting and pattern synthetic fixture",
+  "industry": 16,
+  "features": [
+    {
+      "id": "base",
+      "op": "base",
+      "shape": {
+        "type": "box",
+        "width": 80,
+        "depth": 60,
+        "height": 20
+      }
+    },
+    {
+      "id": "recess",
+      "op": "cut",
+      "shape": {
+        "type": "box",
+        "width": 43.2,
+        "depth": 28.799999999999997,
+        "height": 8.0,
+        "at": [
+          18.400000000000002,
+          15.600000000000001,
+          12.0
+        ]
+      }
+    }
+  ],
+  "pmi": [
+    {
+      "id": "width",
+      "nominal_mm": 80,
+      "lower_mm": 79.9,
+      "upper_mm": 80.1,
+      "datum": "A"
+    }
+  ],
+  "mesh_tolerance": 0.25
+}

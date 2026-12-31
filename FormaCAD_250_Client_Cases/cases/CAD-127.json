@@ -1,0 +1,193 @@
+{
+ "number": 127,
+ "product": "cad",
+ "family": "Fillet weld",
+ "client": "Larkspur Systems 127 (fictional)",
+ "country": "DE",
+ "sector": "Machine building",
+ "seed": 7127,
+ "brief": [
+  [
+   "Joint",
+   "Double fillet weld"
+  ],
+  [
+   "Length",
+   "150 mm"
+  ],
+  [
+   "Forces",
+   "40 along, 0 across, 60 normal, kN"
+  ],
+  [
+   "Ultimate strength",
+   "410 MPa"
+  ]
+ ],
+ "runs": [
+  {
+   "op": "cad.weld_size",
+   "why": "weld size",
+   "seconds": 0.0001,
+   "error": null,
+   "input_sha256": "140736fb19e0c190a7e5f2f5620705273a9d31d120a7e094fe241491d17d199e"
+  }
+ ],
+ "checks": [
+  {
+   "kind": "independent",
+   "name": "Stress ratio, directional method",
+   "value": 0.34789288459423656,
+   "target": 0.34789288459423656,
+   "tol": 0.02,
+   "unit": "",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Utilisation",
+   "value": 0.34789288459423656,
+   "target": 1.0,
+   "rule": "max",
+   "unit": "",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Throat at least 3 mm",
+   "value": 3.0,
+   "target": 3.0,
+   "rule": "min",
+   "unit": "mm",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Weld can be made",
+   "text": "yes",
+   "ok": true
+  }
+ ],
+ "changes": [],
+ "results": [
+  [
+   "Throat",
+   3.0,
+   "mm"
+  ],
+  [
+   "Leg",
+   4.242641,
+   "mm"
+  ],
+  [
+   "Length",
+   150,
+   "mm"
+  ]
+ ],
+ "pictures": [
+  {
+   "kind": "outline",
+   "title": "Joint section, mm",
+   "paths": [
+    [
+     [
+      -30,
+      -12
+     ],
+     [
+      30,
+      -12
+     ],
+     [
+      30,
+      0
+     ],
+     [
+      -30,
+      0
+     ],
+     [
+      -30,
+      -12
+     ]
+    ],
+    [
+     [
+      -6.0,
+      0
+     ],
+     [
+      6.0,
+      0
+     ],
+     [
+      6.0,
+      50
+     ],
+     [
+      -6.0,
+      50
+     ],
+     [
+      -6.0,
+      0
+     ]
+    ],
+    [
+     [
+      6.0,
+      0
+     ],
+     [
+      10.242640687119286,
+      0
+     ],
+     [
+      6.0,
+      4.242640687119286
+     ],
+     [
+      6.0,
+      0
+     ]
+    ],
+    [
+     [
+      -6.0,
+      0
+     ],
+     [
+      -10.242640687119286,
+      0
+     ],
+     [
+      -6.0,
+      4.242640687119286
+     ],
+     [
+      -6.0,
+      0
+     ]
+    ]
+   ]
+  }
+ ],
+ "errors": [],
+ "outcome": "MET FIRST TIME",
+ "reference": [
+  {
+   "op": "cad.polygon_loft",
+   "ok": true,
+   "fingerprint": "964337fd1d218357340f5a38010b42a234ee87adfc97ecc503c67ef91cd33588",
+   "same": true
+  },
+  {
+   "op": "cad.auto_pipe_route",
+   "ok": true,
+   "fingerprint": "0beface03c9890d86f056b38060c9ab5a3e9fc8d4177a47cfbf683f2a6695f49",
+   "same": true
+  }
+ ]
+}

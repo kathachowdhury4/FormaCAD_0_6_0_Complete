@@ -1,0 +1,227 @@
+{
+ "number": 70,
+ "product": "cad",
+ "family": "Cut list",
+ "client": "Kestrel Automation 070 (fictional)",
+ "country": "PK",
+ "sector": "Steel construction",
+ "seed": 7070,
+ "brief": [
+  [
+   "Order",
+   "Cut list for a steel frame"
+  ],
+  [
+   "Section",
+   "HEB160"
+  ],
+  [
+   "Pieces",
+   "7 in 3 lengths"
+  ],
+  [
+   "Stock length",
+   "12000 mm"
+  ]
+ ],
+ "runs": [
+  {
+   "op": "cad.cut_stock",
+   "why": "cut plan",
+   "seconds": 0.0002,
+   "error": null,
+   "input_sha256": "92b691d5328a734d58aa8dfcc9016c4739db46e325e7e84f245741af315662c1"
+  }
+ ],
+ "checks": [
+  {
+   "kind": "independent",
+   "name": "Every piece is cut once",
+   "value": 7.0,
+   "target": 7.0,
+   "tol": 1e-12,
+   "unit": "",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Longest filled bar",
+   "value": 10206.0,
+   "target": 12000.0,
+   "rule": "max",
+   "unit": "mm",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Bars at least total length / stock length",
+   "value": 2.0,
+   "target": 2.0,
+   "rule": "min",
+   "unit": "",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Plan proved shortest or bound reported",
+   "text": "shortest",
+   "ok": true
+  }
+ ],
+ "changes": [],
+ "results": [
+  [
+   "Stock bars",
+   2,
+   ""
+  ],
+  [
+   "Lower bound",
+   2,
+   ""
+  ],
+  [
+   "Waste",
+   18.333333,
+   "%"
+  ]
+ ],
+ "pictures": [
+  {
+   "kind": "outline",
+   "title": "Stock bars and cuts, mm",
+   "paths": [
+    [
+     [
+      0,
+      0
+     ],
+     [
+      12000,
+      0
+     ],
+     [
+      12000,
+      300
+     ],
+     [
+      0,
+      300
+     ],
+     [
+      0,
+      0
+     ]
+    ],
+    [
+     [
+      3400,
+      0
+     ],
+     [
+      3400,
+      300
+     ]
+    ],
+    [
+     [
+      6800,
+      0
+     ],
+     [
+      6800,
+      300
+     ]
+    ],
+    [
+     [
+      10200,
+      0
+     ],
+     [
+      10200,
+      300
+     ]
+    ],
+    [
+     [
+      0,
+      -450
+     ],
+     [
+      12000,
+      -450
+     ],
+     [
+      12000,
+      -150
+     ],
+     [
+      0,
+      -150
+     ],
+     [
+      0,
+      -450
+     ]
+    ],
+    [
+     [
+      2750,
+      -450
+     ],
+     [
+      2750,
+      -150
+     ]
+    ],
+    [
+     [
+      5500,
+      -450
+     ],
+     [
+      5500,
+      -150
+     ]
+    ],
+    [
+     [
+      7450,
+      -450
+     ],
+     [
+      7450,
+      -150
+     ]
+    ],
+    [
+     [
+      9400,
+      -450
+     ],
+     [
+      9400,
+      -150
+     ]
+    ]
+   ]
+  }
+ ],
+ "errors": [],
+ "outcome": "MET FIRST TIME",
+ "reference": [
+  {
+   "op": "cad.sheet_network",
+   "ok": true,
+   "fingerprint": "9701075c8f2e440f408737d68fb6b48d02c8df6f1f79f0a342386dbbda4428eb",
+   "same": true
+  },
+  {
+   "op": "cad.bend_sequence",
+   "ok": true,
+   "fingerprint": "a5915b8cd505ea3ce83aa035f23f3df7debc00a75f33fac60c7f882bf2b746a8",
+   "same": true
+  }
+ ]
+}

@@ -1,0 +1,164 @@
+{
+ "number": 188,
+ "product": "cad",
+ "family": "Insulated wall",
+ "client": "Pinnacle Instruments 188 (fictional)",
+ "country": "MY",
+ "sector": "Rail vehicles",
+ "seed": 7188,
+ "brief": [
+  [
+   "Part",
+   "Insulated oven wall"
+  ],
+  [
+   "Area",
+   "4 m²"
+  ],
+  [
+   "Inside and outside",
+   "200 °C and 20 °C"
+  ],
+  [
+   "Largest heat loss",
+   "560 W"
+  ]
+ ],
+ "runs": [
+  {
+   "op": "science.heat_wall",
+   "why": "heat loss",
+   "seconds": 0.0001,
+   "error": null,
+   "input_sha256": "bcd3d4304cc1c2f412aa29b06c507e91895a617f42a52ee6a8aac183c34a824f"
+  },
+  {
+   "op": "science.heat_wall",
+   "why": "heat loss",
+   "seconds": 0.0001,
+   "error": null,
+   "input_sha256": "19168dcb0272b1847f6e4370ee42b72c7608886bd4d1d19dcd7fc9b6dfda46df"
+  },
+  {
+   "op": "science.heat_wall",
+   "why": "heat loss",
+   "seconds": 0.0001,
+   "error": null,
+   "input_sha256": "b81c227d54d0dfa89785e56873aa00c23fe09914c5f9d3922c200e05af8a8992"
+  },
+  {
+   "op": "science.heat_wall",
+   "why": "heat loss",
+   "seconds": 0.0,
+   "error": null,
+   "input_sha256": "b9770768da00378c085d3a52c41ecd26562876e884503cd7603342ef9bc293cf"
+  },
+  {
+   "op": "science.thermal_expansion",
+   "why": "growth of the inner sheet",
+   "seconds": 0.0,
+   "error": null,
+   "input_sha256": "b5cfe1943b6bc5523e02c36d6bf82515a9d9538d7e8c9b5fae351d039e8e5c23"
+  }
+ ],
+ "checks": [
+  {
+   "kind": "independent",
+   "name": "Heat loss",
+   "value": 480.4982945276583,
+   "target": 480.4982945276583,
+   "tol": 1e-09,
+   "unit": "W",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Heat loss",
+   "value": 480.4982945276583,
+   "target": 560.0,
+   "rule": "max",
+   "unit": "W",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Outside surface temperature",
+   "value": 35.01557170398934,
+   "target": 60.0,
+   "rule": "max",
+   "unit": "°C",
+   "ok": true
+  },
+  {
+   "kind": "independent",
+   "name": "Growth of a 2 m sheet",
+   "value": 4.32,
+   "target": 4.32,
+   "tol": 1e-09,
+   "unit": "mm",
+   "ok": true
+  }
+ ],
+ "changes": [
+  "Loss 866 W with 30 mm: 40 mm",
+  "Loss 683 W with 40 mm: 50 mm",
+  "Loss 564 W with 50 mm: 60 mm"
+ ],
+ "results": [
+  [
+   "Insulation",
+   60.0,
+   "mm"
+  ],
+  [
+   "Heat loss",
+   480.498295,
+   "W"
+  ],
+  [
+   "Outside temperature",
+   35.015572,
+   "°C"
+  ]
+ ],
+ "pictures": [
+  {
+   "kind": "series",
+   "title": "Temperature through the wall",
+   "x": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "y": [
+    200.0,
+    195.1950170547234,
+    195.18433931484498,
+    35.0182411389589,
+    35.01557170398928,
+    19.999999999999943
+   ],
+   "xl": "Surface number from the inside",
+   "yl": "Temperature, °C"
+  }
+ ],
+ "errors": [],
+ "outcome": "MET AFTER CHANGES",
+ "reference": [
+  {
+   "op": "quality.trial_result",
+   "ok": true,
+   "fingerprint": "2c59a6fcff803baa0eeab0c28ca931078b2f29257d5acca0391408effad7dc0b",
+   "same": true
+  },
+  {
+   "op": "quality.country_applicability",
+   "ok": true,
+   "fingerprint": "b291bb6adeb6f04ed17849114e8194990ca998a5c6958a247ccf159e94f17a55",
+   "same": true
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+  "name": "injection mould cavity and core synthetic fixture",
+  "industry": 14,
+  "features": [
+    {
+      "id": "base",
+      "op": "base",
+      "shape": {
+        "type": "box",
+        "width": 85,
+        "depth": 70,
+        "height": 24
+      }
+    },
+    {
+      "id": "recess",
+      "op": "cut",
+      "shape": {
+        "type": "box",
+        "width": 45.900000000000006,
+        "depth": 33.6,
+        "height": 9.600000000000001,
+        "at": [
+          19.55,
+          18.2,
+          14.399999999999999
+        ]
+      }
+    }
+  ],
+  "pmi": [
+    {
+      "id": "width",
+      "nominal_mm": 85,
+      "lower_mm": 84.9,
+      "upper_mm": 85.1,
+      "datum": "A"
+    }
+  ],
+  "mesh_tolerance": 0.25
+}

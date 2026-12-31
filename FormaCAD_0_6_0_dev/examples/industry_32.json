@@ -1,0 +1,40 @@
+{
+  "name": "pump impeller and filtration manifold synthetic fixture",
+  "industry": 32,
+  "features": [
+    {
+      "id": "base",
+      "op": "base",
+      "shape": {
+        "type": "box",
+        "width": 80,
+        "depth": 80,
+        "height": 15
+      }
+    },
+    {
+      "id": "bore",
+      "op": "cut",
+      "shape": {
+        "type": "cylinder",
+        "radius": 8.0,
+        "height": 15,
+        "at": [
+          40.0,
+          40.0,
+          0
+        ]
+      }
+    }
+  ],
+  "pmi": [
+    {
+      "id": "width",
+      "nominal_mm": 80,
+      "lower_mm": 79.9,
+      "upper_mm": 80.1,
+      "datum": "A"
+    }
+  ],
+  "mesh_tolerance": 0.25
+}

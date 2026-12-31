@@ -1,0 +1,207 @@
+{
+ "number": 50,
+ "product": "cad",
+ "family": "Composite strip",
+ "client": "Tamarind Works 050 (fictional)",
+ "country": "ZA",
+ "sector": "Machine building",
+ "seed": 7050,
+ "brief": [
+  [
+   "Part",
+   "Fibre composite strip"
+  ],
+  [
+   "Layers",
+   "8 layers, 0/90 degrees"
+  ],
+  [
+   "Pull",
+   "200 kN per metre"
+  ],
+  [
+   "Largest strain",
+   "0.3 %"
+  ]
+ ],
+ "runs": [
+  {
+   "op": "science.laminate",
+   "why": "laminate",
+   "seconds": 0.0006,
+   "error": null,
+   "input_sha256": "a62eb985532a25c54d0a7e85a17110bcc1fc24e823c6099fd210d93f6b1ea3ea"
+  }
+ ],
+ "checks": [
+  {
+   "kind": "independent",
+   "name": "Stiffness A11",
+   "value": 79.93163080635432,
+   "target": 79.93163080635432,
+   "tol": 1e-09,
+   "unit": "MN/m",
+   "ok": true
+  },
+  {
+   "kind": "independent",
+   "name": "Strain",
+   "value": 0.250502775243309,
+   "target": 0.250502775243309,
+   "tol": 1e-09,
+   "unit": "%",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Strain",
+   "value": 0.250502775243309,
+   "target": 0.3,
+   "rule": "max",
+   "unit": "%",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Coupling of pull and bending",
+   "value": 1.8189894035458565e-12,
+   "target": 1e-06,
+   "rule": "max",
+   "unit": "N",
+   "ok": true
+  }
+ ],
+ "changes": [],
+ "results": [
+  [
+   "Layers",
+   8,
+   ""
+  ],
+  [
+   "Thickness",
+   1.0,
+   "mm"
+  ],
+  [
+   "Strain",
+   0.250503,
+   "%"
+  ]
+ ],
+ "pictures": [
+  {
+   "kind": "outline",
+   "title": "Layer stack, mm (thick lines: 0 degrees)",
+   "paths": [
+    [
+     [
+      0,
+      0.0
+     ],
+     [
+      4,
+      0.0
+     ]
+    ],
+    [
+     [
+      0,
+      0.125
+     ],
+     [
+      4,
+      0.125
+     ]
+    ],
+    [
+     [
+      0,
+      0.25
+     ],
+     [
+      4,
+      0.25
+     ]
+    ],
+    [
+     [
+      0,
+      0.375
+     ],
+     [
+      4,
+      0.375
+     ]
+    ],
+    [
+     [
+      0,
+      0.5
+     ],
+     [
+      4,
+      0.5
+     ]
+    ],
+    [
+     [
+      0,
+      0.625
+     ],
+     [
+      4,
+      0.625
+     ]
+    ],
+    [
+     [
+      0,
+      0.75
+     ],
+     [
+      4,
+      0.75
+     ]
+    ],
+    [
+     [
+      0,
+      0.875
+     ],
+     [
+      4,
+      0.875
+     ]
+    ],
+    [
+     [
+      0,
+      1.0
+     ],
+     [
+      4,
+      1.0
+     ]
+    ]
+   ],
+   "aspect": 0
+  }
+ ],
+ "errors": [],
+ "outcome": "MET FIRST TIME",
+ "reference": [
+  {
+   "op": "cad.drawing_sheet",
+   "ok": true,
+   "fingerprint": "9861beee1b16eb05163214767272d0cec9bcc0d55e3666dd1e794642849a0454",
+   "same": true
+  },
+  {
+   "op": "science.block_mesh",
+   "ok": true,
+   "fingerprint": "9ad63236f862e47030a6c83c730ea48c97abfd02b34a7528655662a2b700817d",
+   "same": true
+  }
+ ]
+}

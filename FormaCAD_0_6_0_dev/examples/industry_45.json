@@ -1,0 +1,41 @@
+{
+  "name": "washing machine drum and housing synthetic fixture",
+  "industry": 45,
+  "features": [
+    {
+      "id": "base",
+      "op": "base",
+      "shape": {
+        "type": "box",
+        "width": 100,
+        "depth": 60,
+        "height": 9
+      }
+    },
+    {
+      "id": "recess",
+      "op": "cut",
+      "shape": {
+        "type": "box",
+        "width": 54.0,
+        "depth": 28.799999999999997,
+        "height": 3.6,
+        "at": [
+          23.0,
+          15.600000000000001,
+          5.4
+        ]
+      }
+    }
+  ],
+  "pmi": [
+    {
+      "id": "width",
+      "nominal_mm": 100,
+      "lower_mm": 99.9,
+      "upper_mm": 100.1,
+      "datum": "A"
+    }
+  ],
+  "mesh_tolerance": 0.25
+}

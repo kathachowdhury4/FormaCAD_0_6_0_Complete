@@ -1,0 +1,155 @@
+{
+ "number": 62,
+ "product": "cad",
+ "family": "Pipe route",
+ "client": "Eastgate Structures 062 (fictional)",
+ "country": "NZ",
+ "sector": "Rail vehicles",
+ "seed": 7062,
+ "brief": [
+  [
+   "System",
+   "Cooling water pipe"
+  ],
+  [
+   "Route",
+   "1800 mm, 800 mm, 700 mm with two bends"
+  ],
+  [
+   "Flow",
+   "1 l/s"
+  ],
+  [
+   "Largest pressure loss",
+   "12000 Pa"
+  ]
+ ],
+ "runs": [
+  {
+   "op": "cad.pipe_route",
+   "why": "pipe solid",
+   "seconds": 1.1167,
+   "error": null,
+   "input_sha256": "7b00a771b4a19788f84c1aa425cd5b3abcb23acab47a6227884719b65bd3bc46"
+  },
+  {
+   "op": "science.pipe_flow",
+   "why": "pressure loss",
+   "seconds": 0.0001,
+   "error": null,
+   "input_sha256": "7372b452d7c9ddfae8ad9d8e1af0d285c74470c66af5244a311f89a2d0bf3dc2"
+  }
+ ],
+ "checks": [
+  {
+   "kind": "independent",
+   "name": "Length with two bends",
+   "value": 3245.405292768311,
+   "target": 3245.4052927683106,
+   "tol": 1e-09,
+   "unit": "mm",
+   "ok": true
+  },
+  {
+   "kind": "independent",
+   "name": "Volume of metal",
+   "value": 1055055.3227296127,
+   "target": 1055055.322729611,
+   "tol": 0.0001,
+   "unit": "mm³",
+   "ok": true
+  },
+  {
+   "kind": "independent",
+   "name": "Friction factor against the Haaland formula",
+   "value": 0.025913945777686746,
+   "target": 0.025602107540308717,
+   "tol": 0.03,
+   "unit": "",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Pressure loss",
+   "value": 955.0114296657167,
+   "target": 12000.0,
+   "rule": "max",
+   "unit": "Pa",
+   "ok": true
+  }
+ ],
+ "changes": [],
+ "results": [
+  [
+   "Pipe",
+   "42.4 × 2.6",
+   "mm"
+  ],
+  [
+   "Length",
+   3.245405,
+   "m"
+  ],
+  [
+   "Speed",
+   0.920077,
+   "m/s"
+  ],
+  [
+   "Reynolds number",
+   34158.415743,
+   ""
+  ],
+  [
+   "Loss",
+   955.01143,
+   "Pa"
+  ]
+ ],
+ "pictures": [
+  {
+   "kind": "iso",
+   "title": "Pipe route, mm",
+   "paths": [
+    [
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      1800,
+      0,
+      0
+     ],
+     [
+      1800,
+      800,
+      0
+     ],
+     [
+      1800,
+      800,
+      700
+     ]
+    ]
+   ]
+  }
+ ],
+ "errors": [],
+ "outcome": "MET FIRST TIME",
+ "reference": [
+  {
+   "op": "cad.sketch_solver",
+   "ok": true,
+   "fingerprint": "6fed193b25f387e721615c136689b9e478474e078d903c57a9d5d542ca97e31f",
+   "same": true
+  },
+  {
+   "op": "cad.three_way_merge",
+   "ok": true,
+   "fingerprint": "5b0977ccda49cf26e371c5534c81a07558cef1058cb5d620d342fef9c02e45f8",
+   "same": true
+  }
+ ]
+}

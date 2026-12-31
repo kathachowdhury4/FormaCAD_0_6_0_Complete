@@ -1,0 +1,40 @@
+{
+  "name": "turbine hub and blade-root interface synthetic fixture",
+  "industry": 27,
+  "features": [
+    {
+      "id": "base",
+      "op": "base",
+      "shape": {
+        "type": "box",
+        "width": 110,
+        "depth": 110,
+        "height": 20
+      }
+    },
+    {
+      "id": "bore",
+      "op": "cut",
+      "shape": {
+        "type": "cylinder",
+        "radius": 11.0,
+        "height": 20,
+        "at": [
+          55.0,
+          55.0,
+          0
+        ]
+      }
+    }
+  ],
+  "pmi": [
+    {
+      "id": "width",
+      "nominal_mm": 110,
+      "lower_mm": 109.9,
+      "upper_mm": 110.1,
+      "datum": "A"
+    }
+  ],
+  "mesh_tolerance": 0.25
+}

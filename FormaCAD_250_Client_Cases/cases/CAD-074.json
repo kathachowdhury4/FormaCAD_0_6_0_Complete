@@ -1,0 +1,167 @@
+{
+ "number": 74,
+ "product": "cad",
+ "family": "Loaded bar, finite elements",
+ "client": "Northway Systems 074 (fictional)",
+ "country": "FR",
+ "sector": "Medical equipment",
+ "seed": 7074,
+ "brief": [
+  [
+   "Part",
+   "Tension or compression bar"
+  ],
+  [
+   "Size",
+   "100 × 10 × 10 mm"
+  ],
+  [
+   "Pressure on the end",
+   "100 MPa"
+  ],
+  [
+   "Material",
+   "modulus 200 GPa"
+  ]
+ ],
+ "runs": [
+  {
+   "op": "science.block_analysis",
+   "why": "finite elements",
+   "seconds": 0.1382,
+   "error": null,
+   "input_sha256": "48f0e5c6d0248256e4d8ecf39e646af9ffcfefda2c0ddc5812c315a2c7512a8b"
+  },
+  {
+   "op": "science.block_mesh",
+   "why": "mesh check",
+   "seconds": 0.0097,
+   "error": null,
+   "input_sha256": "c0bb2c3b427d6a20b4607a1283244bd5b14b759e62609479697056daa2cbf27b"
+  },
+  {
+   "op": "science.cantilever_beam",
+   "why": "side load",
+   "seconds": 0.0009,
+   "error": null,
+   "input_sha256": "9c3e53a6bb41a9e283adeea25ad8863ba50058286e835fc4bed1524719a3fca2"
+  }
+ ],
+ "checks": [
+  {
+   "kind": "independent",
+   "name": "End movement against p·L/E",
+   "value": 49.17885623355666,
+   "target": 50.0,
+   "tol": 0.06,
+   "unit": "µm",
+   "ok": true
+  },
+  {
+   "kind": "independent",
+   "name": "Support force equals the load",
+   "value": 10000.000000000106,
+   "target": 10000.0,
+   "tol": 1e-06,
+   "unit": "N",
+   "ok": true
+  },
+  {
+   "kind": "independent",
+   "name": "Side load: F·L³/3EI",
+   "value": 200.0000000000414,
+   "target": 200.00000000000003,
+   "tol": 1e-06,
+   "unit": "µm",
+   "ok": true
+  }
+ ],
+ "changes": [],
+ "results": [
+  [
+   "Nodes",
+   144,
+   ""
+  ],
+  [
+   "End movement",
+   49.178856,
+   "µm"
+  ],
+  [
+   "Mean stress",
+   100.0,
+   "MPa"
+  ]
+ ],
+ "pictures": [
+  {
+   "kind": "series",
+   "title": "Side load: deflection along the bar",
+   "x": [
+    0.0,
+    5.0,
+    10.0,
+    15.0,
+    20.0,
+    25.0,
+    30.0,
+    35.0,
+    40.0,
+    45.0,
+    50.0,
+    55.0,
+    60.0,
+    65.0,
+    70.0,
+    75.0,
+    80.0,
+    85.0,
+    90.0,
+    95.0,
+    100.0
+   ],
+   "y": [
+    0.0,
+    0.7374999999994003,
+    2.899999999997807,
+    6.412499999995528,
+    11.199999999992874,
+    17.18749999999015,
+    24.299999999987637,
+    32.4624999999856,
+    41.59999999998421,
+    51.637499999983646,
+    62.49999999998402,
+    74.11249999998547,
+    86.39999999998813,
+    99.28749999999201,
+    112.69999999999696,
+    126.562500000003,
+    140.80000000001002,
+    155.33750000001766,
+    170.10000000002563,
+    185.01250000003358,
+    200.0000000000414
+   ],
+   "xl": "Length, mm",
+   "yl": "Deflection, µm"
+  }
+ ],
+ "errors": [],
+ "outcome": "MET FIRST TIME",
+ "reference": [
+  {
+   "op": "cad.concrete_beam_code_check",
+   "ok": true,
+   "fingerprint": "7c43e7f41fb0807d408a81f305dfbd0d312cb522b777b333d130bda5528bebbd",
+   "same": true
+  },
+  {
+   "op": "quality.country_basis",
+   "ok": true,
+   "fingerprint": "14adfe7b13e6e6ebaa08aec444f487daa83e55f6eac8a6eadc4a8d24394c9e5d",
+   "same": true
+  }
+ ]
+}

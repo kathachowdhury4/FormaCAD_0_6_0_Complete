@@ -1,0 +1,40 @@
+{
+  "name": "precision spindle cartridge synthetic fixture",
+  "industry": 11,
+  "features": [
+    {
+      "id": "base",
+      "op": "base",
+      "shape": {
+        "type": "box",
+        "width": 70,
+        "depth": 40,
+        "height": 22
+      }
+    },
+    {
+      "id": "bore",
+      "op": "cut",
+      "shape": {
+        "type": "cylinder",
+        "radius": 4.0,
+        "height": 22,
+        "at": [
+          35.0,
+          20.0,
+          0
+        ]
+      }
+    }
+  ],
+  "pmi": [
+    {
+      "id": "width",
+      "nominal_mm": 70,
+      "lower_mm": 69.9,
+      "upper_mm": 70.1,
+      "datum": "A"
+    }
+  ],
+  "mesh_tolerance": 0.25
+}

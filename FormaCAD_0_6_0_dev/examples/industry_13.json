@@ -1,0 +1,54 @@
+{
+  "name": "robot end-effector and gripper synthetic fixture",
+  "industry": 13,
+  "features": [
+    {
+      "id": "base",
+      "op": "base",
+      "shape": {
+        "type": "box",
+        "width": 60,
+        "depth": 30,
+        "height": 14
+      }
+    },
+    {
+      "id": "hole1",
+      "op": "cut",
+      "shape": {
+        "type": "cylinder",
+        "radius": 1.65,
+        "height": 14,
+        "at": [
+          13.2,
+          7.5,
+          0
+        ]
+      }
+    },
+    {
+      "id": "hole2",
+      "op": "cut",
+      "shape": {
+        "type": "cylinder",
+        "radius": 1.65,
+        "height": 14,
+        "at": [
+          46.800000000000004,
+          22.5,
+          0
+        ]
+      }
+    }
+  ],
+  "pmi": [
+    {
+      "id": "width",
+      "nominal_mm": 60,
+      "lower_mm": 59.9,
+      "upper_mm": 60.1,
+      "datum": "A"
+    }
+  ],
+  "mesh_tolerance": 0.25
+}

@@ -1,0 +1,152 @@
+{
+ "number": 166,
+ "product": "cad",
+ "family": "Hopper",
+ "client": "Kestrel Machines 166 (fictional)",
+ "country": "ID",
+ "sector": "Machine building",
+ "seed": 7166,
+ "brief": [
+  [
+   "Part",
+   "Hopper, solid model of the content"
+  ],
+  [
+   "Top and bottom",
+   "550 mm and 120 mm square"
+  ],
+  [
+   "Height",
+   "250 mm"
+  ],
+  [
+   "Wall angle",
+   "at least 55 degrees"
+  ]
+ ],
+ "runs": [
+  {
+   "op": "cad.polygon_loft",
+   "why": "loft",
+   "seconds": 0.0167,
+   "error": null,
+   "input_sha256": "e1c741c9b607c4f4c57f1783fe028b11d71e052d784b46a718462f87d53d6fe2"
+  },
+  {
+   "op": "cad.topology_audit",
+   "why": "solid check",
+   "seconds": 0.0161,
+   "error": null,
+   "input_sha256": "4d1b377802c0b38a134822b160b1aed8b5124c3b98b0a390fd73abfaf63ec111"
+  },
+  {
+   "op": "cad.draft_screen",
+   "why": "wall slope",
+   "seconds": 0.0179,
+   "error": null,
+   "input_sha256": "4d1b377802c0b38a134822b160b1aed8b5124c3b98b0a390fd73abfaf63ec111"
+  }
+ ],
+ "checks": [
+  {
+   "kind": "independent",
+   "name": "Volume of a truncated pyramid",
+   "value": 44671666.666666664,
+   "target": 44671666.66666667,
+   "tol": 1e-06,
+   "unit": "mm³",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Wall angle",
+   "value": 58.438188158350655,
+   "target": 55.0,
+   "rule": "min",
+   "unit": "degrees",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Closed solid",
+   "text": "yes",
+   "ok": true
+  },
+  {
+   "kind": "independent",
+   "name": "Slope from the face normals",
+   "value": 58.438188158350655,
+   "target": 58.438188158350655,
+   "tol": 0.01,
+   "unit": "degrees",
+   "ok": true
+  }
+ ],
+ "changes": [
+  "Wall angle 49°: height 250 → 300 mm",
+  "Wall angle 54°: height 300 → 350 mm"
+ ],
+ "results": [
+  [
+   "Height",
+   350,
+   "mm"
+  ],
+  [
+   "Content",
+   44.671667,
+   "litres"
+  ],
+  [
+   "Wall angle",
+   58.438188,
+   "degrees"
+  ]
+ ],
+ "pictures": [
+  {
+   "kind": "outline",
+   "title": "Side view, mm",
+   "paths": [
+    [
+     [
+      -60.0,
+      0
+     ],
+     [
+      60.0,
+      0
+     ],
+     [
+      275.0,
+      350
+     ],
+     [
+      -275.0,
+      350
+     ],
+     [
+      -60.0,
+      0
+     ]
+    ]
+   ]
+  }
+ ],
+ "errors": [],
+ "outcome": "MET AFTER CHANGES",
+ "reference": [
+  {
+   "op": "cad.resolve_references",
+   "ok": true,
+   "fingerprint": "07dadfc552221ea8155cd412a03c342cf76c7c94e2cb25301c21f942e718a328",
+   "same": true
+  },
+  {
+   "op": "cad.dependency_graph",
+   "ok": true,
+   "fingerprint": "a5de5cddc80e6532dae9151bc7a4ff519a701950a7161d8a14aca0bd6d3d81cd",
+   "same": true
+  }
+ ]
+}

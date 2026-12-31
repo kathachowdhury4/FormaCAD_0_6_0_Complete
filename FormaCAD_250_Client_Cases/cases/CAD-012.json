@@ -1,0 +1,187 @@
+{
+ "number": 12,
+ "product": "cad",
+ "family": "Steel column",
+ "client": "Cobalt Engineering 012 (fictional)",
+ "country": "NZ",
+ "sector": "Steel construction",
+ "seed": 7012,
+ "brief": [
+  [
+   "Part",
+   "Steel column, HEB"
+  ],
+  [
+   "Length",
+   "4.25 m, pinned"
+  ],
+  [
+   "Load",
+   "2200 kN"
+  ],
+  [
+   "Steel",
+   "yield 345 MPa"
+  ],
+  [
+   "Country",
+   "NZ"
+  ]
+ ],
+ "runs": [
+  {
+   "op": "cad.section_library",
+   "why": "candidates",
+   "seconds": 0.0049,
+   "error": null,
+   "input_sha256": "f77b0899b9507a7fc2d342a0cc6b63289d61f56203d4d09d5c0b69f799238d94"
+  },
+  {
+   "op": "cad.steel_member_code_check",
+   "why": "member check",
+   "seconds": 1.9278,
+   "error": null,
+   "input_sha256": "42aa31f6053575004fe936009283fc0e92547d6a19b14267b63f06d35c8cc020"
+  },
+  {
+   "op": "cad.steel_member_code_check",
+   "why": "member check",
+   "seconds": 2.4912,
+   "error": null,
+   "input_sha256": "c59a7bb24a9d807514b26d564c3e0ad904ba4d9df0849c41686bc1ea907b374b"
+  }
+ ],
+ "checks": [
+  {
+   "kind": "independent",
+   "name": "Weak-axis strength against the Euler and yield interaction",
+   "value": 2609.2269038999693,
+   "target": 2807.544703729627,
+   "tol": 0.3,
+   "unit": "kN",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Utilisation",
+   "value": 0.8431616264234035,
+   "target": 1.0,
+   "rule": "max",
+   "unit": "",
+   "ok": true
+  }
+ ],
+ "changes": [
+  "HEB100 utilisation 15.03: use HEB260"
+ ],
+ "results": [
+  [
+   "Section",
+   "HEB260",
+   ""
+  ],
+  [
+   "Equation set",
+   "AS4100",
+   ""
+  ],
+  [
+   "Support of the equations",
+   "same_form",
+   ""
+  ],
+  [
+   "Weak-axis strength",
+   2609.226904,
+   "kN"
+  ],
+  [
+   "Slenderness",
+   64.556181,
+   ""
+  ],
+  [
+   "Still to confirm",
+   "current NZS 3404 revision and member categories",
+   ""
+  ]
+ ],
+ "pictures": [
+  {
+   "kind": "outline",
+   "title": "HEB260, mm",
+   "paths": [
+    [
+     [
+      0,
+      0
+     ],
+     [
+      260.0,
+      0
+     ],
+     [
+      260.0,
+      17.5
+     ],
+     [
+      135.0,
+      17.5
+     ],
+     [
+      135.0,
+      242.5
+     ],
+     [
+      260.0,
+      242.5
+     ],
+     [
+      260.0,
+      260.0
+     ],
+     [
+      0,
+      260.0
+     ],
+     [
+      0,
+      242.5
+     ],
+     [
+      125.0,
+      242.5
+     ],
+     [
+      125.0,
+      17.5
+     ],
+     [
+      0,
+      17.5
+     ],
+     [
+      0,
+      0
+     ]
+    ]
+   ]
+  }
+ ],
+ "errors": [],
+ "outcome": "MET AFTER CHANGES",
+ "reference": [
+  {
+   "op": "science.node_triangle_contact",
+   "ok": true,
+   "fingerprint": "f302790d4f186667d593ef6333268606b449dc0fa679e0118bf142c21beb7804",
+   "same": true
+  },
+  {
+   "op": "cad.joint_motion",
+   "ok": true,
+   "fingerprint": "0af345959a94ebb615d0c82bdf4d8d73f5716afb4b2961197289bacf7cd17570",
+   "same": true
+  }
+ ]
+}

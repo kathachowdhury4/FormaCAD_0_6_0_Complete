@@ -1,0 +1,155 @@
+{
+ "number": 6,
+ "product": "cad",
+ "family": "Pipe route",
+ "client": "Kestrel Fabrication 006 (fictional)",
+ "country": "JP",
+ "sector": "Medical equipment",
+ "seed": 7006,
+ "brief": [
+  [
+   "System",
+   "Cooling water pipe"
+  ],
+  [
+   "Route",
+   "3700 mm, 900 mm, 1700 mm with two bends"
+  ],
+  [
+   "Flow",
+   "1 l/s"
+  ],
+  [
+   "Largest pressure loss",
+   "8000 Pa"
+  ]
+ ],
+ "runs": [
+  {
+   "op": "cad.pipe_route",
+   "why": "pipe solid",
+   "seconds": 1.1544,
+   "error": null,
+   "input_sha256": "0b6f953c97d7ca0b251cde4d0eab9255c1c313e347a85daf0aaa857888df958e"
+  },
+  {
+   "op": "science.pipe_flow",
+   "why": "pressure loss",
+   "seconds": 0.0002,
+   "error": null,
+   "input_sha256": "911df9aac4b98e0efef763b03014d22a68ae256fa3608705ee0c01e54b4f8d04"
+  }
+ ],
+ "checks": [
+  {
+   "kind": "independent",
+   "name": "Length with two bends",
+   "value": 6245.4052927683115,
+   "target": 6245.4052927683115,
+   "tol": 1e-09,
+   "unit": "mm",
+   "ok": true
+  },
+  {
+   "kind": "independent",
+   "name": "Volume of metal",
+   "value": 2030331.346110024,
+   "target": 2030331.3461100273,
+   "tol": 0.0001,
+   "unit": "mm³",
+   "ok": true
+  },
+  {
+   "kind": "independent",
+   "name": "Friction factor against the Haaland formula",
+   "value": 0.025913945777686746,
+   "target": 0.025602107540308717,
+   "tol": 0.03,
+   "unit": "",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Pressure loss",
+   "value": 1837.8085013846992,
+   "target": 8000.0,
+   "rule": "max",
+   "unit": "Pa",
+   "ok": true
+  }
+ ],
+ "changes": [],
+ "results": [
+  [
+   "Pipe",
+   "42.4 × 2.6",
+   "mm"
+  ],
+  [
+   "Length",
+   6.245405,
+   "m"
+  ],
+  [
+   "Speed",
+   0.920077,
+   "m/s"
+  ],
+  [
+   "Reynolds number",
+   34158.415743,
+   ""
+  ],
+  [
+   "Loss",
+   1837.808501,
+   "Pa"
+  ]
+ ],
+ "pictures": [
+  {
+   "kind": "iso",
+   "title": "Pipe route, mm",
+   "paths": [
+    [
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      3700,
+      0,
+      0
+     ],
+     [
+      3700,
+      900,
+      0
+     ],
+     [
+      3700,
+      900,
+      1700
+     ]
+    ]
+   ]
+  }
+ ],
+ "errors": [],
+ "outcome": "MET FIRST TIME",
+ "reference": [
+  {
+   "op": "science.tet_field_transfer",
+   "ok": true,
+   "fingerprint": "4fff1afef781f0c6f82b66336090ebe7e788cf19a97314bc955f635a0a7e628d",
+   "same": true
+  },
+  {
+   "op": "science.tet_untangle",
+   "ok": true,
+   "fingerprint": "5ab839fe351be0d286dc1780f22473522e48f804c91c5db7b3f3a7cc43294bb0",
+   "same": true
+  }
+ ]
+}

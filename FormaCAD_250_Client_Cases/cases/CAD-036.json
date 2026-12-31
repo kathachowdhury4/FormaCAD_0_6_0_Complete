@@ -1,0 +1,180 @@
+{
+ "number": 36,
+ "product": "cad",
+ "family": "Wiring harness",
+ "client": "Vantage Structures 036 (fictional)",
+ "country": "AU",
+ "sector": "Packaging machines",
+ "seed": 7036,
+ "brief": [
+  [
+   "System",
+   "Wiring harness"
+  ],
+  [
+   "Loads",
+   "14 A and 6 A"
+  ],
+  [
+   "Largest voltage drop",
+   "0.25 V"
+  ],
+  [
+   "Air temperature",
+   "50 °C"
+  ]
+ ],
+ "runs": [
+  {
+   "op": "cad.harness_engineering",
+   "why": "harness check",
+   "seconds": 0.0004,
+   "error": null,
+   "input_sha256": "4efb7b13c74d488d5349024a68e1dee1068a81d3e1eba4c59f515f4b5cfb6871"
+  },
+  {
+   "op": "cad.harness_engineering",
+   "why": "harness check",
+   "seconds": 0.0003,
+   "error": null,
+   "input_sha256": "d06df4a35ccf6dd51a6fa9034b349b7f4726f94b423d1d589518e83dd7c9202a"
+  },
+  {
+   "op": "cad.harness_engineering",
+   "why": "harness check",
+   "seconds": 0.0002,
+   "error": null,
+   "input_sha256": "ea1f199b0a3e8fc038349978d71726b0f62c5f0c94e0fbbbb003763b55df8042"
+  },
+  {
+   "op": "cad.harness_engineering",
+   "why": "harness check",
+   "seconds": 0.0002,
+   "error": null,
+   "input_sha256": "0e8ef7e2fb3dbdb22da10f8f649d6b85aa0571de0757527bbee816da816f034a"
+  }
+ ],
+ "checks": [
+  {
+   "kind": "independent",
+   "name": "Wire length",
+   "value": 2700.0,
+   "target": 2700.0,
+   "tol": 1e-09,
+   "unit": "mm",
+   "ok": true
+  },
+  {
+   "kind": "independent",
+   "name": "Voltage drop with hot-copper correction",
+   "value": 0.24961409549999997,
+   "target": 0.18711,
+   "tol": 0.4,
+   "unit": "V",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Voltage drop",
+   "value": 0.24961409549999997,
+   "target": 0.25,
+   "rule": "max",
+   "unit": "V",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Current capacity with derating",
+   "value": 23.292688409312767,
+   "target": 14.0,
+   "rule": "min",
+   "unit": "A",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "No open issue",
+   "text": "yes",
+   "ok": true
+  },
+  {
+   "kind": "independent",
+   "name": "Derated capacity",
+   "value": 23.292688409312767,
+   "target": 23.292688409312767,
+   "tol": 1e-06,
+   "unit": "A",
+   "ok": true
+  }
+ ],
+ "changes": [
+  "0.75 mm² wire: {'wire': 'w1', 'issue': 'current 14 A above 7.5 A'}. Next size 1.5 mm²",
+  "1.5 mm² wire: {'wire': 'w1', 'issue': 'current 14 A above 12.3 A'}. Next size 2.5 mm²",
+  "2.5 mm² wire: {'wire': 'w1', 'issue': 'voltage drop 0.402 V'}. Next size 4 mm²"
+ ],
+ "results": [
+  [
+   "Wire",
+   "4",
+   "mm²"
+  ],
+  [
+   "Capacity",
+   23.292688,
+   "A"
+  ],
+  [
+   "Bundle",
+   6.109403,
+   "mm"
+  ]
+ ],
+ "pictures": [
+  {
+   "kind": "outline",
+   "title": "Harness layout, mm",
+   "paths": [
+    [
+     [
+      0,
+      0
+     ],
+     [
+      1800,
+      0
+     ],
+     [
+      1800,
+      900
+     ]
+    ],
+    [
+     [
+      1800,
+      0
+     ],
+     [
+      2900,
+      0
+     ]
+    ]
+   ]
+  }
+ ],
+ "errors": [],
+ "outcome": "MET AFTER CHANGES",
+ "reference": [
+  {
+   "op": "science.creep",
+   "ok": true,
+   "fingerprint": "9432d27276896b083a2e0149aea35d3306bb035569c371a81208a3102434b48e",
+   "same": true
+  },
+  {
+   "op": "science.cstr",
+   "ok": true,
+   "fingerprint": "9331d04e899fe558d085cd40947e15320893a7fafb722f20a7d13bc6f57835ee",
+   "same": true
+  }
+ ]
+}

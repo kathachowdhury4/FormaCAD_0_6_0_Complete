@@ -1,0 +1,169 @@
+{
+ "number": 238,
+ "product": "cad",
+ "family": "Portal frame",
+ "client": "Summit Instruments 238 (fictional)",
+ "country": "JP",
+ "sector": "Packaging machines",
+ "seed": 7238,
+ "brief": [
+  [
+   "Structure",
+   "Steel portal frame"
+  ],
+  [
+   "Span and height",
+   "8.5 m, 4.5 m"
+  ],
+  [
+   "Roof load",
+   "25 kN/m"
+  ],
+  [
+   "Side load",
+   "10 kN"
+  ],
+  [
+   "Steel",
+   "yield 355 MPa"
+  ],
+  [
+   "Country",
+   "JP"
+  ]
+ ],
+ "runs": [
+  {
+   "op": "cad.frame_code_check",
+   "why": "analysis and member design",
+   "seconds": 14.6383,
+   "error": null,
+   "input_sha256": "92e5b7b7742d95f91194768f2c451f37c6cfe252b06594eaef98b7420ceea54c"
+  },
+  {
+   "op": "cad.section_library",
+   "why": "section data",
+   "seconds": 0.0006,
+   "error": null,
+   "input_sha256": "828055be660fe2ca4e5c0363f86b72e99f3fcd489a49502100b29375ac9306bf"
+  },
+  {
+   "op": "cad.section_library",
+   "why": "section data",
+   "seconds": 0.0004,
+   "error": null,
+   "input_sha256": "f77b0899b9507a7fc2d342a0cc6b63289d61f56203d4d09d5c0b69f799238d94"
+  },
+  {
+   "op": "cad.frame_detailing",
+   "why": "cut lengths",
+   "seconds": 0.6088,
+   "error": null,
+   "input_sha256": "a451507d9bb0985c3d31e1de2e444cbd5d1e0f750b539ae1b619fbda8ec33254"
+  }
+ ],
+ "checks": [
+  {
+   "kind": "requirement",
+   "name": "Every member checked and passed",
+   "text": "yes",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Largest utilisation",
+   "value": 0.8361263806500979,
+   "target": 1.0,
+   "rule": "max",
+   "unit": "",
+   "ok": true
+  },
+  {
+   "kind": "independent",
+   "name": "Steel mass from areas",
+   "value": 1364.2209227256976,
+   "target": 1364.222141,
+   "tol": 0.01,
+   "unit": "kg",
+   "ok": true
+  }
+ ],
+ "changes": [
+  "3 rounds of heavier sections: utilisation 7.25 → 0.84"
+ ],
+ "results": [
+  [
+   "Equation set",
+   "AIJ2005",
+   ""
+  ],
+  [
+   "Support of the equations",
+   "written",
+   ""
+  ],
+  [
+   "column1",
+   "HEA260",
+   ""
+  ],
+  [
+   "beam",
+   "HEA300",
+   ""
+  ],
+  [
+   "column2",
+   "HEA260",
+   ""
+  ],
+  [
+   "Beam cut length",
+   8500.0,
+   "mm"
+  ]
+ ],
+ "pictures": [
+  {
+   "kind": "outline",
+   "title": "Frame, mm",
+   "paths": [
+    [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      4500
+     ],
+     [
+      8500,
+      4500
+     ],
+     [
+      8500,
+      0
+     ]
+    ]
+   ],
+   "thick": 1
+  }
+ ],
+ "errors": [],
+ "outcome": "MET AFTER CHANGES",
+ "reference": [
+  {
+   "op": "science.heat_slab",
+   "ok": true,
+   "fingerprint": "80f74544ca35e9d455cfca912fbb7e6434deabe441dab90ac940319ecf35e47b",
+   "same": true
+  },
+  {
+   "op": "science.reaction_diffusion",
+   "ok": true,
+   "fingerprint": "f96fd60f5b7d7bf3456aff0071448ab94fd9fefe1411ec03996b8c8b10ba5ff1",
+   "same": true
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+  "name": "radio enclosure and antenna mount synthetic fixture",
+  "industry": 42,
+  "features": [
+    {
+      "id": "base",
+      "op": "base",
+      "shape": {
+        "type": "box",
+        "width": 88,
+        "depth": 50,
+        "height": 14
+      }
+    },
+    {
+      "id": "recess",
+      "op": "cut",
+      "shape": {
+        "type": "box",
+        "width": 47.52,
+        "depth": 24.0,
+        "height": 5.6000000000000005,
+        "at": [
+          20.240000000000002,
+          13.0,
+          8.399999999999999
+        ]
+      }
+    }
+  ],
+  "pmi": [
+    {
+      "id": "width",
+      "nominal_mm": 88,
+      "lower_mm": 87.9,
+      "upper_mm": 88.1,
+      "datum": "A"
+    }
+  ],
+  "mesh_tolerance": 0.25
+}

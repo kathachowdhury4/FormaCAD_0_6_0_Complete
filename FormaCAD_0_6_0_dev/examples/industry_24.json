@@ -1,0 +1,54 @@
+{
+  "name": "heat exchanger tube sheet synthetic fixture",
+  "industry": 24,
+  "features": [
+    {
+      "id": "base",
+      "op": "base",
+      "shape": {
+        "type": "box",
+        "width": 120,
+        "depth": 85,
+        "height": 18
+      }
+    },
+    {
+      "id": "hole1",
+      "op": "cut",
+      "shape": {
+        "type": "cylinder",
+        "radius": 4.675,
+        "height": 18,
+        "at": [
+          26.4,
+          21.25,
+          0
+        ]
+      }
+    },
+    {
+      "id": "hole2",
+      "op": "cut",
+      "shape": {
+        "type": "cylinder",
+        "radius": 4.675,
+        "height": 18,
+        "at": [
+          93.60000000000001,
+          63.75,
+          0
+        ]
+      }
+    }
+  ],
+  "pmi": [
+    {
+      "id": "width",
+      "nominal_mm": 120,
+      "lower_mm": 119.9,
+      "upper_mm": 120.1,
+      "datum": "A"
+    }
+  ],
+  "mesh_tolerance": 0.25
+}

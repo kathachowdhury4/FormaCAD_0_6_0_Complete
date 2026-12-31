@@ -1,0 +1,76 @@
+{
+  "name": "prefabricated connection plate and staircase synthetic fixture",
+  "industry": 33,
+  "features": [
+    {
+      "id": "base",
+      "op": "base",
+      "shape": {
+        "type": "box",
+        "width": 115,
+        "depth": 60,
+        "height": 12
+      }
+    },
+    {
+      "id": "lightening",
+      "op": "cut",
+      "shape": {
+        "type": "extrude",
+        "points": [
+          [
+            40.25,
+            21.0
+          ],
+          [
+            74.75,
+            21.0
+          ],
+          [
+            57.5,
+            42.0
+          ]
+        ],
+        "height": 12
+      }
+    },
+    {
+      "id": "hole1",
+      "op": "cut",
+      "shape": {
+        "type": "cylinder",
+        "radius": 3.3,
+        "height": 12,
+        "at": [
+          25.3,
+          15.0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "hole2",
+      "op": "cut",
+      "shape": {
+        "type": "cylinder",
+        "radius": 3.3,
+        "height": 12,
+        "at": [
+          89.7,
+          45.0,
+          0
+        ]
+      }
+    }
+  ],
+  "pmi": [
+    {
+      "id": "width",
+      "nominal_mm": 115,
+      "lower_mm": 114.9,
+      "upper_mm": 115.1,
+      "datum": "A"
+    }
+  ],
+  "mesh_tolerance": 0.25
+}

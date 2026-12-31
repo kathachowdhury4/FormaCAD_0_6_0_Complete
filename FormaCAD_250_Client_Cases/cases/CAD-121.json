@@ -1,0 +1,183 @@
+{
+ "number": 121,
+ "product": "cad",
+ "family": "Bent sheet angle",
+ "client": "Tamarind Equipment 121 (fictional)",
+ "country": "AU",
+ "sector": "Energy equipment",
+ "seed": 7121,
+ "brief": [
+  [
+   "Part",
+   "Bent sheet angle"
+  ],
+  [
+   "Flanges",
+   "35 and 30 mm"
+  ],
+  [
+   "Width",
+   "110 mm"
+  ],
+  [
+   "Sheet",
+   "1.5 mm, inner radius 2 mm"
+  ]
+ ],
+ "runs": [
+  {
+   "op": "cad.sheet_bend",
+   "why": "unfold",
+   "seconds": 0.029,
+   "error": null,
+   "input_sha256": "9c518cab4d444bf378aec0eb44f119038c5b93ae877eb5e77e0bc2d9ffcc8fae"
+  },
+  {
+   "op": "cad.multi_bend",
+   "why": "Z variant",
+   "seconds": 0.0381,
+   "error": null,
+   "input_sha256": "82099cc3e774cfb2dd4665e9a29afcb9ae4241e8b76891e8c0e492b1cc9dc674"
+  },
+  {
+   "op": "cad.sheet_network",
+   "why": "flat outline",
+   "seconds": 0.0011,
+   "error": null,
+   "input_sha256": "b4c94f36a590ebea42ee2fc84997d87f155ee50bf11383a7eba3a79579c06b47"
+  }
+ ],
+ "checks": [
+  {
+   "kind": "independent",
+   "name": "Flat length",
+   "value": 68.91913683535327,
+   "target": 68.91913683535327,
+   "tol": 1e-09,
+   "unit": "mm",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "K factor is physical",
+   "value": 0.33000000000000007,
+   "target": 0.3,
+   "rule": "min",
+   "unit": "",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "K factor is physical",
+   "value": 0.33000000000000007,
+   "target": 0.5,
+   "rule": "max",
+   "unit": "",
+   "ok": true
+  },
+  {
+   "kind": "independent",
+   "name": "Volume of the bent part",
+   "value": 11437.748833283185,
+   "target": 11437.748833283184,
+   "tol": 1e-06,
+   "unit": "mm³",
+   "ok": true
+  },
+  {
+   "kind": "independent",
+   "name": "Two bends in the Z variant",
+   "value": 107.83827367070654,
+   "target": 107.83827367070653,
+   "tol": 1e-09,
+   "unit": "mm",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Flat part without overlap",
+   "text": "yes",
+   "ok": true
+  }
+ ],
+ "changes": [],
+ "results": [
+  [
+   "Flat length",
+   68.919137,
+   "mm"
+  ],
+  [
+   "Bend allowance",
+   3.919137,
+   "mm"
+  ],
+  [
+   "K factor",
+   0.33,
+   ""
+  ]
+ ],
+ "pictures": [
+  {
+   "kind": "outline",
+   "title": "Flat pattern, mm",
+   "paths": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      35.0
+     ],
+     [
+      0.0,
+      39.178318229274424
+     ],
+     [
+      0.0,
+      69.17831822927442
+     ],
+     [
+      110.0,
+      69.17831822927442
+     ],
+     [
+      110.0,
+      39.178318229274424
+     ],
+     [
+      110.0,
+      35.0
+     ],
+     [
+      110.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0
+     ]
+    ]
+   ]
+  }
+ ],
+ "errors": [],
+ "outcome": "MET FIRST TIME",
+ "reference": [
+  {
+   "op": "cad.trimmed_patch",
+   "ok": true,
+   "fingerprint": "3b141f8c8ba2f2b70b475f02cb8e653ef15d0e3d5333950eef4f03179cd58665",
+   "same": true
+  },
+  {
+   "op": "cad.patch_intersection",
+   "ok": true,
+   "fingerprint": "632c6c4b03ddaca9fc5f6d4bbb74242ca4aafbdf9d5edd5f9a9a8cf66ed9e854",
+   "same": true
+  }
+ ]
+}

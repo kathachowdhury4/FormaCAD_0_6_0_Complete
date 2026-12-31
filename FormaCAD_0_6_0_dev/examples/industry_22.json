@@ -1,0 +1,76 @@
+{
+  "name": "lightweight lattice heat exchanger synthetic fixture",
+  "industry": 22,
+  "features": [
+    {
+      "id": "base",
+      "op": "base",
+      "shape": {
+        "type": "box",
+        "width": 90,
+        "depth": 80,
+        "height": 14
+      }
+    },
+    {
+      "id": "lightening",
+      "op": "cut",
+      "shape": {
+        "type": "extrude",
+        "points": [
+          [
+            31.499999999999996,
+            28.0
+          ],
+          [
+            58.5,
+            28.0
+          ],
+          [
+            45.0,
+            56.0
+          ]
+        ],
+        "height": 14
+      }
+    },
+    {
+      "id": "hole1",
+      "op": "cut",
+      "shape": {
+        "type": "cylinder",
+        "radius": 4.4,
+        "height": 14,
+        "at": [
+          19.8,
+          20.0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "hole2",
+      "op": "cut",
+      "shape": {
+        "type": "cylinder",
+        "radius": 4.4,
+        "height": 14,
+        "at": [
+          70.2,
+          60.0,
+          0
+        ]
+      }
+    }
+  ],
+  "pmi": [
+    {
+      "id": "width",
+      "nominal_mm": 90,
+      "lower_mm": 89.9,
+      "upper_mm": 90.1,
+      "datum": "A"
+    }
+  ],
+  "mesh_tolerance": 0.25
+}

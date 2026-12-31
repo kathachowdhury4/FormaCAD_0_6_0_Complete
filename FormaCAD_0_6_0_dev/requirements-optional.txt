@@ -1,0 +1,7 @@
+# Only for the named routes. The product works without them.
+torch>=2.2        # deep_predict, deep_generate, pinn_beam, deep_rl
+xgboost>=2        # ai_fit
+lightgbm>=4       # ai_fit
+catboost>=1.2     # ai_fit
+transformers>=4   # local_genai; a local model folder is needed
+mpi4py>=3.1       # distributed_solver

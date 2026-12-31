@@ -1,0 +1,76 @@
+{
+  "name": "cultivator hitch and seed-meter housing synthetic fixture",
+  "industry": 51,
+  "features": [
+    {
+      "id": "base",
+      "op": "base",
+      "shape": {
+        "type": "box",
+        "width": 110,
+        "depth": 50,
+        "height": 15
+      }
+    },
+    {
+      "id": "lightening",
+      "op": "cut",
+      "shape": {
+        "type": "extrude",
+        "points": [
+          [
+            38.5,
+            17.5
+          ],
+          [
+            71.5,
+            17.5
+          ],
+          [
+            55.0,
+            35.0
+          ]
+        ],
+        "height": 15
+      }
+    },
+    {
+      "id": "hole1",
+      "op": "cut",
+      "shape": {
+        "type": "cylinder",
+        "radius": 2.75,
+        "height": 15,
+        "at": [
+          24.2,
+          12.5,
+          0
+        ]
+      }
+    },
+    {
+      "id": "hole2",
+      "op": "cut",
+      "shape": {
+        "type": "cylinder",
+        "radius": 2.75,
+        "height": 15,
+        "at": [
+          85.8,
+          37.5,
+          0
+        ]
+      }
+    }
+  ],
+  "pmi": [
+    {
+      "id": "width",
+      "nominal_mm": 110,
+      "lower_mm": 109.9,
+      "upper_mm": 110.1,
+      "datum": "A"
+    }
+  ],
+  "mesh_tolerance": 0.25
+}

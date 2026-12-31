@@ -1,0 +1,407 @@
+{
+ "number": 154,
+ "product": "cad",
+ "family": "Cut list",
+ "client": "Birch Systems 154 (fictional)",
+ "country": "AE",
+ "sector": "Electrical cabinets",
+ "seed": 7154,
+ "brief": [
+  [
+   "Order",
+   "Cut list for a steel frame"
+  ],
+  [
+   "Section",
+   "HEA200"
+  ],
+  [
+   "Pieces",
+   "14 in 4 lengths"
+  ],
+  [
+   "Stock length",
+   "12000 mm"
+  ]
+ ],
+ "runs": [
+  {
+   "op": "cad.cut_stock",
+   "why": "cut plan",
+   "seconds": 0.0002,
+   "error": null,
+   "input_sha256": "9b562f6cae179fab123bb39a641327066afa6e5be8d6213124c190b63ab7f2e0"
+  }
+ ],
+ "checks": [
+  {
+   "kind": "independent",
+   "name": "Every piece is cut once",
+   "value": 14.0,
+   "target": 14.0,
+   "tol": 1e-12,
+   "unit": "",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Longest filled bar",
+   "value": 11903.0,
+   "target": 12000.0,
+   "rule": "max",
+   "unit": "mm",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Bars at least total length / stock length",
+   "value": 7.0,
+   "target": 7.0,
+   "rule": "min",
+   "unit": "",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Plan proved shortest or bound reported",
+   "text": "shortest",
+   "ok": true
+  }
+ ],
+ "changes": [],
+ "results": [
+  [
+   "Stock bars",
+   7,
+   ""
+  ],
+  [
+   "Lower bound",
+   7,
+   ""
+  ],
+  [
+   "Waste",
+   9.880952,
+   "%"
+  ]
+ ],
+ "pictures": [
+  {
+   "kind": "outline",
+   "title": "Stock bars and cuts, mm",
+   "paths": [
+    [
+     [
+      0,
+      0
+     ],
+     [
+      12000,
+      0
+     ],
+     [
+      12000,
+      300
+     ],
+     [
+      0,
+      300
+     ],
+     [
+      0,
+      0
+     ]
+    ],
+    [
+     [
+      6350,
+      0
+     ],
+     [
+      6350,
+      300
+     ]
+    ],
+    [
+     [
+      11900,
+      0
+     ],
+     [
+      11900,
+      300
+     ]
+    ],
+    [
+     [
+      0,
+      -450
+     ],
+     [
+      12000,
+      -450
+     ],
+     [
+      12000,
+      -150
+     ],
+     [
+      0,
+      -150
+     ],
+     [
+      0,
+      -450
+     ]
+    ],
+    [
+     [
+      6350,
+      -450
+     ],
+     [
+      6350,
+      -150
+     ]
+    ],
+    [
+     [
+      11900,
+      -450
+     ],
+     [
+      11900,
+      -150
+     ]
+    ],
+    [
+     [
+      0,
+      -900
+     ],
+     [
+      12000,
+      -900
+     ],
+     [
+      12000,
+      -600
+     ],
+     [
+      0,
+      -600
+     ],
+     [
+      0,
+      -900
+     ]
+    ],
+    [
+     [
+      6350,
+      -900
+     ],
+     [
+      6350,
+      -600
+     ]
+    ],
+    [
+     [
+      11900,
+      -900
+     ],
+     [
+      11900,
+      -600
+     ]
+    ],
+    [
+     [
+      0,
+      -1350
+     ],
+     [
+      12000,
+      -1350
+     ],
+     [
+      12000,
+      -1050
+     ],
+     [
+      0,
+      -1050
+     ],
+     [
+      0,
+      -1350
+     ]
+    ],
+    [
+     [
+      6350,
+      -1350
+     ],
+     [
+      6350,
+      -1050
+     ]
+    ],
+    [
+     [
+      11900,
+      -1350
+     ],
+     [
+      11900,
+      -1050
+     ]
+    ],
+    [
+     [
+      0,
+      -1800
+     ],
+     [
+      12000,
+      -1800
+     ],
+     [
+      12000,
+      -1500
+     ],
+     [
+      0,
+      -1500
+     ],
+     [
+      0,
+      -1800
+     ]
+    ],
+    [
+     [
+      6350,
+      -1800
+     ],
+     [
+      6350,
+      -1500
+     ]
+    ],
+    [
+     [
+      11800,
+      -1800
+     ],
+     [
+      11800,
+      -1500
+     ]
+    ],
+    [
+     [
+      0,
+      -2250
+     ],
+     [
+      12000,
+      -2250
+     ],
+     [
+      12000,
+      -1950
+     ],
+     [
+      0,
+      -1950
+     ],
+     [
+      0,
+      -2250
+     ]
+    ],
+    [
+     [
+      5450,
+      -2250
+     ],
+     [
+      5450,
+      -1950
+     ]
+    ],
+    [
+     [
+      10900,
+      -2250
+     ],
+     [
+      10900,
+      -1950
+     ]
+    ],
+    [
+     [
+      0,
+      -2700
+     ],
+     [
+      12000,
+      -2700
+     ],
+     [
+      12000,
+      -2400
+     ],
+     [
+      0,
+      -2400
+     ],
+     [
+      0,
+      -2700
+     ]
+    ],
+    [
+     [
+      2700,
+      -2700
+     ],
+     [
+      2700,
+      -2400
+     ]
+    ],
+    [
+     [
+      5400,
+      -2700
+     ],
+     [
+      5400,
+      -2400
+     ]
+    ]
+   ]
+  }
+ ],
+ "errors": [],
+ "outcome": "MET FIRST TIME",
+ "reference": [
+  {
+   "op": "cad.sketch_extrusion",
+   "ok": true,
+   "fingerprint": "31f79429748a7d8c47ce5c70f9d2d8ebf147550918ed7fe2e4fd5fa22a15a3f7",
+   "same": true
+  },
+  {
+   "op": "cad.orthographic",
+   "ok": true,
+   "fingerprint": "130a2810bc8a570257d3f96b6ebddd88996221a318a80b22d9accfe8953a0a7b",
+   "same": true
+  }
+ ]
+}

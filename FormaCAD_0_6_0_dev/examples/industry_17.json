@@ -1,0 +1,76 @@
+{
+  "name": "connecting rod preform and die synthetic fixture",
+  "industry": 17,
+  "features": [
+    {
+      "id": "base",
+      "op": "base",
+      "shape": {
+        "type": "box",
+        "width": 85,
+        "depth": 42,
+        "height": 24
+      }
+    },
+    {
+      "id": "lightening",
+      "op": "cut",
+      "shape": {
+        "type": "extrude",
+        "points": [
+          [
+            29.749999999999996,
+            14.7
+          ],
+          [
+            55.25,
+            14.7
+          ],
+          [
+            42.5,
+            29.4
+          ]
+        ],
+        "height": 24
+      }
+    },
+    {
+      "id": "hole1",
+      "op": "cut",
+      "shape": {
+        "type": "cylinder",
+        "radius": 2.31,
+        "height": 24,
+        "at": [
+          18.7,
+          10.5,
+          0
+        ]
+      }
+    },
+    {
+      "id": "hole2",
+      "op": "cut",
+      "shape": {
+        "type": "cylinder",
+        "radius": 2.31,
+        "height": 24,
+        "at": [
+          66.3,
+          31.5,
+          0
+        ]
+      }
+    }
+  ],
+  "pmi": [
+    {
+      "id": "width",
+      "nominal_mm": 85,
+      "lower_mm": 84.9,
+      "upper_mm": 85.1,
+      "datum": "A"
+    }
+  ],
+  "mesh_tolerance": 0.25
+}

@@ -1,0 +1,154 @@
+{
+ "number": 138,
+ "product": "cad",
+ "family": "Hopper",
+ "client": "Northway Mobility 138 (fictional)",
+ "country": "UK",
+ "sector": "Steel construction",
+ "seed": 7138,
+ "brief": [
+  [
+   "Part",
+   "Hopper, solid model of the content"
+  ],
+  [
+   "Top and bottom",
+   "700 mm and 80 mm square"
+  ],
+  [
+   "Height",
+   "250 mm"
+  ],
+  [
+   "Wall angle",
+   "at least 55 degrees"
+  ]
+ ],
+ "runs": [
+  {
+   "op": "cad.polygon_loft",
+   "why": "loft",
+   "seconds": 0.0169,
+   "error": null,
+   "input_sha256": "d58863dde6ef29046a60dbce506c49c6d2106f0ce4c31942ca0261e795053f52"
+  },
+  {
+   "op": "cad.topology_audit",
+   "why": "solid check",
+   "seconds": 0.0178,
+   "error": null,
+   "input_sha256": "da1c6f8dc0114d60c53810e865cffc69cabbbd0b2da98170d2547a0613272f1c"
+  },
+  {
+   "op": "cad.draft_screen",
+   "why": "wall slope",
+   "seconds": 0.0179,
+   "error": null,
+   "input_sha256": "da1c6f8dc0114d60c53810e865cffc69cabbbd0b2da98170d2547a0613272f1c"
+  }
+ ],
+ "checks": [
+  {
+   "kind": "independent",
+   "name": "Volume of a truncated pyramid",
+   "value": 82860000.0,
+   "target": 82860000.0,
+   "tol": 1e-06,
+   "unit": "mm³",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Wall angle",
+   "value": 55.43747535111818,
+   "target": 55.0,
+   "rule": "min",
+   "unit": "degrees",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Closed solid",
+   "text": "yes",
+   "ok": true
+  },
+  {
+   "kind": "independent",
+   "name": "Slope from the face normals",
+   "value": 55.43747535111818,
+   "target": 55.43747535111818,
+   "tol": 0.01,
+   "unit": "degrees",
+   "ok": true
+  }
+ ],
+ "changes": [
+  "Wall angle 39°: height 250 → 300 mm",
+  "Wall angle 44°: height 300 → 350 mm",
+  "Wall angle 48°: height 350 → 400 mm",
+  "Wall angle 52°: height 400 → 450 mm"
+ ],
+ "results": [
+  [
+   "Height",
+   450,
+   "mm"
+  ],
+  [
+   "Content",
+   82.86,
+   "litres"
+  ],
+  [
+   "Wall angle",
+   55.437475,
+   "degrees"
+  ]
+ ],
+ "pictures": [
+  {
+   "kind": "outline",
+   "title": "Side view, mm",
+   "paths": [
+    [
+     [
+      -40.0,
+      0
+     ],
+     [
+      40.0,
+      0
+     ],
+     [
+      350.0,
+      450
+     ],
+     [
+      -350.0,
+      450
+     ],
+     [
+      -40.0,
+      0
+     ]
+    ]
+   ]
+  }
+ ],
+ "errors": [],
+ "outcome": "MET AFTER CHANGES",
+ "reference": [
+  {
+   "op": "science.hex8",
+   "ok": true,
+   "fingerprint": "239de7048eae05b8fe243a727e71ab58f67f68eaef3b0c36db5d8f42849fde61",
+   "same": true
+  },
+  {
+   "op": "cad.assembly_clearance",
+   "ok": true,
+   "fingerprint": "ab625d610714f10a0bb609eb920430ef952be063e7d3590926e13bfb6dc7e5b9",
+   "same": true
+  }
+ ]
+}

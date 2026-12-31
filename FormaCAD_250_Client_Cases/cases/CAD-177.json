@@ -1,0 +1,183 @@
+{
+ "number": 177,
+ "product": "cad",
+ "family": "Bent sheet angle",
+ "client": "Northway Equipment 177 (fictional)",
+ "country": "ID",
+ "sector": "Process plant",
+ "seed": 7177,
+ "brief": [
+  [
+   "Part",
+   "Bent sheet angle"
+  ],
+  [
+   "Flanges",
+   "40 and 55 mm"
+  ],
+  [
+   "Width",
+   "50 mm"
+  ],
+  [
+   "Sheet",
+   "1.5 mm, inner radius 5 mm"
+  ]
+ ],
+ "runs": [
+  {
+   "op": "cad.sheet_bend",
+   "why": "unfold",
+   "seconds": 0.0269,
+   "error": null,
+   "input_sha256": "8caf3aa99cabed1ffd979e807340552400815d23e4b8959e18db40cc548a989d"
+  },
+  {
+   "op": "cad.multi_bend",
+   "why": "Z variant",
+   "seconds": 0.0392,
+   "error": null,
+   "input_sha256": "f7104a855f259ea930ca1d067b8915c5916428b62db32bee0ea63ccf7448aaf8"
+  },
+  {
+   "op": "cad.sheet_network",
+   "why": "flat outline",
+   "seconds": 0.0009,
+   "error": null,
+   "input_sha256": "dfa6052e6bfc49dfc5d2cdf20bb55cba8aea49f7b94122c3321571a1b1167ca5"
+  }
+ ],
+ "checks": [
+  {
+   "kind": "independent",
+   "name": "Flat length",
+   "value": 103.63152581573796,
+   "target": 103.63152581573796,
+   "tol": 1e-09,
+   "unit": "mm",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "K factor is physical",
+   "value": 0.33000000000000007,
+   "target": 0.3,
+   "rule": "min",
+   "unit": "",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "K factor is physical",
+   "value": 0.33000000000000007,
+   "target": 0.5,
+   "rule": "max",
+   "unit": "",
+   "ok": true
+  },
+  {
+   "kind": "independent",
+   "name": "Volume of the bent part",
+   "value": 7802.405915930294,
+   "target": 7802.4059159303,
+   "tol": 1e-06,
+   "unit": "mm³",
+   "ok": true
+  },
+  {
+   "kind": "independent",
+   "name": "Two bends in the Z variant",
+   "value": 152.26305163147592,
+   "target": 152.26305163147592,
+   "tol": 1e-09,
+   "unit": "mm",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Flat part without overlap",
+   "text": "yes",
+   "ok": true
+  }
+ ],
+ "changes": [],
+ "results": [
+  [
+   "Flat length",
+   103.631526,
+   "mm"
+  ],
+  [
+   "Bend allowance",
+   8.631526,
+   "mm"
+  ],
+  [
+   "K factor",
+   0.33,
+   ""
+  ]
+ ],
+ "pictures": [
+  {
+   "kind": "outline",
+   "title": "Flat pattern, mm",
+   "paths": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      40.0
+     ],
+     [
+      0.0,
+      48.89070720965911
+     ],
+     [
+      0.0,
+      103.89070720965911
+     ],
+     [
+      50.0,
+      103.89070720965911
+     ],
+     [
+      50.0,
+      48.89070720965911
+     ],
+     [
+      50.0,
+      40.0
+     ],
+     [
+      50.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0
+     ]
+    ]
+   ]
+  }
+ ],
+ "errors": [],
+ "outcome": "MET FIRST TIME",
+ "reference": [
+  {
+   "op": "cad.cut_stock",
+   "ok": true,
+   "fingerprint": "4e431037c5534eea0a4e3a97527307916e9e0e45fc5831f52de985789c2f09f4",
+   "same": true
+  },
+  {
+   "op": "cad.weld_size",
+   "ok": true,
+   "fingerprint": "ee5f572b87f809347d4aa2dfc4f1a66570c3491634cdeff5c338d0cd8b10b4f7",
+   "same": true
+  }
+ ]
+}

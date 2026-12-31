@@ -1,0 +1,54 @@
+{
+  "name": "analytical instrument sample stage synthetic fixture",
+  "industry": 44,
+  "features": [
+    {
+      "id": "base",
+      "op": "base",
+      "shape": {
+        "type": "box",
+        "width": 60,
+        "depth": 50,
+        "height": 8
+      }
+    },
+    {
+      "id": "hole1",
+      "op": "cut",
+      "shape": {
+        "type": "cylinder",
+        "radius": 2.75,
+        "height": 8,
+        "at": [
+          13.2,
+          12.5,
+          0
+        ]
+      }
+    },
+    {
+      "id": "hole2",
+      "op": "cut",
+      "shape": {
+        "type": "cylinder",
+        "radius": 2.75,
+        "height": 8,
+        "at": [
+          46.800000000000004,
+          37.5,
+          0
+        ]
+      }
+    }
+  ],
+  "pmi": [
+    {
+      "id": "width",
+      "nominal_mm": 60,
+      "lower_mm": 59.9,
+      "upper_mm": 60.1,
+      "datum": "A"
+    }
+  ],
+  "mesh_tolerance": 0.25
+}

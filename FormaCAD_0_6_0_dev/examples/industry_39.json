@@ -1,0 +1,40 @@
+{
+  "name": "bioreactor impeller and single-use port adapter synthetic fixture",
+  "industry": 39,
+  "features": [
+    {
+      "id": "base",
+      "op": "base",
+      "shape": {
+        "type": "box",
+        "width": 60,
+        "depth": 60,
+        "height": 12
+      }
+    },
+    {
+      "id": "bore",
+      "op": "cut",
+      "shape": {
+        "type": "cylinder",
+        "radius": 6.0,
+        "height": 12,
+        "at": [
+          30.0,
+          30.0,
+          0
+        ]
+      }
+    }
+  ],
+  "pmi": [
+    {
+      "id": "width",
+      "nominal_mm": 60,
+      "lower_mm": 59.9,
+      "upper_mm": 60.1,
+      "datum": "A"
+    }
+  ],
+  "mesh_tolerance": 0.25
+}

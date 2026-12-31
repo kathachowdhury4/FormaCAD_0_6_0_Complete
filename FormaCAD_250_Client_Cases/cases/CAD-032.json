@@ -1,0 +1,211 @@
+{
+ "number": 32,
+ "product": "cad",
+ "family": "L-bracket",
+ "client": "Summit Fabrication 032 (fictional)",
+ "country": "AE",
+ "sector": "Process plant",
+ "seed": 7032,
+ "brief": [
+  [
+   "Part",
+   "L-bracket"
+  ],
+  [
+   "Leg lengths",
+   "100 and 60 mm"
+  ],
+  [
+   "Width",
+   "80 mm"
+  ],
+  [
+   "Thickness",
+   "8 mm"
+  ],
+  [
+   "Bore",
+   "20 H7"
+  ],
+  [
+   "Inner corner radius",
+   "4 mm"
+  ]
+ ],
+ "runs": [
+  {
+   "op": "cad.persistent_names",
+   "why": "face names",
+   "seconds": 0.0975,
+   "error": null,
+   "input_sha256": "78053b723ba881c271b51cc3241f7c18f4c7bd994897a9bcd9b90bb58966ef60"
+  },
+  {
+   "op": "cad.persistent_names",
+   "why": "after rounding the corner",
+   "seconds": 0.1267,
+   "error": null,
+   "input_sha256": "915cc45ed10314c6efc1e06d96a531878fe00db18884cd49205e5e94af35a779"
+  },
+  {
+   "op": "cad.topology_audit",
+   "why": "volume",
+   "seconds": 0.139,
+   "error": null,
+   "input_sha256": "915cc45ed10314c6efc1e06d96a531878fe00db18884cd49205e5e94af35a779"
+  },
+  {
+   "op": "cad.gdt_check",
+   "why": "tolerance scheme",
+   "seconds": 0.0842,
+   "error": null,
+   "input_sha256": "7d2866f280b826b35dd196afea2f83411e1b2156b2e40840c4f2590116c1ce81"
+  },
+  {
+   "op": "quality.iso_fit_limits",
+   "why": "bore limits",
+   "seconds": 0.0003,
+   "error": null,
+   "input_sha256": "ccbf0379e8ffeb277b1bb4ebc87576ad25fcc6b93e7de2a1670a57c5b9ec040f"
+  }
+ ],
+ "checks": [
+  {
+   "kind": "independent",
+   "name": "Volume with rounded corner",
+   "value": 95041.41622797944,
+   "target": 95041.41622797943,
+   "tol": 1e-05,
+   "unit": "mm³",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Tolerance scheme is complete",
+   "text": "complete",
+   "ok": true
+  },
+  {
+   "kind": "independent",
+   "name": "H7 upper limit",
+   "value": 21.0,
+   "target": 21.0,
+   "tol": 1e-09,
+   "unit": "µm",
+   "ok": true
+  }
+ ],
+ "changes": [],
+ "results": [
+  [
+   "Volume",
+   95041.416228,
+   "mm³"
+  ],
+  [
+   "Mass",
+   0.746075,
+   "kg"
+  ],
+  [
+   "Bore limits",
+   "20.000 to 20.021",
+   "mm"
+  ],
+  [
+   "Faces kept their names",
+   12,
+   "of 12"
+  ]
+ ],
+ "pictures": [
+  {
+   "kind": "outline",
+   "title": "Side view, mm",
+   "paths": [
+    [
+     [
+      0,
+      0
+     ],
+     [
+      100,
+      0
+     ],
+     [
+      100,
+      8
+     ],
+     [
+      12,
+      8
+     ],
+     [
+      12.0,
+      8.0
+     ],
+     [
+      11.219638711935486,
+      8.076858878387078
+     ],
+     [
+      10.469266270539642,
+      8.304481869954852
+     ],
+     [
+      9.777719067921591,
+      8.674121550789819
+     ],
+     [
+      9.17157287525381,
+      9.17157287525381
+     ],
+     [
+      8.674121550789819,
+      9.777719067921591
+     ],
+     [
+      8.304481869954852,
+      10.469266270539642
+     ],
+     [
+      8.076858878387078,
+      11.219638711935486
+     ],
+     [
+      8.0,
+      12.0
+     ],
+     [
+      8,
+      60
+     ],
+     [
+      0,
+      60
+     ],
+     [
+      0,
+      0
+     ]
+    ]
+   ]
+  }
+ ],
+ "errors": [],
+ "outcome": "MET FIRST TIME",
+ "reference": [
+  {
+   "op": "cad.exchange_roundtrip",
+   "ok": true,
+   "fingerprint": "296d0e32a3df6224ebab9d2f5bbadd71a14e7017be3be2fb70b966b15906a789",
+   "same": true
+  },
+  {
+   "op": "cad.nurbs_surface",
+   "ok": true,
+   "fingerprint": "832563a06c71f46757ac2eee655818db52ca7fd703df025229942ad2dae1f734",
+   "same": true
+  }
+ ]
+}

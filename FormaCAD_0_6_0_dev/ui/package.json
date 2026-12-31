@@ -1,0 +1,24 @@
+{
+  "name": "forma-workbench",
+  "version": "0.6.0",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "build": "node build.mjs",
+    "check": "node --test smoke.mjs model.test.mjs",
+    "test": "node --test smoke.mjs model.test.mjs",
+    "browser": "node --test browser.test.mjs",
+    "browser:cad": "node --test --test-concurrency=1 assembly.test.mjs drawing.test.mjs sheet.test.mjs strength.test.mjs forms.test.mjs learned.test.mjs",
+    "cam": "node --test cam.browser.test.mjs"
+  },
+  "dependencies": {
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "three": "^0.180.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.12",
+    "jsdom": "^26.1.0",
+    "playwright-core": "^1.56.0"
+  }
+}

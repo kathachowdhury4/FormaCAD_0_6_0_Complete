@@ -1,0 +1,156 @@
+{
+ "number": 231,
+ "product": "cad",
+ "family": "Pipe network",
+ "client": "Summit Equipment 231 (fictional)",
+ "country": "ZA",
+ "sector": "Electrical cabinets",
+ "seed": 7231,
+ "brief": [
+  [
+   "System",
+   "Branched pipe network"
+  ],
+  [
+   "Outlets",
+   "3 and 1.5 m³/h"
+  ],
+  [
+   "Pressure",
+   "1.6 MPa"
+  ],
+  [
+   "Obstacle",
+   "one cabinet, 20 mm clearance"
+  ]
+ ],
+ "runs": [
+  {
+   "op": "cad.pipe_network",
+   "why": "routing",
+   "seconds": 0.0604,
+   "error": null,
+   "input_sha256": "336121cdf4e8098506e20086eccbaf84065bea63935843f0ecd3e91bfb7cfae3"
+  }
+ ],
+ "checks": [
+  {
+   "kind": "requirement",
+   "name": "Every outlet is reached",
+   "text": "yes",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Clearance to the cabinet",
+   "value": 78.2795039463168,
+   "target": 20.0,
+   "rule": "min",
+   "unit": "mm",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Wall against p·D / 2(S + 0.4p)",
+   "value": 2.6,
+   "target": 0.27870744373918066,
+   "rule": "min",
+   "unit": "mm",
+   "ok": true
+  },
+  {
+   "kind": "independent",
+   "name": "Length along all corner points",
+   "value": 1533.600047679473,
+   "target": 1533.6000486543242,
+   "tol": 0.12,
+   "unit": "mm",
+   "ok": true
+  }
+ ],
+ "changes": [],
+ "results": [
+  [
+   "Runs",
+   2,
+   ""
+  ],
+  [
+   "Straight pipe",
+   1533.205531,
+   "mm"
+  ],
+  [
+   "Needed wall",
+   0.278707,
+   "mm"
+  ]
+ ],
+ "pictures": [
+  {
+   "kind": "iso",
+   "title": "Network, mm",
+   "paths": [
+    [
+     [
+      600.0,
+      500.0,
+      300.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0
+     ]
+    ],
+    [
+     [
+      1000.0,
+      0.0,
+      0.0
+     ],
+     [
+      623.2705539101626,
+      328.80683441883076,
+      197.28410065129844
+     ],
+     [
+      512.1865540722021,
+      426.82212839350177,
+      256.09327703610103
+     ]
+    ]
+   ],
+   "boxes": [
+    [
+     [
+      400,
+      -200,
+      -200
+     ],
+     [
+      500,
+      200,
+      200
+     ]
+    ]
+   ]
+  }
+ ],
+ "errors": [],
+ "outcome": "MET FIRST TIME",
+ "reference": [
+  {
+   "op": "cad.linked_assembly",
+   "ok": true,
+   "fingerprint": "54eb154a4fda0aab4f9e2490d6d33976e68fd0d54db310163517f78a77011280",
+   "same": true
+  },
+  {
+   "op": "cad.reference_pattern",
+   "ok": true,
+   "fingerprint": "f5f3aaec972b3577b7ec6b6ac6b3fb3536447d5ac9238235a6acb70ce248a75c",
+   "same": true
+  }
+ ]
+}

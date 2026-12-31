@@ -1,0 +1,167 @@
+{
+ "number": 193,
+ "product": "cad",
+ "family": "Parts list and ERP",
+ "client": "Aster Machines 193 (fictional)",
+ "country": "TW",
+ "sector": "Electrical cabinets",
+ "seed": 7193,
+ "brief": [
+  [
+   "Order",
+   "40 units, electric drive"
+  ],
+  [
+   "Each unit",
+   "1 motors, 4 bolts per motor, kit with 3 bolts"
+  ],
+  [
+   "Delivery",
+   "parts list for the ERP system"
+  ]
+ ],
+ "runs": [
+  {
+   "op": "cad.variant_bom",
+   "why": "parts list",
+   "seconds": 0.0003,
+   "error": null,
+   "input_sha256": "7e4b7be6a1fcf0c2c2b4de32b0a4f7cfed9d0f394861f0b75940964c93775384"
+  },
+  {
+   "op": "cad.variant_bom",
+   "why": "one unit",
+   "seconds": 0.0001,
+   "error": null,
+   "input_sha256": "8132a95c871258e1e86ae1f33fb9ebb51fde21c00766f940d2bddb597785f707"
+  },
+  {
+   "op": "cad.variant_bom",
+   "why": "wrong variant",
+   "seconds": 0.0001,
+   "error": null,
+   "input_sha256": "f7b59f8d14c36bf07110bb7f4beb4fc83a1443f8b1c0c663415b4366675c9f5d"
+  },
+  {
+   "op": "cad.bom_reconcile",
+   "why": "compare lists",
+   "seconds": 0.0001,
+   "error": null,
+   "input_sha256": "bff0b04a53bc7d3bf208e615568aba323aa783242b0cefc710c07d1f3dc02911"
+  },
+  {
+   "op": "cad.bom_reconcile",
+   "why": "compare equal lists",
+   "seconds": 0.0,
+   "error": null,
+   "input_sha256": "1b9745b905065eb4dd61584085ff1008802fff07e667bb9be9700ef1f4fcdfef"
+  },
+  {
+   "op": "cad.erp_export",
+   "why": "ERP tables",
+   "seconds": 0.0001,
+   "error": null,
+   "input_sha256": "a312e516de0645b1e8ae42ff677363319e8ed587f061794d98ee0a3c7d3e4f66"
+  },
+  {
+   "op": "cad.where_used",
+   "why": "where used",
+   "seconds": 0.0,
+   "error": null,
+   "input_sha256": "9e5836f99787d7ad34318c9a96221032006a4c3077f63c41e15be86257450dd1"
+  }
+ ],
+ "checks": [
+  {
+   "kind": "independent",
+   "name": "Bolts",
+   "value": 280.0,
+   "target": 280.0,
+   "tol": 1e-12,
+   "unit": "",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Engine is not in the electric variant",
+   "text": "yes",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "A wrong variant is found",
+   "text": "2 differences",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Equal lists match",
+   "text": "yes",
+   "ok": true
+  },
+  {
+   "kind": "independent",
+   "name": "Lines in the ERP table",
+   "value": 3.0,
+   "target": 3.0,
+   "tol": 1e-12,
+   "unit": "",
+   "ok": true
+  }
+ ],
+ "changes": [],
+ "results": [
+  [
+   "Motors",
+   40.0,
+   ""
+  ],
+  [
+   "Bolts",
+   280.0,
+   ""
+  ],
+  [
+   "Mass of one unit",
+   40.14,
+   "kg"
+  ]
+ ],
+ "pictures": [
+  {
+   "kind": "bars",
+   "title": "Quantities for the order",
+   "rows": [
+    [
+     "unit",
+     40.0
+    ],
+    [
+     "motor",
+     40.0
+    ],
+    [
+     "bolt",
+     280.0
+    ]
+   ],
+   "xl": "Pieces"
+  }
+ ],
+ "errors": [],
+ "outcome": "MET FIRST TIME",
+ "reference": [
+  {
+   "op": "ai.train_and_test",
+   "ok": true,
+   "fingerprint": "404d342af35cd0e519a116a8fea620f5ccb51be8565d8b7a05ba68743d58bb19",
+   "same": true
+  },
+  {
+   "op": "ai.deep_regression",
+   "ok": true,
+   "fingerprint": "987c402cfebdee2b1c806fd72b33cd2b1b107790aaf9b46c28460ae1479171e7",
+   "same": true
+  }
+ ]
+}

@@ -1,0 +1,54 @@
+{
+  "name": "micro-positioning stage synthetic fixture",
+  "industry": 20,
+  "features": [
+    {
+      "id": "base",
+      "op": "base",
+      "shape": {
+        "type": "box",
+        "width": 48,
+        "depth": 40,
+        "height": 8
+      }
+    },
+    {
+      "id": "hole1",
+      "op": "cut",
+      "shape": {
+        "type": "cylinder",
+        "radius": 2.2,
+        "height": 8,
+        "at": [
+          10.56,
+          10.0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "hole2",
+      "op": "cut",
+      "shape": {
+        "type": "cylinder",
+        "radius": 2.2,
+        "height": 8,
+        "at": [
+          37.44,
+          30.0,
+          0
+        ]
+      }
+    }
+  ],
+  "pmi": [
+    {
+      "id": "width",
+      "nominal_mm": 48,
+      "lower_mm": 47.9,
+      "upper_mm": 48.1,
+      "datum": "A"
+    }
+  ],
+  "mesh_tolerance": 0.25
+}

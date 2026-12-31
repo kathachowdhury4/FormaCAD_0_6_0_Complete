@@ -1,0 +1,187 @@
+{
+ "number": 245,
+ "product": "cad",
+ "family": "Steel column",
+ "client": "Tamarind Structures 245 (fictional)",
+ "country": "TW",
+ "sector": "Medical equipment",
+ "seed": 7245,
+ "brief": [
+  [
+   "Part",
+   "Steel column, HEB"
+  ],
+  [
+   "Length",
+   "3.5 m, pinned"
+  ],
+  [
+   "Load",
+   "1000 kN"
+  ],
+  [
+   "Steel",
+   "yield 345 MPa"
+  ],
+  [
+   "Country",
+   "TW"
+  ]
+ ],
+ "runs": [
+  {
+   "op": "cad.section_library",
+   "why": "candidates",
+   "seconds": 0.0009,
+   "error": null,
+   "input_sha256": "f77b0899b9507a7fc2d342a0cc6b63289d61f56203d4d09d5c0b69f799238d94"
+  },
+  {
+   "op": "cad.steel_member_code_check",
+   "why": "member check",
+   "seconds": 1.8254,
+   "error": null,
+   "input_sha256": "ef537b27b1788689b354048bb62a679b1b0e089c287f059013e8b47e4fe3094e"
+  },
+  {
+   "op": "cad.steel_member_code_check",
+   "why": "member check",
+   "seconds": 2.1745,
+   "error": null,
+   "input_sha256": "2786b15fa11dfa3f90ba24ea1507ee664826924043b0e5fcb9ec905949d64698"
+  }
+ ],
+ "checks": [
+  {
+   "kind": "independent",
+   "name": "Weak-axis strength, TWLRFD formula",
+   "value": 1614.03351912624,
+   "target": 1614.0323551869042,
+   "tol": 0.02,
+   "unit": "kN",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Utilisation",
+   "value": 0.6195658195136814,
+   "target": 1.0,
+   "rule": "max",
+   "unit": "",
+   "ok": true
+  }
+ ],
+ "changes": [
+  "HEB100 utilisation 4.98: use HEB200"
+ ],
+ "results": [
+  [
+   "Section",
+   "HEB200",
+   ""
+  ],
+  [
+   "Equation set",
+   "TWLRFD",
+   ""
+  ],
+  [
+   "Support of the equations",
+   "written",
+   ""
+  ],
+  [
+   "Weak-axis strength",
+   1614.033519,
+   "kN"
+  ],
+  [
+   "Slenderness",
+   69.102759,
+   ""
+  ],
+  [
+   "Still to confirm",
+   "bending limits and welded box columns",
+   ""
+  ]
+ ],
+ "pictures": [
+  {
+   "kind": "outline",
+   "title": "HEB200, mm",
+   "paths": [
+    [
+     [
+      0,
+      0
+     ],
+     [
+      200.0,
+      0
+     ],
+     [
+      200.0,
+      15.0
+     ],
+     [
+      104.5,
+      15.0
+     ],
+     [
+      104.5,
+      185.0
+     ],
+     [
+      200.0,
+      185.0
+     ],
+     [
+      200.0,
+      200.0
+     ],
+     [
+      0,
+      200.0
+     ],
+     [
+      0,
+      185.0
+     ],
+     [
+      95.5,
+      185.0
+     ],
+     [
+      95.5,
+      15.0
+     ],
+     [
+      0,
+      15.0
+     ],
+     [
+      0,
+      0
+     ]
+    ]
+   ]
+  }
+ ],
+ "errors": [],
+ "outcome": "MET AFTER CHANGES",
+ "reference": [
+  {
+   "op": "cad.plane_segments",
+   "ok": true,
+   "fingerprint": "b595315c40c70dc4c79cc02039d8b9aafdc2c499b1ab23625642609598efdd1a",
+   "same": true
+  },
+  {
+   "op": "cam.robot_ik",
+   "ok": true,
+   "fingerprint": "e667fab03b9d01d4f0d88bcfc671d2eb376e039a7928d3e11ff03f22b291c9c6",
+   "same": true
+  }
+ ]
+}

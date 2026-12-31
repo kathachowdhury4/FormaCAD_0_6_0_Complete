@@ -1,0 +1,155 @@
+{
+ "number": 34,
+ "product": "cad",
+ "family": "Pipe route",
+ "client": "Harbour Structures 034 (fictional)",
+ "country": "TW",
+ "sector": "Energy equipment",
+ "seed": 7034,
+ "brief": [
+  [
+   "System",
+   "Cooling water pipe"
+  ],
+  [
+   "Route",
+   "5800 mm, 3400 mm, 1800 mm with two bends"
+  ],
+  [
+   "Flow",
+   "1 l/s"
+  ],
+  [
+   "Largest pressure loss",
+   "20000 Pa"
+  ]
+ ],
+ "runs": [
+  {
+   "op": "cad.pipe_route",
+   "why": "pipe solid",
+   "seconds": 1.2113,
+   "error": null,
+   "input_sha256": "546ea92f3705d2c47e903b8000d3e0aebfc0fe6985372af5d72caab2b9874921"
+  },
+  {
+   "op": "science.pipe_flow",
+   "why": "pressure loss",
+   "seconds": 0.0001,
+   "error": null,
+   "input_sha256": "5397ad56aee2ccf75b0ffca4e98d591eccc4b46790794fa15503bfbb2ec51e83"
+  }
+ ],
+ "checks": [
+  {
+   "kind": "independent",
+   "name": "Length with two bends",
+   "value": 10945.40529276831,
+   "target": 10945.405292768311,
+   "tol": 1e-09,
+   "unit": "mm",
+   "ok": true
+  },
+  {
+   "kind": "independent",
+   "name": "Volume of metal",
+   "value": 3558263.7827393543,
+   "target": 3558263.7827393454,
+   "tol": 0.0001,
+   "unit": "mm³",
+   "ok": true
+  },
+  {
+   "kind": "independent",
+   "name": "Friction factor against the Haaland formula",
+   "value": 0.025913945777686746,
+   "target": 0.025602107540308717,
+   "tol": 0.03,
+   "unit": "",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Pressure loss",
+   "value": 3220.85724707777,
+   "target": 20000.0,
+   "rule": "max",
+   "unit": "Pa",
+   "ok": true
+  }
+ ],
+ "changes": [],
+ "results": [
+  [
+   "Pipe",
+   "42.4 × 2.6",
+   "mm"
+  ],
+  [
+   "Length",
+   10.945405,
+   "m"
+  ],
+  [
+   "Speed",
+   0.920077,
+   "m/s"
+  ],
+  [
+   "Reynolds number",
+   34158.415743,
+   ""
+  ],
+  [
+   "Loss",
+   3220.857247,
+   "Pa"
+  ]
+ ],
+ "pictures": [
+  {
+   "kind": "iso",
+   "title": "Pipe route, mm",
+   "paths": [
+    [
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      5800,
+      0,
+      0
+     ],
+     [
+      5800,
+      3400,
+      0
+     ],
+     [
+      5800,
+      3400,
+      1800
+     ]
+    ]
+   ]
+  }
+ ],
+ "errors": [],
+ "outcome": "MET FIRST TIME",
+ "reference": [
+  {
+   "op": "cad.bezier_join",
+   "ok": true,
+   "fingerprint": "3db285ed4973f459b20e30e2dfb53de2586c3abe5d11a78fa398216fb461b82e",
+   "same": true
+  },
+  {
+   "op": "cad.four_bar",
+   "ok": true,
+   "fingerprint": "2749d7f9b70a2e19f4da05751c0313f7613cd933122b159fef03f265a3b84dd4",
+   "same": true
+  }
+ ]
+}

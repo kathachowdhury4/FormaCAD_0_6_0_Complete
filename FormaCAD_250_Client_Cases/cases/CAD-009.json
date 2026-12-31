@@ -1,0 +1,183 @@
+{
+ "number": 9,
+ "product": "cad",
+ "family": "Bent sheet angle",
+ "client": "Granite Structures 009 (fictional)",
+ "country": "BR",
+ "sector": "Electrical cabinets",
+ "seed": 7009,
+ "brief": [
+  [
+   "Part",
+   "Bent sheet angle"
+  ],
+  [
+   "Flanges",
+   "55 and 55 mm"
+  ],
+  [
+   "Width",
+   "80 mm"
+  ],
+  [
+   "Sheet",
+   "2 mm, inner radius 2 mm"
+  ]
+ ],
+ "runs": [
+  {
+   "op": "cad.sheet_bend",
+   "why": "unfold",
+   "seconds": 0.0287,
+   "error": null,
+   "input_sha256": "bbf030075e5ceb715cefd41311e6e580806ccd1733a76ecc04ebed3c34c30b40"
+  },
+  {
+   "op": "cad.multi_bend",
+   "why": "Z variant",
+   "seconds": 0.0413,
+   "error": null,
+   "input_sha256": "db7dd622e741c740a9cadfc03a05d551600a61c47bc0b1916a24872ac2f4bcd7"
+  },
+  {
+   "op": "cad.sheet_network",
+   "why": "flat outline",
+   "seconds": 0.0011,
+   "error": null,
+   "input_sha256": "c62a1fa67f61aa78a74689040f67cb39c0675033458b57f6b55c707051172558"
+  }
+ ],
+ "checks": [
+  {
+   "kind": "independent",
+   "name": "Flat length",
+   "value": 114.17831822927442,
+   "target": 114.17831822927442,
+   "tol": 1e-09,
+   "unit": "mm",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "K factor is physical",
+   "value": 0.33000000000000007,
+   "target": 0.3,
+   "rule": "min",
+   "unit": "",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "K factor is physical",
+   "value": 0.33000000000000007,
+   "target": 0.5,
+   "rule": "max",
+   "unit": "",
+   "ok": true
+  },
+  {
+   "kind": "independent",
+   "name": "Volume of the bent part",
+   "value": 18353.982236861546,
+   "target": 18353.98223686155,
+   "tol": 1e-06,
+   "unit": "mm³",
+   "ok": true
+  },
+  {
+   "kind": "independent",
+   "name": "Two bends in the Z variant",
+   "value": 173.35663645854885,
+   "target": 173.35663645854885,
+   "tol": 1e-09,
+   "unit": "mm",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Flat part without overlap",
+   "text": "yes",
+   "ok": true
+  }
+ ],
+ "changes": [],
+ "results": [
+  [
+   "Flat length",
+   114.178318,
+   "mm"
+  ],
+  [
+   "Bend allowance",
+   4.178318,
+   "mm"
+  ],
+  [
+   "K factor",
+   0.33,
+   ""
+  ]
+ ],
+ "pictures": [
+  {
+   "kind": "outline",
+   "title": "Flat pattern, mm",
+   "paths": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      55.0
+     ],
+     [
+      0.0,
+      59.523893421169305
+     ],
+     [
+      0.0,
+      114.5238934211693
+     ],
+     [
+      80.0,
+      114.5238934211693
+     ],
+     [
+      80.0,
+      59.523893421169305
+     ],
+     [
+      80.0,
+      55.0
+     ],
+     [
+      80.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0
+     ]
+    ]
+   ]
+  }
+ ],
+ "errors": [],
+ "outcome": "MET FIRST TIME",
+ "reference": [
+  {
+   "op": "cad.reconstruct_uv_surface",
+   "ok": true,
+   "fingerprint": "b23ae9d79bb58eee7cddafe96973dfe73da31d2507940c18a6a8504548ff64d0",
+   "same": true
+  },
+  {
+   "op": "science.mixed_finite_strain",
+   "ok": true,
+   "fingerprint": "c398586e31964b498d6100a55406879140146943016b0a967d135bdc2f52f9d0",
+   "same": true
+  }
+ ]
+}

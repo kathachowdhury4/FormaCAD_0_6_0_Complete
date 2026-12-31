@@ -1,0 +1,159 @@
+{
+ "number": 30,
+ "product": "cad",
+ "family": "Cooling curve",
+ "client": "Eastgate Machines 030 (fictional)",
+ "country": "PT",
+ "sector": "Machine building",
+ "seed": 7030,
+ "brief": [
+  [
+   "Task",
+   "Cooling of a part: temperature in time"
+  ],
+  [
+   "Start and room",
+   "90 °C and 25 °C"
+  ],
+  [
+   "Largest error",
+   "0.01 °C"
+  ],
+  [
+   "Rule",
+   "Mathematics runs as the core model only"
+  ]
+ ],
+ "runs": [
+  {
+   "op": "ai.model_selector",
+   "why": "core, although upgraders are asked for",
+   "seconds": 0.0027,
+   "error": null,
+   "input_sha256": "b65cfa1306cebc6b8705d2d853e22a3b4400e3935e32fd22a9fa927bb30a20fe"
+  },
+  {
+   "op": "ai.model_selector",
+   "why": "core with tighter tolerance",
+   "seconds": 0.0049,
+   "error": null,
+   "input_sha256": "85d7ab885a4f4f7be8ba4089dca17e822036f454820285a2dc828482beaa3cb4"
+  }
+ ],
+ "checks": [
+  {
+   "kind": "requirement",
+   "name": "Mathematics stays at the core, with or without permission",
+   "text": "yes",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Largest error against the exact formula",
+   "value": 1.7608670077606803e-08,
+   "target": 0.01,
+   "rule": "max",
+   "unit": "°C",
+   "ok": true
+  },
+  {
+   "kind": "independent",
+   "name": "End temperature",
+   "value": 33.79679341856709,
+   "target": 33.79679341037983,
+   "tol": 0.001,
+   "unit": "°C",
+   "ok": true
+  }
+ ],
+ "changes": [
+  "Core error 0.0376 °C is too large: tighter tolerance 1e-9 for the same core"
+ ],
+ "results": [
+  [
+   "Chosen model",
+   "core",
+   ""
+  ],
+  [
+   "Largest error",
+   0.0,
+   "°C"
+  ],
+  [
+   "Reason",
+   "core is final, mathematics: the equation of the user is solved as given",
+   ""
+  ]
+ ],
+ "pictures": [
+  {
+   "kind": "series",
+   "title": "Temperature in time",
+   "x": [
+    0.0,
+    2.0,
+    4.0,
+    6.0,
+    8.0,
+    10.0,
+    12.0,
+    14.0,
+    16.0,
+    18.0,
+    20.0,
+    22.0,
+    24.0,
+    26.0,
+    28.0,
+    30.0,
+    32.0,
+    34.0,
+    36.0,
+    38.0,
+    40.0
+   ],
+   "y": [
+    90.0,
+    83.8144321547287,
+    78.21749895023127,
+    73.15318433833171,
+    68.57080298720935,
+    64.42449288321286,
+    60.67275633997596,
+    57.27804475200405,
+    54.20638266291651,
+    51.427027889966745,
+    48.91216367349035,
+    46.6366204468733,
+    44.57762377467123,
+    42.71456655143523,
+    41.02880266197357,
+    39.50346041010187,
+    38.123273678241304,
+    36.874429064226064,
+    35.744427738153156,
+    34.72196025794489,
+    33.79679341856709
+   ],
+   "xl": "Time",
+   "yl": "Temperature, °C"
+  }
+ ],
+ "errors": [],
+ "outcome": "MET AFTER CHANGES",
+ "reference": [
+  {
+   "op": "science.spherical_diffusion",
+   "ok": true,
+   "fingerprint": "e9082c17f0aa588e8e54e3b01323daa7b411af45033d18cf3a5ec3ed9890e6dc",
+   "same": true
+  },
+  {
+   "op": "science.cantilever_beam",
+   "ok": true,
+   "fingerprint": "3e48a3bb51e8fbaa25605a64956902c51f018b26052fcdca6316d85bfb9afcc8",
+   "same": true
+  }
+ ]
+}

@@ -1,0 +1,171 @@
+{
+ "number": 118,
+ "product": "cad",
+ "family": "Pipe route",
+ "client": "Yarrow Engineering 118 (fictional)",
+ "country": "PK",
+ "sector": "Steel construction",
+ "seed": 7118,
+ "brief": [
+  [
+   "System",
+   "Cooling water pipe"
+  ],
+  [
+   "Route",
+   "3500 mm, 1300 mm, 1000 mm with two bends"
+  ],
+  [
+   "Flow",
+   "3 l/s"
+  ],
+  [
+   "Largest pressure loss",
+   "8000 Pa"
+  ]
+ ],
+ "runs": [
+  {
+   "op": "cad.pipe_route",
+   "why": "pipe solid",
+   "seconds": 1.1458,
+   "error": null,
+   "input_sha256": "c50eeec54a905a265605b4eeb5a0a47a94f5922df3e7d8ee602c13011cbba3d2"
+  },
+  {
+   "op": "science.pipe_flow",
+   "why": "pressure loss",
+   "seconds": 0.0001,
+   "error": null,
+   "input_sha256": "fd58beff9b88cc243c86c6408150eacca1b861218e766de993f67713cca24c2d"
+  },
+  {
+   "op": "cad.pipe_route",
+   "why": "pipe solid",
+   "seconds": 0.919,
+   "error": null,
+   "input_sha256": "39b12fcb72eb530962118bc90b1f89c1a4007e82ddf6a8b7a796918619c3c39e"
+  },
+  {
+   "op": "science.pipe_flow",
+   "why": "pressure loss",
+   "seconds": 0.0002,
+   "error": null,
+   "input_sha256": "d5bddc913653314b7a868b796438780927f96152569a851a1c1c0350048e3c7e"
+  }
+ ],
+ "checks": [
+  {
+   "kind": "independent",
+   "name": "Length with two bends",
+   "value": 5737.8083877525805,
+   "target": 5737.8083877525805,
+   "tol": 1e-09,
+   "unit": "mm",
+   "ok": true
+  },
+  {
+   "kind": "independent",
+   "name": "Volume of metal",
+   "value": 2141832.290559509,
+   "target": 2141832.2905595,
+   "tol": 0.0001,
+   "unit": "mm³",
+   "ok": true
+  },
+  {
+   "kind": "independent",
+   "name": "Friction factor against the Haaland formula",
+   "value": 0.022586193915569774,
+   "target": 0.022366082012276,
+   "tol": 0.03,
+   "unit": "",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Pressure loss",
+   "value": 6344.041788633327,
+   "target": 8000.0,
+   "rule": "max",
+   "unit": "Pa",
+   "ok": true
+  }
+ ],
+ "changes": [
+  "Loss 13394 Pa with 42.4 mm pipe: next size 48.3 mm"
+ ],
+ "results": [
+  [
+   "Pipe",
+   "48.3 × 2.6",
+   "mm"
+  ],
+  [
+   "Length",
+   5.737808,
+   "m"
+  ],
+  [
+   "Speed",
+   2.056254,
+   "m/s"
+  ],
+  [
+   "Reynolds number",
+   88447.313154,
+   ""
+  ],
+  [
+   "Loss",
+   6344.041789,
+   "Pa"
+  ]
+ ],
+ "pictures": [
+  {
+   "kind": "iso",
+   "title": "Pipe route, mm",
+   "paths": [
+    [
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      3500,
+      0,
+      0
+     ],
+     [
+      3500,
+      1300,
+      0
+     ],
+     [
+      3500,
+      1300,
+      1000
+     ]
+    ]
+   ]
+  }
+ ],
+ "errors": [],
+ "outcome": "MET AFTER CHANGES",
+ "reference": [
+  {
+   "op": "science.frictional_interface",
+   "ok": true,
+   "fingerprint": "1fa427dc868a56def6974c5913885bb7fc59b8e69bc318221088719d14904d18",
+   "same": true
+  },
+  {
+   "op": "science.cohesive_interface",
+   "ok": true,
+   "fingerprint": "b55290c4f5993b53afaf2af780ac2030851d4f8a697ca1ee889b41fb4adf9417",
+   "same": true
+  }
+ ]
+}

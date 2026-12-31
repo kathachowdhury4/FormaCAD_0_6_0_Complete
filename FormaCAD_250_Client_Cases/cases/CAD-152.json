@@ -1,0 +1,187 @@
+{
+ "number": 152,
+ "product": "cad",
+ "family": "Steel column",
+ "client": "Meridian Automation 152 (fictional)",
+ "country": "IR",
+ "sector": "Packaging machines",
+ "seed": 7152,
+ "brief": [
+  [
+   "Part",
+   "Steel column, HEB"
+  ],
+  [
+   "Length",
+   "4.0 m, pinned"
+  ],
+  [
+   "Load",
+   "700 kN"
+  ],
+  [
+   "Steel",
+   "yield 275 MPa"
+  ],
+  [
+   "Country",
+   "IR"
+  ]
+ ],
+ "runs": [
+  {
+   "op": "cad.section_library",
+   "why": "candidates",
+   "seconds": 0.0006,
+   "error": null,
+   "input_sha256": "f77b0899b9507a7fc2d342a0cc6b63289d61f56203d4d09d5c0b69f799238d94"
+  },
+  {
+   "op": "cad.steel_member_code_check",
+   "why": "member check",
+   "seconds": 1.6912,
+   "error": null,
+   "input_sha256": "2925cc9858201a8f1e421c1c7594816bd006ec828cdb716fd18a662508bba6af"
+  },
+  {
+   "op": "cad.steel_member_code_check",
+   "why": "member check",
+   "seconds": 1.7074,
+   "error": null,
+   "input_sha256": "54a3f50dddaedb50bd9589a1ce17755bc4fdc5df7c873efcc4fa184065f29b5c"
+  }
+ ],
+ "checks": [
+  {
+   "kind": "independent",
+   "name": "Weak-axis strength, AISC360 formula",
+   "value": 1033.106492303312,
+   "target": 1033.1050701400338,
+   "tol": 0.02,
+   "unit": "kN",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Utilisation",
+   "value": 0.6775680970113248,
+   "target": 1.0,
+   "rule": "max",
+   "unit": "",
+   "ok": true
+  }
+ ],
+ "changes": [
+  "HEB100 utilisation 4.30: use HEB180"
+ ],
+ "results": [
+  [
+   "Section",
+   "HEB180",
+   ""
+  ],
+  [
+   "Equation set",
+   "AISC360",
+   ""
+  ],
+  [
+   "Support of the equations",
+   "same_form",
+   ""
+  ],
+  [
+   "Weak-axis strength",
+   1033.106492,
+   "kN"
+  ],
+  [
+   "Slenderness",
+   87.529888,
+   ""
+  ],
+  [
+   "Still to confirm",
+   "current edition and tension-field rules",
+   ""
+  ]
+ ],
+ "pictures": [
+  {
+   "kind": "outline",
+   "title": "HEB180, mm",
+   "paths": [
+    [
+     [
+      0,
+      0
+     ],
+     [
+      180.0,
+      0
+     ],
+     [
+      180.0,
+      14.0
+     ],
+     [
+      94.25,
+      14.0
+     ],
+     [
+      94.25,
+      166.0
+     ],
+     [
+      180.0,
+      166.0
+     ],
+     [
+      180.0,
+      180.0
+     ],
+     [
+      0,
+      180.0
+     ],
+     [
+      0,
+      166.0
+     ],
+     [
+      85.75,
+      166.0
+     ],
+     [
+      85.75,
+      14.0
+     ],
+     [
+      0,
+      14.0
+     ],
+     [
+      0,
+      0
+     ]
+    ]
+   ]
+  }
+ ],
+ "errors": [],
+ "outcome": "MET AFTER CHANGES",
+ "reference": [
+  {
+   "op": "cad.sphere_fit",
+   "ok": true,
+   "fingerprint": "764944dcd03e75fb9d507f373aa255d4f46f99db1583fc743d1786771a66f25f",
+   "same": true
+  },
+  {
+   "op": "cad.scan_registration",
+   "ok": true,
+   "fingerprint": "5406b8b02a3280a0ae474c070fb841f53fd6c6f80aa419404103a7b120f5a526",
+   "same": true
+  }
+ ]
+}

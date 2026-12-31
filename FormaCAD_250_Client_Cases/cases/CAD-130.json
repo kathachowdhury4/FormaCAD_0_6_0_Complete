@@ -1,0 +1,167 @@
+{
+ "number": 130,
+ "product": "cad",
+ "family": "Loaded bar, finite elements",
+ "client": "Harbour Works 130 (fictional)",
+ "country": "RU",
+ "sector": "Rail vehicles",
+ "seed": 7130,
+ "brief": [
+  [
+   "Part",
+   "Tension or compression bar"
+  ],
+  [
+   "Size",
+   "60 × 15 × 20 mm"
+  ],
+  [
+   "Pressure on the end",
+   "5 MPa"
+  ],
+  [
+   "Material",
+   "modulus 70 GPa"
+  ]
+ ],
+ "runs": [
+  {
+   "op": "science.block_analysis",
+   "why": "finite elements",
+   "seconds": 0.132,
+   "error": null,
+   "input_sha256": "a700cd305b1105852834c6397529f7fb2d23b1d999d9eba35ba0583ff61894ae"
+  },
+  {
+   "op": "science.block_mesh",
+   "why": "mesh check",
+   "seconds": 0.0089,
+   "error": null,
+   "input_sha256": "c9fb1e4c420784fe853b2e54e1dadb2131009b2b123958dd0687dcfa52a33657"
+  },
+  {
+   "op": "science.cantilever_beam",
+   "why": "side load",
+   "seconds": 0.0009,
+   "error": null,
+   "input_sha256": "ef85da7f339148e0e0cc401344f184a5e9e0f2d8371bd467cd2abea341a1dc86"
+  }
+ ],
+ "checks": [
+  {
+   "kind": "independent",
+   "name": "End movement against p·L/E",
+   "value": 4.203828595515132,
+   "target": 4.285714285714286,
+   "tol": 0.06,
+   "unit": "µm",
+   "ok": true
+  },
+  {
+   "kind": "independent",
+   "name": "Support force equals the load",
+   "value": 1500.0000000000234,
+   "target": 1500.0,
+   "tol": 1e-06,
+   "unit": "N",
+   "ok": true
+  },
+  {
+   "kind": "independent",
+   "name": "Side load: F·L³/3EI",
+   "value": 10.28571428566279,
+   "target": 10.285714285714283,
+   "tol": 1e-06,
+   "unit": "µm",
+   "ok": true
+  }
+ ],
+ "changes": [],
+ "results": [
+  [
+   "Nodes",
+   144,
+   ""
+  ],
+  [
+   "End movement",
+   4.203829,
+   "µm"
+  ],
+  [
+   "Mean stress",
+   5.0,
+   "MPa"
+  ]
+ ],
+ "pictures": [
+  {
+   "kind": "series",
+   "title": "Side load: deflection along the bar",
+   "x": [
+    0.0,
+    3.0,
+    6.0,
+    9.000000000000002,
+    12.0,
+    15.0,
+    18.000000000000004,
+    21.0,
+    24.0,
+    27.0,
+    30.0,
+    33.0,
+    36.00000000000001,
+    39.0,
+    42.0,
+    45.0,
+    48.0,
+    51.00000000000001,
+    54.0,
+    57.0,
+    60.0
+   ],
+   "y": [
+    0.0,
+    0.03792857142830761,
+    0.14914285714183165,
+    0.32978571428347375,
+    0.5759999999961356,
+    0.8839285714227189,
+    1.249714285706126,
+    1.6694999999892604,
+    2.139428571415023,
+    2.655642857126317,
+    3.2142857142660426,
+    3.811499999977102,
+    4.443428571402392,
+    5.10621428568481,
+    5.7959999999672505,
+    6.508928571392616,
+    7.241142857103746,
+    7.988785714243483,
+    8.747999999954672,
+    9.514928571380159,
+    10.28571428566279
+   ],
+   "xl": "Length, mm",
+   "yl": "Deflection, µm"
+  }
+ ],
+ "errors": [],
+ "outcome": "MET FIRST TIME",
+ "reference": [
+  {
+   "op": "ai.multifidelity_gp",
+   "ok": true,
+   "fingerprint": "45a4d5b6355d65b02143551a78055f8c88de2dfe868cc1cbbc4df02e504281d4",
+   "same": true
+  },
+  {
+   "op": "science.linear_portfolio",
+   "ok": true,
+   "fingerprint": "43f3051911557a1c00f1878337285e5a3214014bbfeedfdc758ba6273fc86a45",
+   "same": true
+  }
+ ]
+}

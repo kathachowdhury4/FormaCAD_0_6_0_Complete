@@ -1,0 +1,76 @@
+{
+  "name": "large bearing pedestal synthetic fixture",
+  "industry": 21,
+  "features": [
+    {
+      "id": "base",
+      "op": "base",
+      "shape": {
+        "type": "box",
+        "width": 140,
+        "depth": 80,
+        "height": 24
+      }
+    },
+    {
+      "id": "lightening",
+      "op": "cut",
+      "shape": {
+        "type": "extrude",
+        "points": [
+          [
+            49.0,
+            28.0
+          ],
+          [
+            91.0,
+            28.0
+          ],
+          [
+            70.0,
+            56.0
+          ]
+        ],
+        "height": 24
+      }
+    },
+    {
+      "id": "hole1",
+      "op": "cut",
+      "shape": {
+        "type": "cylinder",
+        "radius": 4.4,
+        "height": 24,
+        "at": [
+          30.8,
+          20.0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "hole2",
+      "op": "cut",
+      "shape": {
+        "type": "cylinder",
+        "radius": 4.4,
+        "height": 24,
+        "at": [
+          109.2,
+          60.0,
+          0
+        ]
+      }
+    }
+  ],
+  "pmi": [
+    {
+      "id": "width",
+      "nominal_mm": 140,
+      "lower_mm": 139.9,
+      "upper_mm": 140.1,
+      "datum": "A"
+    }
+  ],
+  "mesh_tolerance": 0.25
+}

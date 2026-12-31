@@ -1,0 +1,76 @@
+{
+  "name": "shoe last and protective shell synthetic fixture",
+  "industry": 48,
+  "features": [
+    {
+      "id": "base",
+      "op": "base",
+      "shape": {
+        "type": "box",
+        "width": 80,
+        "depth": 40,
+        "height": 9
+      }
+    },
+    {
+      "id": "lightening",
+      "op": "cut",
+      "shape": {
+        "type": "extrude",
+        "points": [
+          [
+            28.0,
+            14.0
+          ],
+          [
+            52.0,
+            14.0
+          ],
+          [
+            40.0,
+            28.0
+          ]
+        ],
+        "height": 9
+      }
+    },
+    {
+      "id": "hole1",
+      "op": "cut",
+      "shape": {
+        "type": "cylinder",
+        "radius": 2.2,
+        "height": 9,
+        "at": [
+          17.6,
+          10.0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "hole2",
+      "op": "cut",
+      "shape": {
+        "type": "cylinder",
+        "radius": 2.2,
+        "height": 9,
+        "at": [
+          62.400000000000006,
+          30.0,
+          0
+        ]
+      }
+    }
+  ],
+  "pmi": [
+    {
+      "id": "width",
+      "nominal_mm": 80,
+      "lower_mm": 79.9,
+      "upper_mm": 80.1,
+      "datum": "A"
+    }
+  ],
+  "mesh_tolerance": 0.25
+}

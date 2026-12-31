@@ -1,0 +1,187 @@
+{
+ "number": 242,
+ "product": "cad",
+ "family": "Steel column",
+ "client": "Westbrook Machines 242 (fictional)",
+ "country": "RU",
+ "sector": "Steel construction",
+ "seed": 7242,
+ "brief": [
+  [
+   "Part",
+   "Steel column, HEB"
+  ],
+  [
+   "Length",
+   "3.25 m, pinned"
+  ],
+  [
+   "Load",
+   "1500 kN"
+  ],
+  [
+   "Steel",
+   "yield 345 MPa"
+  ],
+  [
+   "Country",
+   "RU"
+  ]
+ ],
+ "runs": [
+  {
+   "op": "cad.section_library",
+   "why": "candidates",
+   "seconds": 0.0006,
+   "error": null,
+   "input_sha256": "f77b0899b9507a7fc2d342a0cc6b63289d61f56203d4d09d5c0b69f799238d94"
+  },
+  {
+   "op": "cad.steel_member_code_check",
+   "why": "member check",
+   "seconds": 1.9244,
+   "error": null,
+   "input_sha256": "852adf83f434127ed8e807fbff174678b47eb45066824236d9b8993254922dcb"
+  },
+  {
+   "op": "cad.steel_member_code_check",
+   "why": "member check",
+   "seconds": 2.2948,
+   "error": null,
+   "input_sha256": "045b49fae514df502f15291298686b8583875f880ad97433f91da71b97a05481"
+  }
+ ],
+ "checks": [
+  {
+   "kind": "independent",
+   "name": "Weak-axis strength against the Euler and yield interaction",
+   "value": 2053.7894828376056,
+   "target": 2315.483883912395,
+   "tol": 0.3,
+   "unit": "kN",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Utilisation",
+   "value": 0.7303572311255261,
+   "target": 1.0,
+   "rule": "max",
+   "unit": "",
+   "ok": true
+  }
+ ],
+ "changes": [
+  "HEB100 utilisation 6.30: use HEB220"
+ ],
+ "results": [
+  [
+   "Section",
+   "HEB220",
+   ""
+  ],
+  [
+   "Equation set",
+   "SP16",
+   ""
+  ],
+  [
+   "Support of the equations",
+   "written",
+   ""
+  ],
+  [
+   "Weak-axis strength",
+   2053.789483,
+   "kN"
+  ],
+  [
+   "Slenderness",
+   58.159108,
+   ""
+  ],
+  [
+   "Still to confirm",
+   "lateral-buckling factor, eccentric compression tables, 2017 edition",
+   ""
+  ]
+ ],
+ "pictures": [
+  {
+   "kind": "outline",
+   "title": "HEB220, mm",
+   "paths": [
+    [
+     [
+      0,
+      0
+     ],
+     [
+      220.0,
+      0
+     ],
+     [
+      220.0,
+      16.0
+     ],
+     [
+      114.75,
+      16.0
+     ],
+     [
+      114.75,
+      204.0
+     ],
+     [
+      220.0,
+      204.0
+     ],
+     [
+      220.0,
+      220.0
+     ],
+     [
+      0,
+      220.0
+     ],
+     [
+      0,
+      204.0
+     ],
+     [
+      105.25,
+      204.0
+     ],
+     [
+      105.25,
+      16.0
+     ],
+     [
+      0,
+      16.0
+     ],
+     [
+      0,
+      0
+     ]
+    ]
+   ]
+  }
+ ],
+ "errors": [],
+ "outcome": "MET AFTER CHANGES",
+ "reference": [
+  {
+   "op": "cad.exchange_roundtrip",
+   "ok": true,
+   "fingerprint": "296d0e32a3df6224ebab9d2f5bbadd71a14e7017be3be2fb70b966b15906a789",
+   "same": true
+  },
+  {
+   "op": "cad.nurbs_surface",
+   "ok": true,
+   "fingerprint": "832563a06c71f46757ac2eee655818db52ca7fd703df025229942ad2dae1f734",
+   "same": true
+  }
+ ]
+}

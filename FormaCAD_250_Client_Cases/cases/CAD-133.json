@@ -1,0 +1,145 @@
+{
+ "number": 133,
+ "product": "cad",
+ "family": "Compressed panel",
+ "client": "Delmar Instruments 133 (fictional)",
+ "country": "IR",
+ "sector": "Packaging machines",
+ "seed": 7133,
+ "brief": [
+  [
+   "Part",
+   "Compressed panel"
+  ],
+  [
+   "Size",
+   "800 × 400 mm"
+  ],
+  [
+   "Stress",
+   "60 MPa"
+  ],
+  [
+   "Safety against buckling",
+   "1.5"
+  ]
+ ],
+ "runs": [
+  {
+   "op": "science.plate_buckling",
+   "why": "buckling",
+   "seconds": 0.0001,
+   "error": null,
+   "input_sha256": "3131a20aeb788d4dc219c9807de57024f4a77f8d7e487c2be848e441f35dc9a2"
+  },
+  {
+   "op": "science.plate_buckling",
+   "why": "buckling",
+   "seconds": 0.0001,
+   "error": null,
+   "input_sha256": "f5257d5e2a621c47614e329b3e49bd726ad3864ed00491243e74f54d8417656d"
+  },
+  {
+   "op": "science.plate_buckling",
+   "why": "buckling",
+   "seconds": 0.0001,
+   "error": null,
+   "input_sha256": "a7c68cdc723b3d4245d0072db03e3bb7b5f142b87ebd831966fdd10de2bf0cd9"
+  }
+ ],
+ "checks": [
+  {
+   "kind": "independent",
+   "name": "Critical stress",
+   "value": 112.9762408549606,
+   "target": 112.97624085496062,
+   "tol": 1e-06,
+   "unit": "MPa",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Safety against buckling",
+   "value": 1.8829373475826765,
+   "target": 1.5,
+   "rule": "min",
+   "unit": "",
+   "ok": true
+  }
+ ],
+ "changes": [
+  "Safety 0.68 with 3 mm: 4 mm",
+  "Safety 1.21 with 4 mm: 5 mm"
+ ],
+ "results": [
+  [
+   "Thickness",
+   5,
+   "mm"
+  ],
+  [
+   "Critical stress",
+   112.976241,
+   "MPa"
+  ],
+  [
+   "Half waves",
+   "[2, 1]",
+   ""
+  ]
+ ],
+ "pictures": [
+  {
+   "kind": "series",
+   "title": "Critical stress against thickness",
+   "x": [
+    2.0,
+    2.5,
+    3.0000000000000004,
+    3.5000000000000004,
+    4.0,
+    4.5,
+    5.0,
+    5.5,
+    6.000000000000001,
+    6.5,
+    7.0,
+    7.5,
+    8.0
+   ],
+   "y": [
+    18.076198536793697,
+    28.244060213740156,
+    40.67144670778583,
+    55.358358018930694,
+    72.30479414717479,
+    91.51075509251808,
+    112.97624085496062,
+    136.7012514345023,
+    162.68578683114333,
+    190.92984704488342,
+    221.43343207572278,
+    254.19654192366133,
+    289.21917658869916
+   ],
+   "xl": "Thickness, mm",
+   "yl": "Critical stress, MPa"
+  }
+ ],
+ "errors": [],
+ "outcome": "MET AFTER CHANGES",
+ "reference": [
+  {
+   "op": "science.heat_slab",
+   "ok": true,
+   "fingerprint": "80f74544ca35e9d455cfca912fbb7e6434deabe441dab90ac940319ecf35e47b",
+   "same": true
+  },
+  {
+   "op": "science.reaction_diffusion",
+   "ok": true,
+   "fingerprint": "f96fd60f5b7d7bf3456aff0071448ab94fd9fefe1411ec03996b8c8b10ba5ff1",
+   "same": true
+  }
+ ]
+}

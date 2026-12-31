@@ -1,0 +1,186 @@
+{
+ "number": 113,
+ "product": "cad",
+ "family": "Stored model",
+ "client": "Northway Fabrication 113 (fictional)",
+ "country": "CN",
+ "sector": "Packaging machines",
+ "seed": 7113,
+ "brief": [
+  [
+   "Part",
+   "Cooling fin"
+  ],
+  [
+   "Air side",
+   "250 W/m²K at 295 K"
+  ],
+  [
+   "Fin",
+   "80 mm long, 200 mm² section"
+  ],
+  [
+   "Base temperature",
+   "370 K"
+  ],
+  [
+   "Measured value",
+   "49.17 W"
+  ],
+  [
+   "Permission for the upgrade",
+   "no"
+  ]
+ ],
+ "runs": [
+  {
+   "op": "models.principles",
+   "why": "which science is needed",
+   "seconds": 0.1015,
+   "error": null,
+   "input_sha256": "5061cd620f1fb852e3bb8a47ddd611c1440171ed18cc20785291600f898c6ba6"
+  },
+  {
+   "op": "models.search",
+   "why": "find the model",
+   "seconds": 0.0697,
+   "error": null,
+   "input_sha256": "d4f161804e05ef71e4bd00894e98809da14080b6311a3162406b102b2d4d3e50"
+  },
+  {
+   "op": "models.describe",
+   "why": "equation and tested range",
+   "seconds": 0.0003,
+   "error": null,
+   "input_sha256": "ca4eebbe96f05be177b6e213187eb6b96dee1b900e932333df26aa39e48f55e2"
+  },
+  {
+   "op": "models.run",
+   "why": "core, then upgrade",
+   "seconds": 0.3035,
+   "error": null,
+   "input_sha256": "3d8687d64e1e7280a3c5a775d91ec2b6ae7517aef075cb397e4c75b2bc67817d"
+  },
+  {
+   "op": "models.run",
+   "why": "wrong request, must be refused",
+   "seconds": 0.2937,
+   "error": null,
+   "refused": "Solver rejected request: InputError: Invalid h: expected 10..300"
+  }
+ ],
+ "checks": [
+  {
+   "kind": "requirement",
+   "name": "Guide names the needed steps and gives reasons",
+   "text": "yes",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "All client values belong to the model",
+   "text": "yes",
+   "ok": true
+  },
+  {
+   "kind": "independent",
+   "name": "Heat of one fin, core",
+   "value": 48.80725866444209,
+   "target": 48.807346396125794,
+   "tol": 0.002,
+   "unit": "W",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Core against its own reference",
+   "value": 1.7975098050649605e-06,
+   "target": 0.002,
+   "rule": "max",
+   "unit": "",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Without permission the core is used",
+   "text": "yes",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Value outside the tested range is refused",
+   "text": "refused",
+   "ok": true
+  }
+ ],
+ "changes": [],
+ "results": [
+  [
+   "Heat of one fin",
+   48.807259,
+   "W"
+  ],
+  [
+   "Chosen model",
+   "core",
+   ""
+  ],
+  [
+   "Core value",
+   48.807259,
+   "W"
+  ],
+  [
+   "Upgraded value",
+   "not run",
+   ""
+  ],
+  [
+   "Measured",
+   49.168353,
+   "W"
+  ],
+  [
+   "Reason",
+   "the core model is the default; no upgrade was requested",
+   ""
+  ]
+ ],
+ "pictures": [
+  {
+   "kind": "bars",
+   "title": "Heat of one fin by source",
+   "rows": [
+    [
+     "Core model",
+     48.80725866444209
+    ],
+    [
+     "With added effect",
+     49.2207697839986
+    ],
+    [
+     "Measured",
+     49.16835338572025
+    ]
+   ],
+   "xl": "W"
+  }
+ ],
+ "errors": [],
+ "outcome": "MET FIRST TIME",
+ "reference": [
+  {
+   "op": "science.antiplane_phase_field",
+   "ok": true,
+   "fingerprint": "257323769b671a44e2a011aabcef20193c5f1a6f489879764ee99f8a5ea6c9d6",
+   "same": true
+  },
+  {
+   "op": "cad.coincident_lineage",
+   "ok": true,
+   "fingerprint": "46b6f6bbccfd7bebbf1d6bb35aa4af635997d44e5eee686a99c88257a0f9b773",
+   "same": true
+  }
+ ]
+}

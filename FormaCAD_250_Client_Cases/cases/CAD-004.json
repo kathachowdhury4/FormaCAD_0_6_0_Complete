@@ -1,0 +1,211 @@
+{
+ "number": 4,
+ "product": "cad",
+ "family": "L-bracket",
+ "client": "Vantage Fabrication 004 (fictional)",
+ "country": "ES",
+ "sector": "Rail vehicles",
+ "seed": 7004,
+ "brief": [
+  [
+   "Part",
+   "L-bracket"
+  ],
+  [
+   "Leg lengths",
+   "80 and 50 mm"
+  ],
+  [
+   "Width",
+   "80 mm"
+  ],
+  [
+   "Thickness",
+   "8 mm"
+  ],
+  [
+   "Bore",
+   "12 H7"
+  ],
+  [
+   "Inner corner radius",
+   "4 mm"
+  ]
+ ],
+ "runs": [
+  {
+   "op": "cad.persistent_names",
+   "why": "face names",
+   "seconds": 0.1071,
+   "error": null,
+   "input_sha256": "f313a1d8308a7fce9d0bbd0a42e4ef1e5f561b8c3282514fb62f5f4bcd8e1525"
+  },
+  {
+   "op": "cad.persistent_names",
+   "why": "after rounding the corner",
+   "seconds": 0.1356,
+   "error": null,
+   "input_sha256": "7512a37395cb084aa9f58020850442f37def622edd1c928a63d71c92c2df942c"
+  },
+  {
+   "op": "cad.topology_audit",
+   "why": "volume",
+   "seconds": 0.1496,
+   "error": null,
+   "input_sha256": "7512a37395cb084aa9f58020850442f37def622edd1c928a63d71c92c2df942c"
+  },
+  {
+   "op": "cad.gdt_check",
+   "why": "tolerance scheme",
+   "seconds": 0.0906,
+   "error": null,
+   "input_sha256": "1aeaf6bd66cde144da5ef80debee341cfb1c128431631f5025d0560e5579246b"
+  },
+  {
+   "op": "quality.iso_fit_limits",
+   "why": "bore limits",
+   "seconds": 0.0004,
+   "error": null,
+   "input_sha256": "109ffd0f6e061aa98e7680df4dbc3a1e4d6af3808ab9879b57e44ff2922818d1"
+  }
+ ],
+ "checks": [
+  {
+   "kind": "independent",
+   "name": "Volume with rounded corner",
+   "value": 77449.91166661741,
+   "target": 77449.91166661741,
+   "tol": 1e-05,
+   "unit": "mm³",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Tolerance scheme is complete",
+   "text": "complete",
+   "ok": true
+  },
+  {
+   "kind": "independent",
+   "name": "H7 upper limit",
+   "value": 18.0,
+   "target": 18.0,
+   "tol": 1e-09,
+   "unit": "µm",
+   "ok": true
+  }
+ ],
+ "changes": [],
+ "results": [
+  [
+   "Volume",
+   77449.911667,
+   "mm³"
+  ],
+  [
+   "Mass",
+   0.607982,
+   "kg"
+  ],
+  [
+   "Bore limits",
+   "12.000 to 12.018",
+   "mm"
+  ],
+  [
+   "Faces kept their names",
+   12,
+   "of 12"
+  ]
+ ],
+ "pictures": [
+  {
+   "kind": "outline",
+   "title": "Side view, mm",
+   "paths": [
+    [
+     [
+      0,
+      0
+     ],
+     [
+      80,
+      0
+     ],
+     [
+      80,
+      8
+     ],
+     [
+      12,
+      8
+     ],
+     [
+      12.0,
+      8.0
+     ],
+     [
+      11.219638711935486,
+      8.076858878387078
+     ],
+     [
+      10.469266270539642,
+      8.304481869954852
+     ],
+     [
+      9.777719067921591,
+      8.674121550789819
+     ],
+     [
+      9.17157287525381,
+      9.17157287525381
+     ],
+     [
+      8.674121550789819,
+      9.777719067921591
+     ],
+     [
+      8.304481869954852,
+      10.469266270539642
+     ],
+     [
+      8.076858878387078,
+      11.219638711935486
+     ],
+     [
+      8.0,
+      12.0
+     ],
+     [
+      8,
+      50
+     ],
+     [
+      0,
+      50
+     ],
+     [
+      0,
+      0
+     ]
+    ]
+   ]
+  }
+ ],
+ "errors": [],
+ "outcome": "MET FIRST TIME",
+ "reference": [
+  {
+   "op": "science.plastic_tetrahedra",
+   "ok": true,
+   "fingerprint": "96a3430cc13333e196b381dd16456a4405cea53bb49004eb0f2aa6b5dad40409",
+   "same": true
+  },
+  {
+   "op": "science.shell_hinges",
+   "ok": true,
+   "fingerprint": "9e8f12c814b4fb622747eba0ecd117c009f4dd785511a5dbcb0ab540ec817120",
+   "same": true
+  }
+ ]
+}

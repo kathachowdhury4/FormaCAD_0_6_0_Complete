@@ -1,0 +1,169 @@
+{
+ "number": 241,
+ "product": "cad",
+ "family": "Portal frame",
+ "client": "Pinnacle Machines 241 (fictional)",
+ "country": "AE",
+ "sector": "Machine building",
+ "seed": 7241,
+ "brief": [
+  [
+   "Structure",
+   "Steel portal frame"
+  ],
+  [
+   "Span and height",
+   "8.5 m, 3.25 m"
+  ],
+  [
+   "Roof load",
+   "25 kN/m"
+  ],
+  [
+   "Side load",
+   "10 kN"
+  ],
+  [
+   "Steel",
+   "yield 355 MPa"
+  ],
+  [
+   "Country",
+   "AE"
+  ]
+ ],
+ "runs": [
+  {
+   "op": "cad.frame_code_check",
+   "why": "analysis and member design",
+   "seconds": 5.2725,
+   "error": null,
+   "input_sha256": "52806f8f43e7f89e85812be7e540bd28973632b2d022b8a48720121463efea33"
+  },
+  {
+   "op": "cad.section_library",
+   "why": "section data",
+   "seconds": 0.0005,
+   "error": null,
+   "input_sha256": "828055be660fe2ca4e5c0363f86b72e99f3fcd489a49502100b29375ac9306bf"
+  },
+  {
+   "op": "cad.section_library",
+   "why": "section data",
+   "seconds": 0.0004,
+   "error": null,
+   "input_sha256": "f77b0899b9507a7fc2d342a0cc6b63289d61f56203d4d09d5c0b69f799238d94"
+  },
+  {
+   "op": "cad.frame_detailing",
+   "why": "cut lengths",
+   "seconds": 0.4841,
+   "error": null,
+   "input_sha256": "f9c5d4a5c377abb340dd363fa209d0dfb765994af5de8cd715bee053f7ed4fe4"
+  }
+ ],
+ "checks": [
+  {
+   "kind": "requirement",
+   "name": "Every member checked and passed",
+   "text": "yes",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Largest utilisation",
+   "value": 0.9431296116663399,
+   "target": 1.0,
+   "rule": "max",
+   "unit": "",
+   "ok": true
+  },
+  {
+   "kind": "independent",
+   "name": "Steel mass from areas",
+   "value": 971.3561506580975,
+   "target": 971.3560955,
+   "tol": 0.01,
+   "unit": "kg",
+   "ok": true
+  }
+ ],
+ "changes": [
+  "2 rounds of heavier sections: utilisation 3.78 → 0.94"
+ ],
+ "results": [
+  [
+   "Equation set",
+   "AISC360",
+   ""
+  ],
+  [
+   "Support of the equations",
+   "adopted",
+   ""
+  ],
+  [
+   "column1",
+   "HEA240",
+   ""
+  ],
+  [
+   "beam",
+   "HEA260",
+   ""
+  ],
+  [
+   "column2",
+   "HEA240",
+   ""
+  ],
+  [
+   "Beam cut length",
+   8500.0,
+   "mm"
+  ]
+ ],
+ "pictures": [
+  {
+   "kind": "outline",
+   "title": "Frame, mm",
+   "paths": [
+    [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      3250
+     ],
+     [
+      8500,
+      3250
+     ],
+     [
+      8500,
+      0
+     ]
+    ]
+   ],
+   "thick": 1
+  }
+ ],
+ "errors": [],
+ "outcome": "MET AFTER CHANGES",
+ "reference": [
+  {
+   "op": "science.acoustic_duct",
+   "ok": true,
+   "fingerprint": "b67f2a6b42422cd0e05925545be8ce48fee3894316ed20a6487e3a8e0966c846",
+   "same": true
+  },
+  {
+   "op": "cad.native_document",
+   "ok": true,
+   "fingerprint": "685c7f02a355d635f447e9ee8014d40076d91eb26be1596a09d7e5f80f4be7d8",
+   "same": true
+  }
+ ]
+}

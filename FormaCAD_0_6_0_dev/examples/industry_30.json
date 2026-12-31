@@ -1,0 +1,41 @@
+{
+  "name": "fuel-cell bipolar plate and manifold synthetic fixture",
+  "industry": 30,
+  "features": [
+    {
+      "id": "base",
+      "op": "base",
+      "shape": {
+        "type": "box",
+        "width": 70,
+        "depth": 50,
+        "height": 8
+      }
+    },
+    {
+      "id": "recess",
+      "op": "cut",
+      "shape": {
+        "type": "box",
+        "width": 37.800000000000004,
+        "depth": 24.0,
+        "height": 3.2,
+        "at": [
+          16.1,
+          13.0,
+          4.8
+        ]
+      }
+    }
+  ],
+  "pmi": [
+    {
+      "id": "width",
+      "nominal_mm": 70,
+      "lower_mm": 69.9,
+      "upper_mm": 70.1,
+      "datum": "A"
+    }
+  ],
+  "mesh_tolerance": 0.25
+}

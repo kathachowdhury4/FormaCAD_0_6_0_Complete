@@ -1,0 +1,149 @@
+{
+ "number": 222,
+ "product": "cad",
+ "family": "Hopper",
+ "client": "Eastgate Machines 222 (fictional)",
+ "country": "IT",
+ "sector": "Electrical cabinets",
+ "seed": 7222,
+ "brief": [
+  [
+   "Part",
+   "Hopper, solid model of the content"
+  ],
+  [
+   "Top and bottom",
+   "600 mm and 80 mm square"
+  ],
+  [
+   "Height",
+   "550 mm"
+  ],
+  [
+   "Wall angle",
+   "at least 55 degrees"
+  ]
+ ],
+ "runs": [
+  {
+   "op": "cad.polygon_loft",
+   "why": "loft",
+   "seconds": 0.0172,
+   "error": null,
+   "input_sha256": "9c9dc2bded902c9b8f58e5eaf4ac1d770e22b2643dbf02c75476d749c4bc7868"
+  },
+  {
+   "op": "cad.topology_audit",
+   "why": "solid check",
+   "seconds": 0.0168,
+   "error": null,
+   "input_sha256": "dc6c960bd0651e70aa98359dce8217466b2d93afb1b4f584bed9ba6223b4ea2b"
+  },
+  {
+   "op": "cad.draft_screen",
+   "why": "wall slope",
+   "seconds": 0.0172,
+   "error": null,
+   "input_sha256": "dc6c960bd0651e70aa98359dce8217466b2d93afb1b4f584bed9ba6223b4ea2b"
+  }
+ ],
+ "checks": [
+  {
+   "kind": "independent",
+   "name": "Volume of a truncated pyramid",
+   "value": 75973333.33333334,
+   "target": 75973333.33333334,
+   "tol": 1e-06,
+   "unit": "mm³",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Wall angle",
+   "value": 64.69862137458028,
+   "target": 55.0,
+   "rule": "min",
+   "unit": "degrees",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Closed solid",
+   "text": "yes",
+   "ok": true
+  },
+  {
+   "kind": "independent",
+   "name": "Slope from the face normals",
+   "value": 64.69862137458028,
+   "target": 64.69862137458028,
+   "tol": 0.01,
+   "unit": "degrees",
+   "ok": true
+  }
+ ],
+ "changes": [],
+ "results": [
+  [
+   "Height",
+   550,
+   "mm"
+  ],
+  [
+   "Content",
+   75.973333,
+   "litres"
+  ],
+  [
+   "Wall angle",
+   64.698621,
+   "degrees"
+  ]
+ ],
+ "pictures": [
+  {
+   "kind": "outline",
+   "title": "Side view, mm",
+   "paths": [
+    [
+     [
+      -40.0,
+      0
+     ],
+     [
+      40.0,
+      0
+     ],
+     [
+      300.0,
+      550
+     ],
+     [
+      -300.0,
+      550
+     ],
+     [
+      -40.0,
+      0
+     ]
+    ]
+   ]
+  }
+ ],
+ "errors": [],
+ "outcome": "MET FIRST TIME",
+ "reference": [
+  {
+   "op": "science.node_triangle_contact",
+   "ok": true,
+   "fingerprint": "f302790d4f186667d593ef6333268606b449dc0fa679e0118bf142c21beb7804",
+   "same": true
+  },
+  {
+   "op": "cad.joint_motion",
+   "ok": true,
+   "fingerprint": "0af345959a94ebb615d0c82bdf4d8d73f5716afb4b2961197289bacf7cd17570",
+   "same": true
+  }
+ ]
+}

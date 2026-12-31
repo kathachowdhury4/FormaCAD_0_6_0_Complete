@@ -1,0 +1,211 @@
+{
+ "number": 172,
+ "product": "cad",
+ "family": "L-bracket",
+ "client": "Delmar Engineering 172 (fictional)",
+ "country": "IN",
+ "sector": "Marine equipment",
+ "seed": 7172,
+ "brief": [
+  [
+   "Part",
+   "L-bracket"
+  ],
+  [
+   "Leg lengths",
+   "120 and 40 mm"
+  ],
+  [
+   "Width",
+   "50 mm"
+  ],
+  [
+   "Thickness",
+   "12 mm"
+  ],
+  [
+   "Bore",
+   "20 H7"
+  ],
+  [
+   "Inner corner radius",
+   "6 mm"
+  ]
+ ],
+ "runs": [
+  {
+   "op": "cad.persistent_names",
+   "why": "face names",
+   "seconds": 0.0923,
+   "error": null,
+   "input_sha256": "b6fe1e828dfd5bc6dfbe9779916ca986602db1bd2a63cba3a9bf3a63658f4eff"
+  },
+  {
+   "op": "cad.persistent_names",
+   "why": "after rounding the corner",
+   "seconds": 0.1223,
+   "error": null,
+   "input_sha256": "53da4e00f7ffb2c139f396c40ca5d5873d6b9e67f857401420b3cbced4beaa1e"
+  },
+  {
+   "op": "cad.topology_audit",
+   "why": "volume",
+   "seconds": 0.1325,
+   "error": null,
+   "input_sha256": "53da4e00f7ffb2c139f396c40ca5d5873d6b9e67f857401420b3cbced4beaa1e"
+  },
+  {
+   "op": "cad.gdt_check",
+   "why": "tolerance scheme",
+   "seconds": 0.0833,
+   "error": null,
+   "input_sha256": "4eab1980a6b8fc2425808269c75f357f85c18160f0855da5078edd6758b28c8a"
+  },
+  {
+   "op": "quality.iso_fit_limits",
+   "why": "bore limits",
+   "seconds": 0.0001,
+   "error": null,
+   "input_sha256": "ccbf0379e8ffeb277b1bb4ebc87576ad25fcc6b93e7de2a1670a57c5b9ec040f"
+  }
+ ],
+ "checks": [
+  {
+   "kind": "independent",
+   "name": "Volume with rounded corner",
+   "value": 85416.37212157683,
+   "target": 85416.37212157683,
+   "tol": 1e-05,
+   "unit": "mm³",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Tolerance scheme is complete",
+   "text": "complete",
+   "ok": true
+  },
+  {
+   "kind": "independent",
+   "name": "H7 upper limit",
+   "value": 21.0,
+   "target": 21.0,
+   "tol": 1e-09,
+   "unit": "µm",
+   "ok": true
+  }
+ ],
+ "changes": [],
+ "results": [
+  [
+   "Volume",
+   85416.372122,
+   "mm³"
+  ],
+  [
+   "Mass",
+   0.670519,
+   "kg"
+  ],
+  [
+   "Bore limits",
+   "20.000 to 20.021",
+   "mm"
+  ],
+  [
+   "Faces kept their names",
+   12,
+   "of 12"
+  ]
+ ],
+ "pictures": [
+  {
+   "kind": "outline",
+   "title": "Side view, mm",
+   "paths": [
+    [
+     [
+      0,
+      0
+     ],
+     [
+      120,
+      0
+     ],
+     [
+      120,
+      12
+     ],
+     [
+      18,
+      12
+     ],
+     [
+      18.0,
+      12.0
+     ],
+     [
+      16.829458067903232,
+      12.115288317580617
+     ],
+     [
+      15.703899405809462,
+      12.45672280493228
+     ],
+     [
+      14.666578601882387,
+      13.011182326184729
+     ],
+     [
+      13.757359312880716,
+      13.757359312880714
+     ],
+     [
+      13.011182326184729,
+      14.666578601882385
+     ],
+     [
+      12.45672280493228,
+      15.70389940580946
+     ],
+     [
+      12.115288317580617,
+      16.82945806790323
+     ],
+     [
+      12.0,
+      18.0
+     ],
+     [
+      12,
+      40
+     ],
+     [
+      0,
+      40
+     ],
+     [
+      0,
+      0
+     ]
+    ]
+   ]
+  }
+ ],
+ "errors": [],
+ "outcome": "MET FIRST TIME",
+ "reference": [
+  {
+   "op": "cad.global_registration",
+   "ok": true,
+   "fingerprint": "89f1581b4924a9ccb5464cc16ae3053b84329533a1419d89a7afdc312b912060",
+   "same": true
+  },
+  {
+   "op": "cad.mesh_charts",
+   "ok": true,
+   "fingerprint": "460be131d1b550b42f013c345ac336e836c24024d6515ea576bbc1a77e8aea03",
+   "same": true
+  }
+ ]
+}

@@ -1,0 +1,54 @@
+{
+  "name": "hull block and deck panel synthetic fixture",
+  "industry": 7,
+  "features": [
+    {
+      "id": "base",
+      "op": "base",
+      "shape": {
+        "type": "box",
+        "width": 150,
+        "depth": 90,
+        "height": 10
+      }
+    },
+    {
+      "id": "hole1",
+      "op": "cut",
+      "shape": {
+        "type": "cylinder",
+        "radius": 4.95,
+        "height": 10,
+        "at": [
+          33.0,
+          22.5,
+          0
+        ]
+      }
+    },
+    {
+      "id": "hole2",
+      "op": "cut",
+      "shape": {
+        "type": "cylinder",
+        "radius": 4.95,
+        "height": 10,
+        "at": [
+          117.0,
+          67.5,
+          0
+        ]
+      }
+    }
+  ],
+  "pmi": [
+    {
+      "id": "width",
+      "nominal_mm": 150,
+      "lower_mm": 149.9,
+      "upper_mm": 150.1,
+      "datum": "A"
+    }
+  ],
+  "mesh_tolerance": 0.25
+}

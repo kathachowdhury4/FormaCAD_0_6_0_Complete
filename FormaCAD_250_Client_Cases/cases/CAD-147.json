@@ -1,0 +1,161 @@
+{
+ "number": 147,
+ "product": "cad",
+ "family": "Pipe network",
+ "client": "Cobalt Engineering 147 (fictional)",
+ "country": "NZ",
+ "sector": "Steel construction",
+ "seed": 7147,
+ "brief": [
+  [
+   "System",
+   "Branched pipe network"
+  ],
+  [
+   "Outlets",
+   "1 and 1 m³/h"
+  ],
+  [
+   "Pressure",
+   "2.5 MPa"
+  ],
+  [
+   "Obstacle",
+   "one cabinet, 20 mm clearance"
+  ]
+ ],
+ "runs": [
+  {
+   "op": "cad.pipe_network",
+   "why": "routing",
+   "seconds": 0.0619,
+   "error": null,
+   "input_sha256": "1b5f31bf05e14aef0d1caacd7b2db4864995e976b2ad80d0e7c22b64b7a4287c"
+  }
+ ],
+ "checks": [
+  {
+   "kind": "requirement",
+   "name": "Every outlet is reached",
+   "text": "yes",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Clearance to the cabinet",
+   "value": 20.29174600046587,
+   "target": 20.0,
+   "rule": "min",
+   "unit": "mm",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Wall against p·D / 2(S + 0.4p)",
+   "value": 2.9,
+   "target": 0.6843525179856115,
+   "rule": "min",
+   "unit": "mm",
+   "ok": true
+  },
+  {
+   "kind": "independent",
+   "name": "Length along all corner points",
+   "value": 1638.3563666415976,
+   "target": 1639.3668286213383,
+   "tol": 0.12,
+   "unit": "mm",
+   "ok": true
+  }
+ ],
+ "changes": [],
+ "results": [
+  [
+   "Runs",
+   2,
+   ""
+  ],
+  [
+   "Straight pipe",
+   1576.324533,
+   "mm"
+  ],
+  [
+   "Needed wall",
+   0.684353,
+   "mm"
+  ]
+ ],
+ "pictures": [
+  {
+   "kind": "iso",
+   "title": "Network, mm",
+   "paths": [
+    [
+     [
+      800.0,
+      500.0,
+      100.0
+     ],
+     [
+      348.49181264441046,
+      237.54119090135836,
+      49.265711864102336
+     ],
+     [
+      0.0,
+      0.0,
+      0.0
+     ]
+    ],
+    [
+     [
+      1200.0,
+      0.0,
+      0.0
+     ],
+     [
+      829.7134569550743,
+      230.98040774661303,
+      46.68894242654367
+     ],
+     [
+      701.7745436371554,
+      442.9021731562546,
+      88.96277244809322
+     ]
+    ]
+   ],
+   "boxes": [
+    [
+     [
+      400,
+      -200,
+      -200
+     ],
+     [
+      500,
+      200,
+      200
+     ]
+    ]
+   ]
+  }
+ ],
+ "errors": [],
+ "outcome": "MET FIRST TIME",
+ "reference": [
+  {
+   "op": "science.oscillator",
+   "ok": true,
+   "fingerprint": "8e618428f3a5d8cb7ccb909065b1b606b9d26c768145f900af417aec0875dd2e",
+   "same": true
+  },
+  {
+   "op": "cad.topology_audit",
+   "ok": true,
+   "fingerprint": "cf0657522761103a10479801ff0456d96fa1c2bc51978e6cf5e169f7cb9b7ae8",
+   "same": true
+  }
+ ]
+}

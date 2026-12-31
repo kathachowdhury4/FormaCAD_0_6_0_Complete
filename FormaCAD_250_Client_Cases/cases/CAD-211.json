@@ -1,0 +1,193 @@
+{
+ "number": 211,
+ "product": "cad",
+ "family": "Fillet weld",
+ "client": "Cobalt Works 211 (fictional)",
+ "country": "ES",
+ "sector": "Marine equipment",
+ "seed": 7211,
+ "brief": [
+  [
+   "Joint",
+   "Double fillet weld"
+  ],
+  [
+   "Length",
+   "200 mm"
+  ],
+  [
+   "Forces",
+   "120 along, 0 across, 120 normal, kN"
+  ],
+  [
+   "Ultimate strength",
+   "410 MPa"
+  ]
+ ],
+ "runs": [
+  {
+   "op": "cad.weld_size",
+   "why": "weld size",
+   "seconds": 0.0002,
+   "error": null,
+   "input_sha256": "c967f118359a27b21811833a326ad78263f03e3763e277980d9bda46fb04f315"
+  }
+ ],
+ "checks": [
+  {
+   "kind": "independent",
+   "name": "Stress ratio, directional method",
+   "value": 0.6325311729160833,
+   "target": 0.6325311729160833,
+   "tol": 0.02,
+   "unit": "",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Utilisation",
+   "value": 0.6325311729160833,
+   "target": 1.0,
+   "rule": "max",
+   "unit": "",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Throat at least 3 mm",
+   "value": 3.0,
+   "target": 3.0,
+   "rule": "min",
+   "unit": "mm",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Weld can be made",
+   "text": "yes",
+   "ok": true
+  }
+ ],
+ "changes": [],
+ "results": [
+  [
+   "Throat",
+   3.0,
+   "mm"
+  ],
+  [
+   "Leg",
+   4.242641,
+   "mm"
+  ],
+  [
+   "Length",
+   200,
+   "mm"
+  ]
+ ],
+ "pictures": [
+  {
+   "kind": "outline",
+   "title": "Joint section, mm",
+   "paths": [
+    [
+     [
+      -30,
+      -15
+     ],
+     [
+      30,
+      -15
+     ],
+     [
+      30,
+      0
+     ],
+     [
+      -30,
+      0
+     ],
+     [
+      -30,
+      -15
+     ]
+    ],
+    [
+     [
+      -7.5,
+      0
+     ],
+     [
+      7.5,
+      0
+     ],
+     [
+      7.5,
+      50
+     ],
+     [
+      -7.5,
+      50
+     ],
+     [
+      -7.5,
+      0
+     ]
+    ],
+    [
+     [
+      7.5,
+      0
+     ],
+     [
+      11.742640687119286,
+      0
+     ],
+     [
+      7.5,
+      4.242640687119286
+     ],
+     [
+      7.5,
+      0
+     ]
+    ],
+    [
+     [
+      -7.5,
+      0
+     ],
+     [
+      -11.742640687119286,
+      0
+     ],
+     [
+      -7.5,
+      4.242640687119286
+     ],
+     [
+      -7.5,
+      0
+     ]
+    ]
+   ]
+  }
+ ],
+ "errors": [],
+ "outcome": "MET FIRST TIME",
+ "reference": [
+  {
+   "op": "cad.harmonic_disk_uv",
+   "ok": true,
+   "fingerprint": "927769dc250a7ca92f2f60fd7d04e84aa81e93fd3fe338282cfcc84c832f7d0a",
+   "same": true
+  },
+  {
+   "op": "cad.point_plane_icp",
+   "ok": true,
+   "fingerprint": "763dc9a135a027092829965634ae8e565e0656bddaa477553f115be9a155bddb",
+   "same": true
+  }
+ ]
+}

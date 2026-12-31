@@ -1,0 +1,54 @@
+{
+  "name": "wafer chuck and precision process fixture synthetic fixture",
+  "industry": 40,
+  "features": [
+    {
+      "id": "base",
+      "op": "base",
+      "shape": {
+        "type": "box",
+        "width": 65,
+        "depth": 65,
+        "height": 8
+      }
+    },
+    {
+      "id": "hole1",
+      "op": "cut",
+      "shape": {
+        "type": "cylinder",
+        "radius": 3.575,
+        "height": 8,
+        "at": [
+          14.3,
+          16.25,
+          0
+        ]
+      }
+    },
+    {
+      "id": "hole2",
+      "op": "cut",
+      "shape": {
+        "type": "cylinder",
+        "radius": 3.575,
+        "height": 8,
+        "at": [
+          50.7,
+          48.75,
+          0
+        ]
+      }
+    }
+  ],
+  "pmi": [
+    {
+      "id": "width",
+      "nominal_mm": 65,
+      "lower_mm": 64.9,
+      "upper_mm": 65.1,
+      "datum": "A"
+    }
+  ],
+  "mesh_tolerance": 0.25
+}

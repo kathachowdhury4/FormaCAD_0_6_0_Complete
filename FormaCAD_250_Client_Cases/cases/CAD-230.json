@@ -1,0 +1,186 @@
+{
+ "number": 230,
+ "product": "cad",
+ "family": "Pipe route",
+ "client": "Larkspur Equipment 230 (fictional)",
+ "country": "IL",
+ "sector": "Marine equipment",
+ "seed": 7230,
+ "brief": [
+  [
+   "System",
+   "Cooling water pipe"
+  ],
+  [
+   "Route",
+   "4800 mm, 2300 mm, 1800 mm with two bends"
+  ],
+  [
+   "Flow",
+   "2 l/s"
+  ],
+  [
+   "Largest pressure loss",
+   "8000 Pa"
+  ]
+ ],
+ "runs": [
+  {
+   "op": "cad.pipe_route",
+   "why": "pipe solid",
+   "seconds": 1.7794,
+   "error": null,
+   "input_sha256": "0ba885a0378c7058deec03cb5c3f3610d053047ca32c0bd484a269d6c854b23f"
+  },
+  {
+   "op": "science.pipe_flow",
+   "why": "pressure loss",
+   "seconds": 0.0001,
+   "error": null,
+   "input_sha256": "abf9c1c16a6be4f8261371724babbde08d3f967ba32ac281ab8f505557f1fef6"
+  },
+  {
+   "op": "cad.pipe_route",
+   "why": "pipe solid",
+   "seconds": 1.099,
+   "error": null,
+   "input_sha256": "1a575f61a9c9799014ccac795b40176f99b5446dba64edc59acffbd5e60f9d91"
+  },
+  {
+   "op": "science.pipe_flow",
+   "why": "pressure loss",
+   "seconds": 0.0002,
+   "error": null,
+   "input_sha256": "e58b83510ffd8532485bd9b73f061b1fefa40c31509c10d9de4da4aff143ccba"
+  },
+  {
+   "op": "cad.pipe_route",
+   "why": "pipe solid",
+   "seconds": 1.1757,
+   "error": null,
+   "input_sha256": "028d4667e801800f069e23677551aa53de59c01b3d4f0396404e6c8bfcf12c62"
+  },
+  {
+   "op": "science.pipe_flow",
+   "why": "pressure loss",
+   "seconds": 0.0003,
+   "error": null,
+   "input_sha256": "903d42c8e53f3b4ca3300be83bb4ca9b751d629e183f16e74a6ee6fe4af0ab68"
+  }
+ ],
+ "checks": [
+  {
+   "kind": "independent",
+   "name": "Length with two bends",
+   "value": 8837.80838775258,
+   "target": 8837.80838775258,
+   "tol": 1e-09,
+   "unit": "mm",
+   "ok": true
+  },
+  {
+   "kind": "independent",
+   "name": "Volume of metal",
+   "value": 3299012.8117680633,
+   "target": 3299012.8117680727,
+   "tol": 0.0001,
+   "unit": "mm³",
+   "ok": true
+  },
+  {
+   "kind": "independent",
+   "name": "Friction factor against the Haaland formula",
+   "value": 0.0236319945117035,
+   "target": 0.023361432993978706,
+   "tol": 0.03,
+   "unit": "",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Pressure loss",
+   "value": 4544.01108260669,
+   "target": 8000.0,
+   "rule": "max",
+   "unit": "Pa",
+   "ok": true
+  }
+ ],
+ "changes": [
+  "Loss 36836 Pa with 33.7 mm pipe: next size 42.4 mm",
+  "Loss 9524 Pa with 42.4 mm pipe: next size 48.3 mm"
+ ],
+ "results": [
+  [
+   "Pipe",
+   "48.3 × 2.6",
+   "mm"
+  ],
+  [
+   "Length",
+   8.837808,
+   "m"
+  ],
+  [
+   "Speed",
+   1.370836,
+   "m/s"
+  ],
+  [
+   "Reynolds number",
+   58964.875436,
+   ""
+  ],
+  [
+   "Loss",
+   4544.011083,
+   "Pa"
+  ]
+ ],
+ "pictures": [
+  {
+   "kind": "iso",
+   "title": "Pipe route, mm",
+   "paths": [
+    [
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      4800,
+      0,
+      0
+     ],
+     [
+      4800,
+      2300,
+      0
+     ],
+     [
+      4800,
+      2300,
+      1800
+     ]
+    ]
+   ]
+  }
+ ],
+ "errors": [],
+ "outcome": "MET AFTER CHANGES",
+ "reference": [
+  {
+   "op": "science.radiating_slab",
+   "ok": true,
+   "fingerprint": "73823c1ce0b664fbc43652fa81d0aaf462c725b4ca1ec714cdd35eff103b9c8c",
+   "same": true
+  },
+  {
+   "op": "science.gyroscopic_modes",
+   "ok": true,
+   "fingerprint": "0dcf162f93a22b5f330b6918cfeac84cbee3dc26aeca3082ac538d0771a4b95d",
+   "same": true
+  }
+ ]
+}

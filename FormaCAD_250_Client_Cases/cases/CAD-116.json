@@ -1,0 +1,211 @@
+{
+ "number": 116,
+ "product": "cad",
+ "family": "L-bracket",
+ "client": "Juniper Structures 116 (fictional)",
+ "country": "CA",
+ "sector": "Farm machinery",
+ "seed": 7116,
+ "brief": [
+  [
+   "Part",
+   "L-bracket"
+  ],
+  [
+   "Leg lengths",
+   "90 and 80 mm"
+  ],
+  [
+   "Width",
+   "80 mm"
+  ],
+  [
+   "Thickness",
+   "10 mm"
+  ],
+  [
+   "Bore",
+   "12 H7"
+  ],
+  [
+   "Inner corner radius",
+   "6 mm"
+  ]
+ ],
+ "runs": [
+  {
+   "op": "cad.persistent_names",
+   "why": "face names",
+   "seconds": 0.0926,
+   "error": null,
+   "input_sha256": "baf9c6904a4e9012e3340f1dbf54b3b6cf2dc2308375845195c433cc1b81e3f7"
+  },
+  {
+   "op": "cad.persistent_names",
+   "why": "after rounding the corner",
+   "seconds": 0.1242,
+   "error": null,
+   "input_sha256": "ea6d22db5c1e80438950dbd9b94e5e119f01c521c34634157f08b5278f65882a"
+  },
+  {
+   "op": "cad.topology_audit",
+   "why": "volume",
+   "seconds": 0.1331,
+   "error": null,
+   "input_sha256": "ea6d22db5c1e80438950dbd9b94e5e119f01c521c34634157f08b5278f65882a"
+  },
+  {
+   "op": "cad.gdt_check",
+   "why": "tolerance scheme",
+   "seconds": 0.0809,
+   "error": null,
+   "input_sha256": "98d28923e5284899ff73e927f4f2f53ee89ccb58f5c0c1433ffbedad2a7cd705"
+  },
+  {
+   "op": "quality.iso_fit_limits",
+   "why": "bore limits",
+   "seconds": 0.0001,
+   "error": null,
+   "input_sha256": "109ffd0f6e061aa98e7680df4dbc3a1e4d6af3808ab9879b57e44ff2922818d1"
+  }
+ ],
+ "checks": [
+  {
+   "kind": "independent",
+   "name": "Volume with rounded corner",
+   "value": 127487.07993412303,
+   "target": 127487.07993412302,
+   "tol": 1e-05,
+   "unit": "mm³",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Tolerance scheme is complete",
+   "text": "complete",
+   "ok": true
+  },
+  {
+   "kind": "independent",
+   "name": "H7 upper limit",
+   "value": 18.0,
+   "target": 18.0,
+   "tol": 1e-09,
+   "unit": "µm",
+   "ok": true
+  }
+ ],
+ "changes": [],
+ "results": [
+  [
+   "Volume",
+   127487.079934,
+   "mm³"
+  ],
+  [
+   "Mass",
+   1.000774,
+   "kg"
+  ],
+  [
+   "Bore limits",
+   "12.000 to 12.018",
+   "mm"
+  ],
+  [
+   "Faces kept their names",
+   12,
+   "of 12"
+  ]
+ ],
+ "pictures": [
+  {
+   "kind": "outline",
+   "title": "Side view, mm",
+   "paths": [
+    [
+     [
+      0,
+      0
+     ],
+     [
+      90,
+      0
+     ],
+     [
+      90,
+      10
+     ],
+     [
+      16,
+      10
+     ],
+     [
+      16.0,
+      10.0
+     ],
+     [
+      14.82945806790323,
+      10.115288317580617
+     ],
+     [
+      13.703899405809462,
+      10.45672280493228
+     ],
+     [
+      12.666578601882387,
+      11.011182326184729
+     ],
+     [
+      11.757359312880716,
+      11.757359312880714
+     ],
+     [
+      11.011182326184729,
+      12.666578601882385
+     ],
+     [
+      10.45672280493228,
+      13.70389940580946
+     ],
+     [
+      10.115288317580617,
+      14.82945806790323
+     ],
+     [
+      10.0,
+      16.0
+     ],
+     [
+      10,
+      80
+     ],
+     [
+      0,
+      80
+     ],
+     [
+      0,
+      0
+     ]
+    ]
+   ]
+  }
+ ],
+ "errors": [],
+ "outcome": "MET FIRST TIME",
+ "reference": [
+  {
+   "op": "science.tet_refinement",
+   "ok": true,
+   "fingerprint": "7e4ef3a199897edc76d66035db808fe1cba077323ad3ccc05ef6812da6c1df76",
+   "same": true
+  },
+  {
+   "op": "science.sparse_spd",
+   "ok": true,
+   "fingerprint": "ddb8970f28ffdf030724ee3e465271a0064b40a57dabeb3fdea220dbf1c0ca1d",
+   "same": true
+  }
+ ]
+}

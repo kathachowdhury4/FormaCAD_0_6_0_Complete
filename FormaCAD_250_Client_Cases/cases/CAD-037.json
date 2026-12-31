@@ -1,0 +1,183 @@
+{
+ "number": 37,
+ "product": "cad",
+ "family": "Bent sheet angle",
+ "client": "Delmar Engineering 037 (fictional)",
+ "country": "FR",
+ "sector": "Marine equipment",
+ "seed": 7037,
+ "brief": [
+  [
+   "Part",
+   "Bent sheet angle"
+  ],
+  [
+   "Flanges",
+   "65 and 75 mm"
+  ],
+  [
+   "Width",
+   "30 mm"
+  ],
+  [
+   "Sheet",
+   "2 mm, inner radius 2 mm"
+  ]
+ ],
+ "runs": [
+  {
+   "op": "cad.sheet_bend",
+   "why": "unfold",
+   "seconds": 0.0434,
+   "error": null,
+   "input_sha256": "8a5cdb858094ace27aead89d19f1394f7ed207f5d14c5dfb4ea62c308f94a2bf"
+  },
+  {
+   "op": "cad.multi_bend",
+   "why": "Z variant",
+   "seconds": 0.2545,
+   "error": null,
+   "input_sha256": "46281797f9f6600985619aae0cca1371e20ebfbcc79ecb751f8062fe1ea52e46"
+  },
+  {
+   "op": "cad.sheet_network",
+   "why": "flat outline",
+   "seconds": 0.001,
+   "error": null,
+   "input_sha256": "34fe161fd17d4d5a6a8c6f47b3190f6673e34a25e8ca582d7d2ef084904de3fe"
+  }
+ ],
+ "checks": [
+  {
+   "kind": "independent",
+   "name": "Flat length",
+   "value": 144.17831822927442,
+   "target": 144.17831822927442,
+   "tol": 1e-09,
+   "unit": "mm",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "K factor is physical",
+   "value": 0.33000000000000007,
+   "target": 0.3,
+   "rule": "min",
+   "unit": "",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "K factor is physical",
+   "value": 0.33000000000000007,
+   "target": 0.5,
+   "rule": "max",
+   "unit": "",
+   "ok": true
+  },
+  {
+   "kind": "independent",
+   "name": "Volume of the bent part",
+   "value": 8682.743338823077,
+   "target": 8682.743338823082,
+   "tol": 1e-06,
+   "unit": "mm³",
+   "ok": true
+  },
+  {
+   "kind": "independent",
+   "name": "Two bends in the Z variant",
+   "value": 213.35663645854885,
+   "target": 213.35663645854885,
+   "tol": 1e-09,
+   "unit": "mm",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Flat part without overlap",
+   "text": "yes",
+   "ok": true
+  }
+ ],
+ "changes": [],
+ "results": [
+  [
+   "Flat length",
+   144.178318,
+   "mm"
+  ],
+  [
+   "Bend allowance",
+   4.178318,
+   "mm"
+  ],
+  [
+   "K factor",
+   0.33,
+   ""
+  ]
+ ],
+ "pictures": [
+  {
+   "kind": "outline",
+   "title": "Flat pattern, mm",
+   "paths": [
+    [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      65.0
+     ],
+     [
+      0.0,
+      69.5238934211693
+     ],
+     [
+      0.0,
+      144.5238934211693
+     ],
+     [
+      30.0,
+      144.5238934211693
+     ],
+     [
+      30.0,
+      69.5238934211693
+     ],
+     [
+      30.0,
+      65.0
+     ],
+     [
+      30.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0
+     ]
+    ]
+   ]
+  }
+ ],
+ "errors": [],
+ "outcome": "MET FIRST TIME",
+ "reference": [
+  {
+   "op": "science.optical",
+   "ok": true,
+   "fingerprint": "423240b2f7608bf1981c585445df971e9490c1b10b58df97fc356919d14abe85",
+   "same": true
+  },
+  {
+   "op": "science.springback",
+   "ok": true,
+   "fingerprint": "a4f6b62c7b3e235cd491a6576579c15deb98b079bdbabfc85aa9ecb3deb12386",
+   "same": true
+  }
+ ]
+}

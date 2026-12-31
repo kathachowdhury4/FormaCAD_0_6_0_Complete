@@ -1,0 +1,54 @@
+{
+  "name": "tracker drive and mounting rail synthetic fixture",
+  "industry": 28,
+  "features": [
+    {
+      "id": "base",
+      "op": "base",
+      "shape": {
+        "type": "box",
+        "width": 105,
+        "depth": 35,
+        "height": 8
+      }
+    },
+    {
+      "id": "hole1",
+      "op": "cut",
+      "shape": {
+        "type": "cylinder",
+        "radius": 1.925,
+        "height": 8,
+        "at": [
+          23.1,
+          8.75,
+          0
+        ]
+      }
+    },
+    {
+      "id": "hole2",
+      "op": "cut",
+      "shape": {
+        "type": "cylinder",
+        "radius": 1.925,
+        "height": 8,
+        "at": [
+          81.9,
+          26.25,
+          0
+        ]
+      }
+    }
+  ],
+  "pmi": [
+    {
+      "id": "width",
+      "nominal_mm": 105,
+      "lower_mm": 104.9,
+      "upper_mm": 105.1,
+      "datum": "A"
+    }
+  ],
+  "mesh_tolerance": 0.25
+}

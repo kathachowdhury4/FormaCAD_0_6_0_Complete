@@ -1,0 +1,213 @@
+{
+ "number": 157,
+ "product": "cad",
+ "family": "Crank and rocker",
+ "client": "Westbrook Works 157 (fictional)",
+ "country": "MX",
+ "sector": "Steel construction",
+ "seed": 7157,
+ "brief": [
+  [
+   "Mechanism",
+   "Crank and rocker"
+  ],
+  [
+   "Lengths",
+   "100, 40, 85, 75 mm"
+  ],
+  [
+   "Motion",
+   "full turn of the crank"
+  ],
+  [
+   "Transmission angle",
+   "at least 40 degrees"
+  ]
+ ],
+ "runs": [
+  {
+   "op": "cad.four_bar",
+   "why": "positions",
+   "seconds": 0.0004,
+   "error": null,
+   "input_sha256": "05faaf5ea5470f5e6f485b2989196793d30adb19799f7623fc693027407d5d64"
+  }
+ ],
+ "checks": [
+  {
+   "kind": "requirement",
+   "name": "Closed in every position",
+   "text": "yes",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Grashof condition",
+   "text": "yes",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Transmission angle",
+   "value": 43.49035834703275,
+   "target": 40.0,
+   "rule": "min",
+   "unit": "degrees",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Largest length error of coupler and rocker",
+   "value": 2.842170943040401e-14,
+   "target": 1e-06,
+   "rule": "max",
+   "unit": "mm",
+   "ok": true
+  }
+ ],
+ "changes": [],
+ "results": [
+  [
+   "Crank",
+   40,
+   "mm"
+  ],
+  [
+   "Rocker swing",
+   64.036035,
+   "degrees"
+  ]
+ ],
+ "pictures": [
+  {
+   "kind": "outline",
+   "title": "Positions, mm",
+   "paths": [
+    [
+     [
+      0,
+      0
+     ],
+     [
+      40.0,
+      0.0
+     ],
+     [
+      83.33333333333334,
+      73.12470322826768
+     ],
+     [
+      100.0,
+      0
+     ]
+    ],
+    [
+     [
+      0,
+      0
+     ],
+     [
+      20.000000000000004,
+      34.64101615137754
+     ],
+     [
+      94.90080499670803,
+      74.82645394723983
+     ],
+     [
+      100.0,
+      0
+     ]
+    ],
+    [
+     [
+      0,
+      0
+     ],
+     [
+      -19.999999999999993,
+      34.64101615137755
+     ],
+     [
+      59.97683246977426,
+      63.42827493198505
+     ],
+     [
+      100.0,
+      0
+     ]
+    ],
+    [
+     [
+      0,
+      0
+     ],
+     [
+      -40.0,
+      4.898587196589413e-15
+     ],
+     [
+      35.71428571428571,
+      38.63090652282847
+     ],
+     [
+      100.0,
+      0
+     ]
+    ],
+    [
+     [
+      0,
+      0
+     ],
+     [
+      -20.000000000000018,
+      -34.641016151377535
+     ],
+     [
+      32.33085983791804,
+      32.34018351408214
+     ],
+     [
+      100.0,
+      0
+     ]
+    ],
+    [
+     [
+      0,
+      0
+     ],
+     [
+      20.000000000000004,
+      -34.64101615137754
+     ],
+     [
+      41.94130026644986,
+      47.478283301415445
+     ],
+     [
+      100.0,
+      0
+     ]
+    ]
+   ]
+  }
+ ],
+ "errors": [],
+ "outcome": "MET FIRST TIME",
+ "reference": [
+  {
+   "op": "or.material_blend",
+   "ok": true,
+   "fingerprint": "ff871a59bf993a9f1a3c844bc42aba2897986b8ba328f1e0fe12a768993c74f3",
+   "same": true
+  },
+  {
+   "op": "quality.plane",
+   "ok": true,
+   "fingerprint": "90391cd2d4b523f689bc0ff0dc6ac04dbfc17158e46719077ed3ce430d10f309",
+   "same": true
+  }
+ ]
+}

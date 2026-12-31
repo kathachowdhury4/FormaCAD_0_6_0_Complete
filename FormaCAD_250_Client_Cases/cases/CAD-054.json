@@ -1,0 +1,149 @@
+{
+ "number": 54,
+ "product": "cad",
+ "family": "Hopper",
+ "client": "Westbrook Instruments 054 (fictional)",
+ "country": "CN",
+ "sector": "Energy equipment",
+ "seed": 7054,
+ "brief": [
+  [
+   "Part",
+   "Hopper, solid model of the content"
+  ],
+  [
+   "Top and bottom",
+   "550 mm and 80 mm square"
+  ],
+  [
+   "Height",
+   "600 mm"
+  ],
+  [
+   "Wall angle",
+   "at least 55 degrees"
+  ]
+ ],
+ "runs": [
+  {
+   "op": "cad.polygon_loft",
+   "why": "loft",
+   "seconds": 0.0168,
+   "error": null,
+   "input_sha256": "0102f412a8fee4bf04ecb151498159edc2bda4045c304ad69a63dc59ad9d6269"
+  },
+  {
+   "op": "cad.topology_audit",
+   "why": "solid check",
+   "seconds": 0.0161,
+   "error": null,
+   "input_sha256": "edae94f46e4c3f2f1878af97b2bdad28f93731893aaa8b9abf2b78ed14bfb8af"
+  },
+  {
+   "op": "cad.draft_screen",
+   "why": "wall slope",
+   "seconds": 0.0168,
+   "error": null,
+   "input_sha256": "edae94f46e4c3f2f1878af97b2bdad28f93731893aaa8b9abf2b78ed14bfb8af"
+  }
+ ],
+ "checks": [
+  {
+   "kind": "independent",
+   "name": "Volume of a truncated pyramid",
+   "value": 70580000.00000001,
+   "target": 70580000.0,
+   "tol": 1e-06,
+   "unit": "mm³",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Wall angle",
+   "value": 68.61137717218116,
+   "target": 55.0,
+   "rule": "min",
+   "unit": "degrees",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Closed solid",
+   "text": "yes",
+   "ok": true
+  },
+  {
+   "kind": "independent",
+   "name": "Slope from the face normals",
+   "value": 68.61137717218116,
+   "target": 68.61137717218116,
+   "tol": 0.01,
+   "unit": "degrees",
+   "ok": true
+  }
+ ],
+ "changes": [],
+ "results": [
+  [
+   "Height",
+   600,
+   "mm"
+  ],
+  [
+   "Content",
+   70.58,
+   "litres"
+  ],
+  [
+   "Wall angle",
+   68.611377,
+   "degrees"
+  ]
+ ],
+ "pictures": [
+  {
+   "kind": "outline",
+   "title": "Side view, mm",
+   "paths": [
+    [
+     [
+      -40.0,
+      0
+     ],
+     [
+      40.0,
+      0
+     ],
+     [
+      275.0,
+      600
+     ],
+     [
+      -275.0,
+      600
+     ],
+     [
+      -40.0,
+      0
+     ]
+    ]
+   ]
+  }
+ ],
+ "errors": [],
+ "outcome": "MET FIRST TIME",
+ "reference": [
+  {
+   "op": "cad.assembly_mates",
+   "ok": true,
+   "fingerprint": "4f03a03d0d62144878607c8f30d7d6afcba1c98afda90c3fd41788f1c0af0c26",
+   "same": true
+  },
+  {
+   "op": "cad.configurations",
+   "ok": true,
+   "fingerprint": "8606279ce579979c15ad486aecd2abc30469cf63c444ce17ca662a0b7546b4db",
+   "same": true
+  }
+ ]
+}

@@ -1,0 +1,172 @@
+{
+ "number": 148,
+ "product": "cad",
+ "family": "Wiring harness",
+ "client": "Juniper Equipment 148 (fictional)",
+ "country": "IT",
+ "sector": "Process plant",
+ "seed": 7148,
+ "brief": [
+  [
+   "System",
+   "Wiring harness"
+  ],
+  [
+   "Loads",
+   "14 A and 6 A"
+  ],
+  [
+   "Largest voltage drop",
+   "0.5 V"
+  ],
+  [
+   "Air temperature",
+   "40 °C"
+  ]
+ ],
+ "runs": [
+  {
+   "op": "cad.harness_engineering",
+   "why": "harness check",
+   "seconds": 0.0003,
+   "error": null,
+   "input_sha256": "5ab73cdbed0452f5697f99d6a30d098a8c536d51f2689874ac2fe4703a509ff0"
+  },
+  {
+   "op": "cad.harness_engineering",
+   "why": "harness check",
+   "seconds": 0.0002,
+   "error": null,
+   "input_sha256": "b3578b8d951b50deb261a3efc223c5077d0200fb897957b9ead793d7e971453e"
+  },
+  {
+   "op": "cad.harness_engineering",
+   "why": "harness check",
+   "seconds": 0.0002,
+   "error": null,
+   "input_sha256": "1bf047c53f82b7bf79c32979eece3654244dbf31668e7d0b37a5c4b3c910ca26"
+  }
+ ],
+ "checks": [
+  {
+   "kind": "independent",
+   "name": "Wire length",
+   "value": 2600.0,
+   "target": 2600.0,
+   "tol": 1e-09,
+   "unit": "mm",
+   "ok": true
+  },
+  {
+   "kind": "independent",
+   "name": "Voltage drop with hot-copper correction",
+   "value": 0.38750417159999995,
+   "target": 0.290472,
+   "tol": 0.4,
+   "unit": "V",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Voltage drop",
+   "value": 0.38750417159999995,
+   "target": 0.5,
+   "rule": "max",
+   "unit": "V",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Current capacity with derating",
+   "value": 18.618986725025255,
+   "target": 14.0,
+   "rule": "min",
+   "unit": "A",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "No open issue",
+   "text": "yes",
+   "ok": true
+  },
+  {
+   "kind": "independent",
+   "name": "Derated capacity",
+   "value": 18.618986725025255,
+   "target": 18.618986725025255,
+   "tol": 1e-06,
+   "unit": "A",
+   "ok": true
+  }
+ ],
+ "changes": [
+  "0.75 mm² wire: {'wire': 'w1', 'issue': 'current 14 A above 8.2 A'}. Next size 1.5 mm²",
+  "1.5 mm² wire: {'wire': 'w1', 'issue': 'current 14 A above 13.4 A'}. Next size 2.5 mm²"
+ ],
+ "results": [
+  [
+   "Wire",
+   "2.5",
+   "mm²"
+  ],
+  [
+   "Capacity",
+   18.618987,
+   "A"
+  ],
+  [
+   "Bundle",
+   5.091169,
+   "mm"
+  ]
+ ],
+ "pictures": [
+  {
+   "kind": "outline",
+   "title": "Harness layout, mm",
+   "paths": [
+    [
+     [
+      0,
+      0
+     ],
+     [
+      1800,
+      0
+     ],
+     [
+      1800,
+      800
+     ]
+    ],
+    [
+     [
+      1800,
+      0
+     ],
+     [
+      2900,
+      0
+     ]
+    ]
+   ]
+  }
+ ],
+ "errors": [],
+ "outcome": "MET AFTER CHANGES",
+ "reference": [
+  {
+   "op": "cad.harness",
+   "ok": true,
+   "fingerprint": "3d08f3e5a60a87e672cb84a488eaf2ddad899795f4639bd98a7a0d0d61829aa0",
+   "same": true
+  },
+  {
+   "op": "cad.multi_bend",
+   "ok": true,
+   "fingerprint": "b97aec7df54952c8e3859806de3ce7e352bf802d76dc47f9d2872774e33ea136",
+   "same": true
+  }
+ ]
+}

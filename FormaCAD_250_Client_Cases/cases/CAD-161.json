@@ -1,0 +1,169 @@
+{
+ "number": 161,
+ "product": "cad",
+ "family": "Compressed panel",
+ "client": "Aster Instruments 161 (fictional)",
+ "country": "IN",
+ "sector": "Medical equipment",
+ "seed": 7161,
+ "brief": [
+  [
+   "Part",
+   "Compressed panel"
+  ],
+  [
+   "Size",
+   "400 × 500 mm"
+  ],
+  [
+   "Stress",
+   "40 MPa"
+  ],
+  [
+   "Safety against buckling",
+   "1.5"
+  ]
+ ],
+ "runs": [
+  {
+   "op": "science.plate_buckling",
+   "why": "buckling",
+   "seconds": 0.0001,
+   "error": null,
+   "input_sha256": "2c86781b472f41dbc6147643178dac8238886dd0387e470f6b2a022de5270408"
+  },
+  {
+   "op": "science.plate_buckling",
+   "why": "buckling",
+   "seconds": 0.0001,
+   "error": null,
+   "input_sha256": "57cb7e87f848f977d536a42b8635e3401cf20774e31cc5fbb22de037a41a9e26"
+  },
+  {
+   "op": "science.plate_buckling",
+   "why": "buckling",
+   "seconds": 0.0,
+   "error": null,
+   "input_sha256": "f8d4646f57355092c5d30726a0157e48ed3278e97232e4f617a0def4a9cac028"
+  },
+  {
+   "op": "science.plate_buckling",
+   "why": "buckling",
+   "seconds": 0.0001,
+   "error": null,
+   "input_sha256": "31add352aab033e3354a8c73936868617d7089efa97239ffa7a242c3345a0528"
+  },
+  {
+   "op": "science.plate_buckling",
+   "why": "buckling",
+   "seconds": 0.0,
+   "error": null,
+   "input_sha256": "47849b81e3a55f23d950a62921f9df1403879f7dd5661e13849fd084b8cfab41"
+  },
+  {
+   "op": "science.plate_buckling",
+   "why": "buckling",
+   "seconds": 0.0,
+   "error": null,
+   "input_sha256": "935d73d67e3d4e569ace7ce5219526a633794e0edd2c523cff91454a03eeb064"
+  }
+ ],
+ "checks": [
+  {
+   "kind": "independent",
+   "name": "Critical stress",
+   "value": 68.06484101838446,
+   "target": 68.06484101838444,
+   "tol": 1e-06,
+   "unit": "MPa",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Safety against buckling",
+   "value": 1.7016210254596114,
+   "target": 1.5,
+   "rule": "min",
+   "unit": "",
+   "ok": true
+  }
+ ],
+ "changes": [
+  "Safety 0.24 with 3 mm: 4 mm",
+  "Safety 0.43 with 4 mm: 5 mm",
+  "Safety 0.66 with 5 mm: 6 mm",
+  "Safety 0.96 with 6 mm: 7 mm",
+  "Safety 1.30 with 7 mm: 8 mm"
+ ],
+ "results": [
+  [
+   "Thickness",
+   8,
+   "mm"
+  ],
+  [
+   "Critical stress",
+   68.064841,
+   "MPa"
+  ],
+  [
+   "Half waves",
+   "[1, 1]",
+   ""
+  ]
+ ],
+ "pictures": [
+  {
+   "kind": "series",
+   "title": "Critical stress against thickness",
+   "x": [
+    3.2,
+    4.0,
+    4.800000000000001,
+    5.6000000000000005,
+    6.4,
+    7.2,
+    8.0,
+    8.8,
+    9.600000000000001,
+    10.4,
+    11.2,
+    12.0,
+    12.8
+   ],
+   "y": [
+    10.890374562941512,
+    17.01621025459611,
+    24.503342766618406,
+    33.351772099008386,
+    43.56149825176605,
+    55.1325212248914,
+    68.06484101838444,
+    82.35845763224518,
+    98.01337106647362,
+    115.0295813210697,
+    133.40708839603352,
+    153.145892291365,
+    174.2459930070642
+   ],
+   "xl": "Thickness, mm",
+   "yl": "Critical stress, MPa"
+  }
+ ],
+ "errors": [],
+ "outcome": "MET AFTER CHANGES",
+ "reference": [
+  {
+   "op": "cad.frame",
+   "ok": true,
+   "fingerprint": "226c9053ff4da8c561cb068b81b220f91b899c2c266b32cad97f7a93b9753b69",
+   "same": true
+  },
+  {
+   "op": "cad.faces",
+   "ok": true,
+   "fingerprint": "1b67b33e1effa4664e23735a54a48b02272f2f2b7486005567dcfe7f2c4b20b7",
+   "same": true
+  }
+ ]
+}

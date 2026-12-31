@@ -1,0 +1,187 @@
+{
+ "number": 248,
+ "product": "cad",
+ "family": "Steel column",
+ "client": "Quarry Equipment 248 (fictional)",
+ "country": "IL",
+ "sector": "Farm machinery",
+ "seed": 7248,
+ "brief": [
+  [
+   "Part",
+   "Steel column, HEB"
+  ],
+  [
+   "Length",
+   "6.25 m, pinned"
+  ],
+  [
+   "Load",
+   "1000 kN"
+  ],
+  [
+   "Steel",
+   "yield 345 MPa"
+  ],
+  [
+   "Country",
+   "IL"
+  ]
+ ],
+ "runs": [
+  {
+   "op": "cad.section_library",
+   "why": "candidates",
+   "seconds": 0.0006,
+   "error": null,
+   "input_sha256": "f77b0899b9507a7fc2d342a0cc6b63289d61f56203d4d09d5c0b69f799238d94"
+  },
+  {
+   "op": "cad.steel_member_code_check",
+   "why": "member check",
+   "seconds": 1.8161,
+   "error": null,
+   "input_sha256": "0de7cdd9dac3f415ec99486625ab24122cae41707d2a787c31de8fbfc9c5aa4c"
+  },
+  {
+   "op": "cad.steel_member_code_check",
+   "why": "member check",
+   "seconds": 1.7882,
+   "error": null,
+   "input_sha256": "2a2cd7e8bff9c527605233439fb064b35fe49c92ca72c5711ccb0087d0f972c1"
+  }
+ ],
+ "checks": [
+  {
+   "kind": "independent",
+   "name": "Weak-axis strength, EC3 formula",
+   "value": 1724.7892395891224,
+   "target": 1724.78792683422,
+   "tol": 0.02,
+   "unit": "kN",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Utilisation",
+   "value": 0.5797809825380282,
+   "target": 1.0,
+   "rule": "max",
+   "unit": "",
+   "ok": true
+  }
+ ],
+ "changes": [
+  "HEB100 utilisation 13.05: use HEB260"
+ ],
+ "results": [
+  [
+   "Section",
+   "HEB260",
+   ""
+  ],
+  [
+   "Equation set",
+   "EC3",
+   ""
+  ],
+  [
+   "Support of the equations",
+   "unconfirmed",
+   ""
+  ],
+  [
+   "Weak-axis strength",
+   1724.78924,
+   "kN"
+  ],
+  [
+   "Slenderness",
+   94.935561,
+   ""
+  ],
+  [
+   "Still to confirm",
+   "adoption of EN 1993-1-1",
+   ""
+  ]
+ ],
+ "pictures": [
+  {
+   "kind": "outline",
+   "title": "HEB260, mm",
+   "paths": [
+    [
+     [
+      0,
+      0
+     ],
+     [
+      260.0,
+      0
+     ],
+     [
+      260.0,
+      17.5
+     ],
+     [
+      135.0,
+      17.5
+     ],
+     [
+      135.0,
+      242.5
+     ],
+     [
+      260.0,
+      242.5
+     ],
+     [
+      260.0,
+      260.0
+     ],
+     [
+      0,
+      260.0
+     ],
+     [
+      0,
+      242.5
+     ],
+     [
+      125.0,
+      242.5
+     ],
+     [
+      125.0,
+      17.5
+     ],
+     [
+      0,
+      17.5
+     ],
+     [
+      0,
+      0
+     ]
+    ]
+   ]
+  }
+ ],
+ "errors": [],
+ "outcome": "MET AFTER CHANGES",
+ "reference": [
+  {
+   "op": "science.moisture",
+   "ok": true,
+   "fingerprint": "d6b4a6b3f80ef0a246f72761bca208481d50296e5f20240c6c66fe75a2d2ccda",
+   "same": true
+  },
+  {
+   "op": "science.laminate",
+   "ok": true,
+   "fingerprint": "9c4f6295182d7c3f6cdbb0557dfd3f5d8d32623adc8b9b1dae5d0610f7f5b733",
+   "same": true
+  }
+ ]
+}

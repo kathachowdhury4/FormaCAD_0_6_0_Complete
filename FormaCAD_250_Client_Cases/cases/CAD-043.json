@@ -1,0 +1,193 @@
+{
+ "number": 43,
+ "product": "cad",
+ "family": "Fillet weld",
+ "client": "Umber Automation 043 (fictional)",
+ "country": "JP",
+ "sector": "Rail vehicles",
+ "seed": 7043,
+ "brief": [
+  [
+   "Joint",
+   "Double fillet weld"
+  ],
+  [
+   "Length",
+   "120 mm"
+  ],
+  [
+   "Forces",
+   "40 along, 30 across, 120 normal, kN"
+  ],
+  [
+   "Ultimate strength",
+   "410 MPa"
+  ]
+ ],
+ "runs": [
+  {
+   "op": "cad.weld_size",
+   "why": "weld size",
+   "seconds": 0.0002,
+   "error": null,
+   "input_sha256": "c5202d17a56378a7cd1b6e3b7ab0269268ace2858ea1dc4181e647796b91d212"
+  }
+ ],
+ "checks": [
+  {
+   "kind": "independent",
+   "name": "Stress ratio, directional method",
+   "value": 0.6736543494763585,
+   "target": 0.6736543494763585,
+   "tol": 0.02,
+   "unit": "",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Utilisation",
+   "value": 0.6736543494763585,
+   "target": 1.0,
+   "rule": "max",
+   "unit": "",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Throat at least 3 mm",
+   "value": 3.0,
+   "target": 3.0,
+   "rule": "min",
+   "unit": "mm",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Weld can be made",
+   "text": "yes",
+   "ok": true
+  }
+ ],
+ "changes": [],
+ "results": [
+  [
+   "Throat",
+   3.0,
+   "mm"
+  ],
+  [
+   "Leg",
+   4.242641,
+   "mm"
+  ],
+  [
+   "Length",
+   120,
+   "mm"
+  ]
+ ],
+ "pictures": [
+  {
+   "kind": "outline",
+   "title": "Joint section, mm",
+   "paths": [
+    [
+     [
+      -30,
+      -10
+     ],
+     [
+      30,
+      -10
+     ],
+     [
+      30,
+      0
+     ],
+     [
+      -30,
+      0
+     ],
+     [
+      -30,
+      -10
+     ]
+    ],
+    [
+     [
+      -5.0,
+      0
+     ],
+     [
+      5.0,
+      0
+     ],
+     [
+      5.0,
+      50
+     ],
+     [
+      -5.0,
+      50
+     ],
+     [
+      -5.0,
+      0
+     ]
+    ],
+    [
+     [
+      5.0,
+      0
+     ],
+     [
+      9.242640687119286,
+      0
+     ],
+     [
+      5.0,
+      4.242640687119286
+     ],
+     [
+      5.0,
+      0
+     ]
+    ],
+    [
+     [
+      -5.0,
+      0
+     ],
+     [
+      -9.242640687119286,
+      0
+     ],
+     [
+      -5.0,
+      4.242640687119286
+     ],
+     [
+      -5.0,
+      0
+     ]
+    ]
+   ]
+  }
+ ],
+ "errors": [],
+ "outcome": "MET FIRST TIME",
+ "reference": [
+  {
+   "op": "cad.harness",
+   "ok": true,
+   "fingerprint": "3d08f3e5a60a87e672cb84a488eaf2ddad899795f4639bd98a7a0d0d61829aa0",
+   "same": true
+  },
+  {
+   "op": "cad.multi_bend",
+   "ok": true,
+   "fingerprint": "b97aec7df54952c8e3859806de3ce7e352bf802d76dc47f9d2872774e33ea136",
+   "same": true
+  }
+ ]
+}

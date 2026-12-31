@@ -1,0 +1,150 @@
+{
+ "number": 198,
+ "product": "cad",
+ "family": "Cooling curve",
+ "client": "Larkspur Structures 198 (fictional)",
+ "country": "CN",
+ "sector": "Energy equipment",
+ "seed": 7198,
+ "brief": [
+  [
+   "Task",
+   "Cooling of a part: temperature in time"
+  ],
+  [
+   "Start and room",
+   "150 °C and 25 °C"
+  ],
+  [
+   "Largest error",
+   "0.001 °C"
+  ],
+  [
+   "Rule",
+   "Mathematics runs as the core model only"
+  ]
+ ],
+ "runs": [
+  {
+   "op": "ai.model_selector",
+   "why": "core, although upgraders are asked for",
+   "seconds": 0.0033,
+   "error": null,
+   "input_sha256": "82182d2d14ed26c177e8816b800352ae057d3c551f68e00913e60c1629e3620c"
+  }
+ ],
+ "checks": [
+  {
+   "kind": "requirement",
+   "name": "Mathematics stays at the core, with or without permission",
+   "text": "yes",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Largest error against the exact formula",
+   "value": 1.4918146007403266e-07,
+   "target": 0.001,
+   "rule": "max",
+   "unit": "°C",
+   "ok": true
+  },
+  {
+   "kind": "independent",
+   "name": "End temperature",
+   "value": 41.91691052249377,
+   "target": 41.91691040457658,
+   "tol": 0.001,
+   "unit": "°C",
+   "ok": true
+  }
+ ],
+ "changes": [],
+ "results": [
+  [
+   "Chosen model",
+   "core",
+   ""
+  ],
+  [
+   "Largest error",
+   0.0,
+   "°C"
+  ],
+  [
+   "Reason",
+   "core is final, mathematics: the equation of the user is solved as given",
+   ""
+  ]
+ ],
+ "pictures": [
+  {
+   "kind": "series",
+   "title": "Temperature in time",
+   "x": [
+    0.0,
+    0.5,
+    1.0,
+    1.5,
+    2.0,
+    2.5,
+    3.0,
+    3.5,
+    4.0,
+    4.5,
+    5.0,
+    5.5,
+    6.0,
+    6.5,
+    7.0,
+    7.5,
+    8.0,
+    8.5,
+    9.0,
+    9.5,
+    10.0
+   ],
+   "y": [
+    150.0,
+    138.1046771053135,
+    127.34134405990036,
+    117.60227756470522,
+    108.79000577558523,
+    100.81633251635883,
+    93.60145458675964,
+    87.07316306498754,
+    81.1661206164733,
+    75.82120757585427,
+    70.984930257508,
+    66.60888557280342,
+    62.649276595778666,
+    59.06647422887594,
+    55.82462058176087,
+    52.8912700937349,
+    50.23706480798764,
+    47.83544054770001,
+    45.66236105320821,
+    43.696077419151,
+    41.91691052249377
+   ],
+   "xl": "Time",
+   "yl": "Temperature, °C"
+  }
+ ],
+ "errors": [],
+ "outcome": "MET FIRST TIME",
+ "reference": [
+  {
+   "op": "ai.transfer_knowledge",
+   "ok": true,
+   "fingerprint": "def944e070a0baac6034b1608b8be5262a35b5ccbaf3988ce9eb295cbc6712c6",
+   "same": true
+  },
+  {
+   "op": "ai.frame_surrogate",
+   "ok": true,
+   "fingerprint": "4f25f349a45d212794e81292131ee6a0d5e23884f0cdf95ab7039087f2c3520c",
+   "same": true
+  }
+ ]
+}

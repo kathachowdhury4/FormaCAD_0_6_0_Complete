@@ -1,0 +1,375 @@
+{
+ "number": 182,
+ "product": "cad",
+ "family": "Cut list",
+ "client": "Yarrow Systems 182 (fictional)",
+ "country": "IL",
+ "sector": "Marine equipment",
+ "seed": 7182,
+ "brief": [
+  [
+   "Order",
+   "Cut list for a steel frame"
+  ],
+  [
+   "Section",
+   "HEA200"
+  ],
+  [
+   "Pieces",
+   "13 in 3 lengths"
+  ],
+  [
+   "Stock length",
+   "12000 mm"
+  ]
+ ],
+ "runs": [
+  {
+   "op": "cad.cut_stock",
+   "why": "cut plan",
+   "seconds": 0.0002,
+   "error": null,
+   "input_sha256": "bc4bf958ca6a4758fd26dec1c30edb3d5649a3f58be2ccf8dfa7d7bc01918e05"
+  }
+ ],
+ "checks": [
+  {
+   "kind": "independent",
+   "name": "Every piece is cut once",
+   "value": 13.0,
+   "target": 13.0,
+   "tol": 1e-12,
+   "unit": "",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Longest filled bar",
+   "value": 11703.0,
+   "target": 12000.0,
+   "rule": "max",
+   "unit": "mm",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Bars at least total length / stock length",
+   "value": 6.0,
+   "target": 6.0,
+   "rule": "min",
+   "unit": "",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Plan proved shortest or bound reported",
+   "text": "shortest",
+   "ok": true
+  }
+ ],
+ "changes": [],
+ "results": [
+  [
+   "Stock bars",
+   6,
+   ""
+  ],
+  [
+   "Lower bound",
+   6,
+   ""
+  ],
+  [
+   "Waste",
+   15.486111,
+   "%"
+  ]
+ ],
+ "pictures": [
+  {
+   "kind": "outline",
+   "title": "Stock bars and cuts, mm",
+   "paths": [
+    [
+     [
+      0,
+      0
+     ],
+     [
+      12000,
+      0
+     ],
+     [
+      12000,
+      300
+     ],
+     [
+      0,
+      300
+     ],
+     [
+      0,
+      0
+     ]
+    ],
+    [
+     [
+      5850,
+      0
+     ],
+     [
+      5850,
+      300
+     ]
+    ],
+    [
+     [
+      11700,
+      0
+     ],
+     [
+      11700,
+      300
+     ]
+    ],
+    [
+     [
+      0,
+      -450
+     ],
+     [
+      12000,
+      -450
+     ],
+     [
+      12000,
+      -150
+     ],
+     [
+      0,
+      -150
+     ],
+     [
+      0,
+      -450
+     ]
+    ],
+    [
+     [
+      5850,
+      -450
+     ],
+     [
+      5850,
+      -150
+     ]
+    ],
+    [
+     [
+      10900,
+      -450
+     ],
+     [
+      10900,
+      -150
+     ]
+    ],
+    [
+     [
+      0,
+      -900
+     ],
+     [
+      12000,
+      -900
+     ],
+     [
+      12000,
+      -600
+     ],
+     [
+      0,
+      -600
+     ],
+     [
+      0,
+      -900
+     ]
+    ],
+    [
+     [
+      5050,
+      -900
+     ],
+     [
+      5050,
+      -600
+     ]
+    ],
+    [
+     [
+      10100,
+      -900
+     ],
+     [
+      10100,
+      -600
+     ]
+    ],
+    [
+     [
+      0,
+      -1350
+     ],
+     [
+      12000,
+      -1350
+     ],
+     [
+      12000,
+      -1050
+     ],
+     [
+      0,
+      -1050
+     ],
+     [
+      0,
+      -1350
+     ]
+    ],
+    [
+     [
+      5050,
+      -1350
+     ],
+     [
+      5050,
+      -1050
+     ]
+    ],
+    [
+     [
+      10100,
+      -1350
+     ],
+     [
+      10100,
+      -1050
+     ]
+    ],
+    [
+     [
+      0,
+      -1800
+     ],
+     [
+      12000,
+      -1800
+     ],
+     [
+      12000,
+      -1500
+     ],
+     [
+      0,
+      -1500
+     ],
+     [
+      0,
+      -1800
+     ]
+    ],
+    [
+     [
+      5050,
+      -1800
+     ],
+     [
+      5050,
+      -1500
+     ]
+    ],
+    [
+     [
+      8300,
+      -1800
+     ],
+     [
+      8300,
+      -1500
+     ]
+    ],
+    [
+     [
+      11550,
+      -1800
+     ],
+     [
+      11550,
+      -1500
+     ]
+    ],
+    [
+     [
+      0,
+      -2250
+     ],
+     [
+      12000,
+      -2250
+     ],
+     [
+      12000,
+      -1950
+     ],
+     [
+      0,
+      -1950
+     ],
+     [
+      0,
+      -2250
+     ]
+    ],
+    [
+     [
+      3250,
+      -2250
+     ],
+     [
+      3250,
+      -1950
+     ]
+    ],
+    [
+     [
+      6500,
+      -2250
+     ],
+     [
+      6500,
+      -1950
+     ]
+    ]
+   ]
+  }
+ ],
+ "errors": [],
+ "outcome": "MET FIRST TIME",
+ "reference": [
+  {
+   "op": "cad.semantic_pmi",
+   "ok": true,
+   "fingerprint": "0ddda93d25d6a3c8322fd29938894132a66ea1c792db7f8082838c0e6f27c985",
+   "same": true
+  },
+  {
+   "op": "cad.format_matrix",
+   "ok": true,
+   "fingerprint": "41982c803dcb0a6fcea79ad5d0dd852f23befd2246378c63548a8c2ec92c867a",
+   "same": true
+  }
+ ]
+}

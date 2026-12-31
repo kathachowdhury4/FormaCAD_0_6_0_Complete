@@ -1,0 +1,150 @@
+{
+ "number": 58,
+ "product": "cad",
+ "family": "Cooling curve",
+ "client": "Birch Fabrication 058 (fictional)",
+ "country": "KR",
+ "sector": "Farm machinery",
+ "seed": 7058,
+ "brief": [
+  [
+   "Task",
+   "Cooling of a part: temperature in time"
+  ],
+  [
+   "Start and room",
+   "90 °C and 25 °C"
+  ],
+  [
+   "Largest error",
+   "0.001 °C"
+  ],
+  [
+   "Rule",
+   "Mathematics runs as the core model only"
+  ]
+ ],
+ "runs": [
+  {
+   "op": "ai.model_selector",
+   "why": "core, although upgraders are asked for",
+   "seconds": 0.0016,
+   "error": null,
+   "input_sha256": "56cd6711c9490fa5406c004b84f3f4751e3a8cdb97ead5fa1c22422fd8daec62"
+  }
+ ],
+ "checks": [
+  {
+   "kind": "requirement",
+   "name": "Mathematics stays at the core, with or without permission",
+   "text": "yes",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Largest error against the exact formula",
+   "value": 1.947844765481932e-07,
+   "target": 0.001,
+   "rule": "max",
+   "unit": "°C",
+   "ok": true
+  },
+  {
+   "kind": "independent",
+   "name": "End temperature",
+   "value": 64.42449293920228,
+   "target": 64.42449288132117,
+   "tol": 0.001,
+   "unit": "°C",
+   "ok": true
+  }
+ ],
+ "changes": [],
+ "results": [
+  [
+   "Chosen model",
+   "core",
+   ""
+  ],
+  [
+   "Largest error",
+   0.0,
+   "°C"
+  ],
+  [
+   "Reason",
+   "core is final, mathematics: the equation of the user is solved as given",
+   ""
+  ]
+ ],
+ "pictures": [
+  {
+   "kind": "series",
+   "title": "Temperature in time",
+   "x": [
+    0.0,
+    0.5,
+    1.0,
+    1.5,
+    2.0,
+    2.5,
+    3.0,
+    3.5,
+    4.0,
+    4.5,
+    5.0,
+    5.5,
+    6.0,
+    6.5,
+    7.0,
+    7.5,
+    8.0,
+    8.5,
+    9.0,
+    9.5,
+    10.0
+   ],
+   "y": [
+    90.0,
+    88.39514421036316,
+    86.82991239776193,
+    85.30332650680663,
+    83.81443218155108,
+    82.36229859337638,
+    80.94601828331248,
+    79.56470626430615,
+    78.21749897551877,
+    76.9035541650195,
+    75.62205074391878,
+    74.37218794474039,
+    73.15318438284147,
+    71.96427795341093,
+    70.80472570057717,
+    69.67380307115236,
+    68.57080304064161,
+    67.49503604397937,
+    66.44582981740677,
+    65.42252869026595,
+    64.42449293920228
+   ],
+   "xl": "Time",
+   "yl": "Temperature, °C"
+  }
+ ],
+ "errors": [],
+ "outcome": "MET FIRST TIME",
+ "reference": [
+  {
+   "op": "science.thermal",
+   "ok": true,
+   "fingerprint": "17c2869c5efb2991c2fb09ab987d9c075583ca7c2a3a6859718d54dbf8f8dd62",
+   "same": true
+  },
+  {
+   "op": "science.linear",
+   "ok": true,
+   "fingerprint": "c94cb489a99da300ee137dce13f88a7831b73b67e7873b46af24ec98cc0d77f5",
+   "same": true
+  }
+ ]
+}

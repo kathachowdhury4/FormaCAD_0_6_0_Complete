@@ -1,0 +1,148 @@
+{
+ "number": 216,
+ "product": "cad",
+ "family": "Insulated wall",
+ "client": "Meridian Instruments 216 (fictional)",
+ "country": "BR",
+ "sector": "Process plant",
+ "seed": 7216,
+ "brief": [
+  [
+   "Part",
+   "Insulated oven wall"
+  ],
+  [
+   "Area",
+   "15 m²"
+  ],
+  [
+   "Inside and outside",
+   "200 °C and 20 °C"
+  ],
+  [
+   "Largest heat loss",
+   "2100 W"
+  ]
+ ],
+ "runs": [
+  {
+   "op": "science.heat_wall",
+   "why": "heat loss",
+   "seconds": 0.0001,
+   "error": null,
+   "input_sha256": "73ac5f1c47039f91103e459cb3564143746b253c51567903cc5de6d38e92a03c"
+  },
+  {
+   "op": "science.heat_wall",
+   "why": "heat loss",
+   "seconds": 0.0001,
+   "error": null,
+   "input_sha256": "ad348a5673827f239234d4b2af1cfdd44fd9eb23fec5c097bd9c28b2f6463321"
+  },
+  {
+   "op": "science.thermal_expansion",
+   "why": "growth of the inner sheet",
+   "seconds": 0.0,
+   "error": null,
+   "input_sha256": "b5cfe1943b6bc5523e02c36d6bf82515a9d9538d7e8c9b5fae351d039e8e5c23"
+  }
+ ],
+ "checks": [
+  {
+   "kind": "independent",
+   "name": "Heat loss",
+   "value": 2064.2702847018277,
+   "target": 2064.2702847018277,
+   "tol": 1e-09,
+   "unit": "W",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Heat loss",
+   "value": 2064.2702847018277,
+   "target": 2100.0,
+   "rule": "max",
+   "unit": "W",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Outside surface temperature",
+   "value": 37.202252372515204,
+   "target": 60.0,
+   "rule": "max",
+   "unit": "°C",
+   "ok": true
+  },
+  {
+   "kind": "independent",
+   "name": "Growth of a 2 m sheet",
+   "value": 4.32,
+   "target": 4.32,
+   "tol": 1e-09,
+   "unit": "mm",
+   "ok": true
+  }
+ ],
+ "changes": [
+  "Loss 2641 W with 30 mm: 40 mm"
+ ],
+ "results": [
+  [
+   "Insulation",
+   40.0,
+   "mm"
+  ],
+  [
+   "Heat loss",
+   2064.270285,
+   "W"
+  ],
+  [
+   "Outside temperature",
+   37.202252,
+   "°C"
+  ]
+ ],
+ "pictures": [
+  {
+   "kind": "series",
+   "title": "Temperature through the wall",
+   "x": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "y": [
+    200.0,
+    194.49527924079513,
+    194.48304652799692,
+    37.205310550714785,
+    37.202252372515204,
+    20.0
+   ],
+   "xl": "Surface number from the inside",
+   "yl": "Temperature, °C"
+  }
+ ],
+ "errors": [],
+ "outcome": "MET AFTER CHANGES",
+ "reference": [
+  {
+   "op": "science.tet_field_transfer",
+   "ok": true,
+   "fingerprint": "4fff1afef781f0c6f82b66336090ebe7e788cf19a97314bc955f635a0a7e628d",
+   "same": true
+  },
+  {
+   "op": "science.tet_untangle",
+   "ok": true,
+   "fingerprint": "5ab839fe351be0d286dc1780f22473522e48f804c91c5db7b3f3a7cc43294bb0",
+   "same": true
+  }
+ ]
+}

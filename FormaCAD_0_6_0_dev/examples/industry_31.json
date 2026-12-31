@@ -1,0 +1,54 @@
+{
+  "name": "mineral crusher wear liner synthetic fixture",
+  "industry": 31,
+  "features": [
+    {
+      "id": "base",
+      "op": "base",
+      "shape": {
+        "type": "box",
+        "width": 125,
+        "depth": 65,
+        "height": 20
+      }
+    },
+    {
+      "id": "hole1",
+      "op": "cut",
+      "shape": {
+        "type": "cylinder",
+        "radius": 3.575,
+        "height": 20,
+        "at": [
+          27.5,
+          16.25,
+          0
+        ]
+      }
+    },
+    {
+      "id": "hole2",
+      "op": "cut",
+      "shape": {
+        "type": "cylinder",
+        "radius": 3.575,
+        "height": 20,
+        "at": [
+          97.5,
+          48.75,
+          0
+        ]
+      }
+    }
+  ],
+  "pmi": [
+    {
+      "id": "width",
+      "nominal_mm": 125,
+      "lower_mm": 124.9,
+      "upper_mm": 125.1,
+      "datum": "A"
+    }
+  ],
+  "mesh_tolerance": 0.25
+}

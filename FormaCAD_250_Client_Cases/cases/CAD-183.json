@@ -1,0 +1,193 @@
+{
+ "number": 183,
+ "product": "cad",
+ "family": "Fillet weld",
+ "client": "Fenwick Systems 183 (fictional)",
+ "country": "ZA",
+ "sector": "Electrical cabinets",
+ "seed": 7183,
+ "brief": [
+  [
+   "Joint",
+   "Double fillet weld"
+  ],
+  [
+   "Length",
+   "120 mm"
+  ],
+  [
+   "Forces",
+   "120 along, 0 across, 60 normal, kN"
+  ],
+  [
+   "Ultimate strength",
+   "410 MPa"
+  ]
+ ],
+ "runs": [
+  {
+   "op": "cad.weld_size",
+   "why": "weld size",
+   "seconds": 0.0001,
+   "error": null,
+   "input_sha256": "95e9e7fc7c608b2b3021549544677de0a44f28d8f7330587cae2e05c18dc7916"
+  }
+ ],
+ "checks": [
+  {
+   "kind": "independent",
+   "name": "Stress ratio, directional method",
+   "value": 0.9005914762774249,
+   "target": 0.900591476277425,
+   "tol": 0.02,
+   "unit": "",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Utilisation",
+   "value": 0.9005914762774249,
+   "target": 1.0,
+   "rule": "max",
+   "unit": "",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Throat at least 3 mm",
+   "value": 3.0,
+   "target": 3.0,
+   "rule": "min",
+   "unit": "mm",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Weld can be made",
+   "text": "yes",
+   "ok": true
+  }
+ ],
+ "changes": [],
+ "results": [
+  [
+   "Throat",
+   3.0,
+   "mm"
+  ],
+  [
+   "Leg",
+   4.242641,
+   "mm"
+  ],
+  [
+   "Length",
+   120,
+   "mm"
+  ]
+ ],
+ "pictures": [
+  {
+   "kind": "outline",
+   "title": "Joint section, mm",
+   "paths": [
+    [
+     [
+      -30,
+      -20
+     ],
+     [
+      30,
+      -20
+     ],
+     [
+      30,
+      0
+     ],
+     [
+      -30,
+      0
+     ],
+     [
+      -30,
+      -20
+     ]
+    ],
+    [
+     [
+      -10.0,
+      0
+     ],
+     [
+      10.0,
+      0
+     ],
+     [
+      10.0,
+      50
+     ],
+     [
+      -10.0,
+      50
+     ],
+     [
+      -10.0,
+      0
+     ]
+    ],
+    [
+     [
+      10.0,
+      0
+     ],
+     [
+      14.242640687119286,
+      0
+     ],
+     [
+      10.0,
+      4.242640687119286
+     ],
+     [
+      10.0,
+      0
+     ]
+    ],
+    [
+     [
+      -10.0,
+      0
+     ],
+     [
+      -14.242640687119286,
+      0
+     ],
+     [
+      -10.0,
+      4.242640687119286
+     ],
+     [
+      -10.0,
+      0
+     ]
+    ]
+   ]
+  }
+ ],
+ "errors": [],
+ "outcome": "MET FIRST TIME",
+ "reference": [
+  {
+   "op": "cad.multibody_dynamics",
+   "ok": true,
+   "fingerprint": "2beef5c629a5e17a6aaf1ae8afbc6ad1f609ed28c4a00680d9ed146ce4dfa743",
+   "same": true
+  },
+  {
+   "op": "cad.contact_dynamics",
+   "ok": true,
+   "fingerprint": "012abb98a9afb41b1cc7306d686e4a801a96e69692750437f4c7bdd1606ed338",
+   "same": true
+  }
+ ]
+}

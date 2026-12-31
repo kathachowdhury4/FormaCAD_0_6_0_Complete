@@ -1,0 +1,193 @@
+{
+ "number": 155,
+ "product": "cad",
+ "family": "Fillet weld",
+ "client": "Indigo Systems 155 (fictional)",
+ "country": "PK",
+ "sector": "Farm machinery",
+ "seed": 7155,
+ "brief": [
+  [
+   "Joint",
+   "Double fillet weld"
+  ],
+  [
+   "Length",
+   "200 mm"
+  ],
+  [
+   "Forces",
+   "80 along, 0 across, 60 normal, kN"
+  ],
+  [
+   "Ultimate strength",
+   "360 MPa"
+  ]
+ ],
+ "runs": [
+  {
+   "op": "cad.weld_size",
+   "why": "weld size",
+   "seconds": 0.0001,
+   "error": null,
+   "input_sha256": "48fbf69b469d469d56f49131ef7d4c5d526a602bf3b1e8a90c4ff0c31fc2cf25"
+  }
+ ],
+ "checks": [
+  {
+   "kind": "independent",
+   "name": "Stress ratio, directional method",
+   "value": 0.3877452464984708,
+   "target": 0.3877452464984708,
+   "tol": 0.02,
+   "unit": "",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Utilisation",
+   "value": 0.3877452464984708,
+   "target": 1.0,
+   "rule": "max",
+   "unit": "",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Throat at least 3 mm",
+   "value": 3.0,
+   "target": 3.0,
+   "rule": "min",
+   "unit": "mm",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Weld can be made",
+   "text": "yes",
+   "ok": true
+  }
+ ],
+ "changes": [],
+ "results": [
+  [
+   "Throat",
+   3.0,
+   "mm"
+  ],
+  [
+   "Leg",
+   4.242641,
+   "mm"
+  ],
+  [
+   "Length",
+   200,
+   "mm"
+  ]
+ ],
+ "pictures": [
+  {
+   "kind": "outline",
+   "title": "Joint section, mm",
+   "paths": [
+    [
+     [
+      -30,
+      -12
+     ],
+     [
+      30,
+      -12
+     ],
+     [
+      30,
+      0
+     ],
+     [
+      -30,
+      0
+     ],
+     [
+      -30,
+      -12
+     ]
+    ],
+    [
+     [
+      -6.0,
+      0
+     ],
+     [
+      6.0,
+      0
+     ],
+     [
+      6.0,
+      50
+     ],
+     [
+      -6.0,
+      50
+     ],
+     [
+      -6.0,
+      0
+     ]
+    ],
+    [
+     [
+      6.0,
+      0
+     ],
+     [
+      10.242640687119286,
+      0
+     ],
+     [
+      6.0,
+      4.242640687119286
+     ],
+     [
+      6.0,
+      0
+     ]
+    ],
+    [
+     [
+      -6.0,
+      0
+     ],
+     [
+      -10.242640687119286,
+      0
+     ],
+     [
+      -6.0,
+      4.242640687119286
+     ],
+     [
+      -6.0,
+      0
+     ]
+    ]
+   ]
+  }
+ ],
+ "errors": [],
+ "outcome": "MET FIRST TIME",
+ "reference": [
+  {
+   "op": "cad.drawing_sheet",
+   "ok": true,
+   "fingerprint": "9861beee1b16eb05163214767272d0cec9bcc0d55e3666dd1e794642849a0454",
+   "same": true
+  },
+  {
+   "op": "science.block_mesh",
+   "ok": true,
+   "fingerprint": "9ad63236f862e47030a6c83c730ea48c97abfd02b34a7528655662a2b700817d",
+   "same": true
+  }
+ ]
+}

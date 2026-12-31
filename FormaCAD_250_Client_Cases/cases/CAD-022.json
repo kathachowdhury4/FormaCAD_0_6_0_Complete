@@ -1,0 +1,207 @@
+{
+ "number": 22,
+ "product": "cad",
+ "family": "Composite strip",
+ "client": "Westbrook Works 022 (fictional)",
+ "country": "PK",
+ "sector": "Steel construction",
+ "seed": 7022,
+ "brief": [
+  [
+   "Part",
+   "Fibre composite strip"
+  ],
+  [
+   "Layers",
+   "8 layers, 0/90 degrees"
+  ],
+  [
+   "Pull",
+   "200 kN per metre"
+  ],
+  [
+   "Largest strain",
+   "0.3 %"
+  ]
+ ],
+ "runs": [
+  {
+   "op": "science.laminate",
+   "why": "laminate",
+   "seconds": 0.0007,
+   "error": null,
+   "input_sha256": "c0ea6155ef8fd7fabe86df07199d6e9c4d76ebafe992afaeb1400ad2c54ce951"
+  }
+ ],
+ "checks": [
+  {
+   "kind": "independent",
+   "name": "Stiffness A11",
+   "value": 70.48799380325329,
+   "target": 70.48799380325329,
+   "tol": 1e-09,
+   "unit": "MN/m",
+   "ok": true
+  },
+  {
+   "kind": "independent",
+   "name": "Strain",
+   "value": 0.28425837094820944,
+   "target": 0.2842583709482094,
+   "tol": 1e-09,
+   "unit": "%",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Strain",
+   "value": 0.28425837094820944,
+   "target": 0.3,
+   "rule": "max",
+   "unit": "%",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Coupling of pull and bending",
+   "value": 8.526512829121202e-14,
+   "target": 1e-06,
+   "rule": "max",
+   "unit": "N",
+   "ok": true
+  }
+ ],
+ "changes": [],
+ "results": [
+  [
+   "Layers",
+   8,
+   ""
+  ],
+  [
+   "Thickness",
+   1.0,
+   "mm"
+  ],
+  [
+   "Strain",
+   0.284258,
+   "%"
+  ]
+ ],
+ "pictures": [
+  {
+   "kind": "outline",
+   "title": "Layer stack, mm (thick lines: 0 degrees)",
+   "paths": [
+    [
+     [
+      0,
+      0.0
+     ],
+     [
+      4,
+      0.0
+     ]
+    ],
+    [
+     [
+      0,
+      0.125
+     ],
+     [
+      4,
+      0.125
+     ]
+    ],
+    [
+     [
+      0,
+      0.25
+     ],
+     [
+      4,
+      0.25
+     ]
+    ],
+    [
+     [
+      0,
+      0.375
+     ],
+     [
+      4,
+      0.375
+     ]
+    ],
+    [
+     [
+      0,
+      0.5
+     ],
+     [
+      4,
+      0.5
+     ]
+    ],
+    [
+     [
+      0,
+      0.625
+     ],
+     [
+      4,
+      0.625
+     ]
+    ],
+    [
+     [
+      0,
+      0.75
+     ],
+     [
+      4,
+      0.75
+     ]
+    ],
+    [
+     [
+      0,
+      0.875
+     ],
+     [
+      4,
+      0.875
+     ]
+    ],
+    [
+     [
+      0,
+      1.0
+     ],
+     [
+      4,
+      1.0
+     ]
+    ]
+   ],
+   "aspect": 0
+  }
+ ],
+ "errors": [],
+ "outcome": "MET FIRST TIME",
+ "reference": [
+  {
+   "op": "cad.polygon_loft",
+   "ok": true,
+   "fingerprint": "964337fd1d218357340f5a38010b42a234ee87adfc97ecc503c67ef91cd33588",
+   "same": true
+  },
+  {
+   "op": "cad.auto_pipe_route",
+   "ok": true,
+   "fingerprint": "0beface03c9890d86f056b38060c9ab5a3e9fc8d4177a47cfbf683f2a6695f49",
+   "same": true
+  }
+ ]
+}

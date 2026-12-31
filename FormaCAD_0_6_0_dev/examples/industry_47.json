@@ -1,0 +1,40 @@
+{
+  "name": "custom ring and pendant synthetic fixture",
+  "industry": 47,
+  "features": [
+    {
+      "id": "base",
+      "op": "base",
+      "shape": {
+        "type": "box",
+        "width": 35,
+        "depth": 28,
+        "height": 6
+      }
+    },
+    {
+      "id": "bore",
+      "op": "cut",
+      "shape": {
+        "type": "cylinder",
+        "radius": 2.8000000000000003,
+        "height": 6,
+        "at": [
+          17.5,
+          14.0,
+          0
+        ]
+      }
+    }
+  ],
+  "pmi": [
+    {
+      "id": "width",
+      "nominal_mm": 35,
+      "lower_mm": 34.9,
+      "upper_mm": 35.1,
+      "datum": "A"
+    }
+  ],
+  "mesh_tolerance": 0.25
+}

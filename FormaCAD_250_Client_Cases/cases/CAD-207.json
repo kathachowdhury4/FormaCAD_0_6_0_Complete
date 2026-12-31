@@ -1,0 +1,169 @@
+{
+ "number": 207,
+ "product": "cad",
+ "family": "Portal frame",
+ "client": "Zenith Automation 207 (fictional)",
+ "country": "IN",
+ "sector": "Rail vehicles",
+ "seed": 7207,
+ "brief": [
+  [
+   "Structure",
+   "Steel portal frame"
+  ],
+  [
+   "Span and height",
+   "7.0 m, 4.5 m"
+  ],
+  [
+   "Roof load",
+   "32 kN/m"
+  ],
+  [
+   "Side load",
+   "10 kN"
+  ],
+  [
+   "Steel",
+   "yield 355 MPa"
+  ],
+  [
+   "Country",
+   "IN"
+  ]
+ ],
+ "runs": [
+  {
+   "op": "cad.frame_code_check",
+   "why": "analysis and member design",
+   "seconds": 5.1105,
+   "error": null,
+   "input_sha256": "4fe824defd921cd851be5ea6c2976ad07bbd80098888e9823b5d3136d2d8720f"
+  },
+  {
+   "op": "cad.section_library",
+   "why": "section data",
+   "seconds": 0.0006,
+   "error": null,
+   "input_sha256": "828055be660fe2ca4e5c0363f86b72e99f3fcd489a49502100b29375ac9306bf"
+  },
+  {
+   "op": "cad.section_library",
+   "why": "section data",
+   "seconds": 0.0004,
+   "error": null,
+   "input_sha256": "f77b0899b9507a7fc2d342a0cc6b63289d61f56203d4d09d5c0b69f799238d94"
+  },
+  {
+   "op": "cad.frame_detailing",
+   "why": "cut lengths",
+   "seconds": 0.4682,
+   "error": null,
+   "input_sha256": "9cbdc9f9a532fbe9ca454fae029339eae9c53cab5c700b86e8305f64a70f4189"
+  }
+ ],
+ "checks": [
+  {
+   "kind": "requirement",
+   "name": "Every member checked and passed",
+   "text": "yes",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Largest utilisation",
+   "value": 0.8869629646529785,
+   "target": 1.0,
+   "rule": "max",
+   "unit": "",
+   "ok": true
+  },
+  {
+   "kind": "independent",
+   "name": "Steel mass from areas",
+   "value": 1019.9160948522303,
+   "target": 1019.916117,
+   "tol": 0.01,
+   "unit": "kg",
+   "ok": true
+  }
+ ],
+ "changes": [
+  "2 rounds of heavier sections: utilisation 3.31 → 0.89"
+ ],
+ "results": [
+  [
+   "Equation set",
+   "IS800",
+   ""
+  ],
+  [
+   "Support of the equations",
+   "national",
+   ""
+  ],
+  [
+   "column1",
+   "HEA240",
+   ""
+  ],
+  [
+   "beam",
+   "HEA260",
+   ""
+  ],
+  [
+   "column2",
+   "HEA240",
+   ""
+  ],
+  [
+   "Beam cut length",
+   7000.0,
+   "mm"
+  ]
+ ],
+ "pictures": [
+  {
+   "kind": "outline",
+   "title": "Frame, mm",
+   "paths": [
+    [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      4500
+     ],
+     [
+      7000,
+      4500
+     ],
+     [
+      7000,
+      0
+     ]
+    ]
+   ],
+   "thick": 1
+  }
+ ],
+ "errors": [],
+ "outcome": "MET AFTER CHANGES",
+ "reference": [
+  {
+   "op": "cad.material_list",
+   "ok": true,
+   "fingerprint": "028246aa6d761c36e06ed2e8f246a0abaf79e81b871b04c1baea8da82f17358a",
+   "same": null
+  },
+  {
+   "op": "ai.part_search",
+   "ok": true,
+   "fingerprint": "1125b7513520db3e787d423f38d56eab65adf080ac1cb3da5a8c7ac07605944d",
+   "same": null
+  }
+ ]
+}

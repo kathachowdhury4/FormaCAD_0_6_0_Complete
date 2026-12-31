@@ -1,0 +1,212 @@
+{
+ "number": 206,
+ "product": "cad",
+ "family": "Sheet metal tray",
+ "client": "Riverton Automation 206 (fictional)",
+ "country": "AU",
+ "sector": "Process plant",
+ "seed": 7206,
+ "brief": [
+  [
+   "Part",
+   "Sheet metal tray"
+  ],
+  [
+   "Base",
+   "90 × 80 mm"
+  ],
+  [
+   "Walls",
+   "22 mm"
+  ],
+  [
+   "Sheet",
+   "1.5 mm"
+  ]
+ ],
+ "runs": [
+  {
+   "op": "cad.sheet_network",
+   "why": "unfold",
+   "seconds": 0.0026,
+   "error": null,
+   "input_sha256": "bbb50bad6188e9f7dd8b5b7cb5a3ebe1424a076bbfdcbed763f8126cd51decd5"
+  },
+  {
+   "op": "cad.bend_sequence",
+   "why": "bend order",
+   "seconds": 0.0231,
+   "error": null,
+   "input_sha256": "bbb50bad6188e9f7dd8b5b7cb5a3ebe1424a076bbfdcbed763f8126cd51decd5"
+  }
+ ],
+ "checks": [
+  {
+   "kind": "requirement",
+   "name": "Flat part without overlap",
+   "text": "yes",
+   "ok": true
+  },
+  {
+   "kind": "independent",
+   "name": "Same allowance in both directions",
+   "value": 5.7491145560693155,
+   "target": 5.7491145560693155,
+   "tol": 1e-06,
+   "unit": "mm",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Allowance above the inner arc",
+   "value": 5.7491145560693155,
+   "target": 4.71238898038469,
+   "rule": "min",
+   "unit": "mm",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Allowance below the centre arc",
+   "value": 5.7491145560693155,
+   "target": 5.890486226480862,
+   "rule": "max",
+   "unit": "mm",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "A bend order without tool contact exists",
+   "text": "a → b → c → d",
+   "ok": true
+  }
+ ],
+ "changes": [],
+ "results": [
+  [
+   "Blank",
+   "145.5 × 135.5",
+   "mm"
+  ],
+  [
+   "Allowance",
+   5.749115,
+   "mm"
+  ],
+  [
+   "Part flips",
+   0,
+   ""
+  ]
+ ],
+ "pictures": [
+  {
+   "kind": "outline",
+   "title": "Flat pattern, mm",
+   "paths": [
+    [
+     [
+      0.0,
+      -5.749114556069322
+     ],
+     [
+      0.0,
+      0.0
+     ],
+     [
+      -5.749114556069322,
+      0.0
+     ],
+     [
+      -27.749114556069323,
+      0.0
+     ],
+     [
+      -27.749114556069323,
+      80.0
+     ],
+     [
+      -5.749114556069322,
+      80.0
+     ],
+     [
+      0.0,
+      80.0
+     ],
+     [
+      0.0,
+      85.74911455606932
+     ],
+     [
+      0.0,
+      107.74911455606932
+     ],
+     [
+      90.0,
+      107.74911455606932
+     ],
+     [
+      90.0,
+      85.74911455606932
+     ],
+     [
+      90.0,
+      80.0
+     ],
+     [
+      95.74911455606932,
+      80.0
+     ],
+     [
+      117.74911455606932,
+      80.0
+     ],
+     [
+      117.74911455606932,
+      0.0
+     ],
+     [
+      95.74911455606932,
+      0.0
+     ],
+     [
+      90.0,
+      0.0
+     ],
+     [
+      90.0,
+      -5.749114556069322
+     ],
+     [
+      90.0,
+      -27.749114556069323
+     ],
+     [
+      0.0,
+      -27.749114556069323
+     ],
+     [
+      0.0,
+      -5.749114556069322
+     ]
+    ]
+   ]
+  }
+ ],
+ "errors": [],
+ "outcome": "MET FIRST TIME",
+ "reference": [
+  {
+   "op": "cad.part_strength",
+   "ok": true,
+   "fingerprint": "3f5b739879bd8277c78c3bfebaedd93047e30e073ee4dfe6619de2abe8753a29",
+   "same": null
+  },
+  {
+   "op": "cad.part_numbers",
+   "ok": true,
+   "fingerprint": "3e7ba354d253aa238a8105c92910bbbb12d76856b187b7d32c1693f93eb82c22",
+   "same": null
+  }
+ ]
+}

@@ -1,0 +1,195 @@
+{
+ "number": 236,
+ "product": "cad",
+ "family": "Steel column",
+ "client": "Delmar Systems 236 (fictional)",
+ "country": "ES",
+ "sector": "Rail vehicles",
+ "seed": 7236,
+ "brief": [
+  [
+   "Part",
+   "Steel column, HEB"
+  ],
+  [
+   "Length",
+   "2.75 m, pinned"
+  ],
+  [
+   "Load",
+   "700 kN"
+  ],
+  [
+   "Steel",
+   "yield 250 MPa"
+  ],
+  [
+   "Country",
+   "ES"
+  ]
+ ],
+ "runs": [
+  {
+   "op": "cad.section_library",
+   "why": "candidates",
+   "seconds": 0.0008,
+   "error": null,
+   "input_sha256": "f77b0899b9507a7fc2d342a0cc6b63289d61f56203d4d09d5c0b69f799238d94"
+  },
+  {
+   "op": "cad.steel_member_code_check",
+   "why": "member check",
+   "seconds": 1.7769,
+   "error": null,
+   "input_sha256": "43da6d2c2e0e8f212f57831615c9a6c0810ffe7082d9307fc9166e00996d5f7e"
+  },
+  {
+   "op": "cad.steel_member_code_check",
+   "why": "member check",
+   "seconds": 1.7451,
+   "error": null,
+   "input_sha256": "afaa821b791dd76ce446d5ea6b7846272abb22007db701578215096697ef1f5e"
+  },
+  {
+   "op": "cad.steel_member_code_check",
+   "why": "member check",
+   "seconds": 1.8268,
+   "error": null,
+   "input_sha256": "beab82be2dfa12f6d22592e88fc7a1b3fba7b82683218a7a895538a7108dd254"
+  }
+ ],
+ "checks": [
+  {
+   "kind": "independent",
+   "name": "Weak-axis strength, EC3 formula",
+   "value": 943.9724804125735,
+   "target": 943.9722595621591,
+   "tol": 0.02,
+   "unit": "kN",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Utilisation",
+   "value": 0.7415470413862673,
+   "target": 1.0,
+   "rule": "max",
+   "unit": "",
+   "ok": true
+  }
+ ],
+ "changes": [
+  "HEB100 utilisation 2.46: use HEB140",
+  "HEB140 utilisation 1.03: use HEB160"
+ ],
+ "results": [
+  [
+   "Section",
+   "HEB160",
+   ""
+  ],
+  [
+   "Equation set",
+   "EC3",
+   ""
+  ],
+  [
+   "Support of the equations",
+   "national",
+   ""
+  ],
+  [
+   "Weak-axis strength",
+   943.97248,
+   "kN"
+  ],
+  [
+   "Slenderness",
+   67.930883,
+   ""
+  ],
+  [
+   "Still to confirm",
+   "national annex values",
+   ""
+  ]
+ ],
+ "pictures": [
+  {
+   "kind": "outline",
+   "title": "HEB160, mm",
+   "paths": [
+    [
+     [
+      0,
+      0
+     ],
+     [
+      160.0,
+      0
+     ],
+     [
+      160.0,
+      13.0
+     ],
+     [
+      84.0,
+      13.0
+     ],
+     [
+      84.0,
+      147.0
+     ],
+     [
+      160.0,
+      147.0
+     ],
+     [
+      160.0,
+      160.0
+     ],
+     [
+      0,
+      160.0
+     ],
+     [
+      0,
+      147.0
+     ],
+     [
+      76.0,
+      147.0
+     ],
+     [
+      76.0,
+      13.0
+     ],
+     [
+      0,
+      13.0
+     ],
+     [
+      0,
+      0
+     ]
+    ]
+   ]
+  }
+ ],
+ "errors": [],
+ "outcome": "MET AFTER CHANGES",
+ "reference": [
+  {
+   "op": "science.scalar_root",
+   "ok": true,
+   "fingerprint": "62dcb946d3fdf7db74c207a2d2e8c314e0f3764c159ce86f94a1d22a555a43c8",
+   "same": true
+  },
+  {
+   "op": "ai.local_optimization",
+   "ok": true,
+   "fingerprint": "45a4d5b6355d65b02143551a78055f8c88de2dfe868cc1cbbc4df02e504281d4",
+   "same": true
+  }
+ ]
+}

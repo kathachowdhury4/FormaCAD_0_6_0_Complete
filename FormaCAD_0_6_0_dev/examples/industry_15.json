@@ -1,0 +1,41 @@
+{
+  "name": "progressive stamping die synthetic fixture",
+  "industry": 15,
+  "features": [
+    {
+      "id": "base",
+      "op": "base",
+      "shape": {
+        "type": "box",
+        "width": 90,
+        "depth": 60,
+        "height": 22
+      }
+    },
+    {
+      "id": "recess",
+      "op": "cut",
+      "shape": {
+        "type": "box",
+        "width": 48.6,
+        "depth": 28.799999999999997,
+        "height": 8.8,
+        "at": [
+          20.7,
+          15.600000000000001,
+          13.2
+        ]
+      }
+    }
+  ],
+  "pmi": [
+    {
+      "id": "width",
+      "nominal_mm": 90,
+      "lower_mm": 89.9,
+      "upper_mm": 90.1,
+      "datum": "A"
+    }
+  ],
+  "mesh_tolerance": 0.25
+}

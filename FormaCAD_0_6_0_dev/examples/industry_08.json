@@ -1,0 +1,40 @@
+{
+  "name": "subsea support frame and manifold skid synthetic fixture",
+  "industry": 8,
+  "features": [
+    {
+      "id": "base",
+      "op": "base",
+      "shape": {
+        "type": "box",
+        "width": 90,
+        "depth": 90,
+        "height": 18
+      }
+    },
+    {
+      "id": "bore",
+      "op": "cut",
+      "shape": {
+        "type": "cylinder",
+        "radius": 9.0,
+        "height": 18,
+        "at": [
+          45.0,
+          45.0,
+          0
+        ]
+      }
+    }
+  ],
+  "pmi": [
+    {
+      "id": "width",
+      "nominal_mm": 90,
+      "lower_mm": 89.9,
+      "upper_mm": 90.1,
+      "datum": "A"
+    }
+  ],
+  "mesh_tolerance": 0.25
+}

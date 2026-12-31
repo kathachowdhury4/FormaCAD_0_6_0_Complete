@@ -1,0 +1,193 @@
+{
+ "number": 99,
+ "product": "cad",
+ "family": "Fillet weld",
+ "client": "Orchard Automation 099 (fictional)",
+ "country": "NZ",
+ "sector": "Steel construction",
+ "seed": 7099,
+ "brief": [
+  [
+   "Joint",
+   "Double fillet weld"
+  ],
+  [
+   "Length",
+   "260 mm"
+  ],
+  [
+   "Forces",
+   "80 along, 0 across, 120 normal, kN"
+  ],
+  [
+   "Ultimate strength",
+   "430 MPa"
+  ]
+ ],
+ "runs": [
+  {
+   "op": "cad.weld_size",
+   "why": "weld size",
+   "seconds": 0.0001,
+   "error": null,
+   "input_sha256": "fcbe03e49b19855ac72a85854a255b7ee3a7dc47dc2d94c78577266fa814ab74"
+  }
+ ],
+ "checks": [
+  {
+   "kind": "independent",
+   "name": "Stress ratio, directional method",
+   "value": 0.35521895705868217,
+   "target": 0.35521895705868217,
+   "tol": 0.02,
+   "unit": "",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Utilisation",
+   "value": 0.35521895705868217,
+   "target": 1.0,
+   "rule": "max",
+   "unit": "",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Throat at least 3 mm",
+   "value": 3.0,
+   "target": 3.0,
+   "rule": "min",
+   "unit": "mm",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Weld can be made",
+   "text": "yes",
+   "ok": true
+  }
+ ],
+ "changes": [],
+ "results": [
+  [
+   "Throat",
+   3.0,
+   "mm"
+  ],
+  [
+   "Leg",
+   4.242641,
+   "mm"
+  ],
+  [
+   "Length",
+   260,
+   "mm"
+  ]
+ ],
+ "pictures": [
+  {
+   "kind": "outline",
+   "title": "Joint section, mm",
+   "paths": [
+    [
+     [
+      -30,
+      -15
+     ],
+     [
+      30,
+      -15
+     ],
+     [
+      30,
+      0
+     ],
+     [
+      -30,
+      0
+     ],
+     [
+      -30,
+      -15
+     ]
+    ],
+    [
+     [
+      -7.5,
+      0
+     ],
+     [
+      7.5,
+      0
+     ],
+     [
+      7.5,
+      50
+     ],
+     [
+      -7.5,
+      50
+     ],
+     [
+      -7.5,
+      0
+     ]
+    ],
+    [
+     [
+      7.5,
+      0
+     ],
+     [
+      11.742640687119286,
+      0
+     ],
+     [
+      7.5,
+      4.242640687119286
+     ],
+     [
+      7.5,
+      0
+     ]
+    ],
+    [
+     [
+      -7.5,
+      0
+     ],
+     [
+      -11.742640687119286,
+      0
+     ],
+     [
+      -7.5,
+      4.242640687119286
+     ],
+     [
+      -7.5,
+      0
+     ]
+    ]
+   ]
+  }
+ ],
+ "errors": [],
+ "outcome": "MET FIRST TIME",
+ "reference": [
+  {
+   "op": "cad.drawing_sheet_live",
+   "ok": true,
+   "fingerprint": "3d5e43cd6272463dddd990285a445e23e4b5a4662e6f9da3c2a7c99d5d180f9a",
+   "same": null
+  },
+  {
+   "op": "cad.drawing_file",
+   "ok": true,
+   "fingerprint": "fe0cabd93c168107bfc7906ec9c40e10b45aa60c123f7a2a3cf17fd91c75b66f",
+   "same": null
+  }
+ ]
+}

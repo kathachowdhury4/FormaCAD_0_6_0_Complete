@@ -1,0 +1,185 @@
+{
+ "number": 105,
+ "product": "cad",
+ "family": "Compressed panel",
+ "client": "Granite Works 105 (fictional)",
+ "country": "CA",
+ "sector": "Marine equipment",
+ "seed": 7105,
+ "brief": [
+  [
+   "Part",
+   "Compressed panel"
+  ],
+  [
+   "Size",
+   "600 × 500 mm"
+  ],
+  [
+   "Stress",
+   "60 MPa"
+  ],
+  [
+   "Safety against buckling",
+   "1.5"
+  ]
+ ],
+ "runs": [
+  {
+   "op": "science.plate_buckling",
+   "why": "buckling",
+   "seconds": 0.0001,
+   "error": null,
+   "input_sha256": "66b732ec90efea50f5a407e77333576cec4e637f87a0245dc4b1a0f7a40f2e5d"
+  },
+  {
+   "op": "science.plate_buckling",
+   "why": "buckling",
+   "seconds": 0.0001,
+   "error": null,
+   "input_sha256": "c9efeb30babf94a19387d14dacbb07736317ad1fd1a34cb3d262170190b1c323"
+  },
+  {
+   "op": "science.plate_buckling",
+   "why": "buckling",
+   "seconds": 0.0,
+   "error": null,
+   "input_sha256": "7d28efafb56fac82958fdf49c6fe97f86009352e368867301f779a50f8048d83"
+  },
+  {
+   "op": "science.plate_buckling",
+   "why": "buckling",
+   "seconds": 0.0,
+   "error": null,
+   "input_sha256": "d3f60bccd66012ee9f84a813a32f7824cc673869014470a5ee92c8d8ebd7261a"
+  },
+  {
+   "op": "science.plate_buckling",
+   "why": "buckling",
+   "seconds": 0.0,
+   "error": null,
+   "input_sha256": "aca85f1a782432f222d5fbd2a076dcf26df62e558afacb9bd7164e3252f03492"
+  },
+  {
+   "op": "science.plate_buckling",
+   "why": "buckling",
+   "seconds": 0.0,
+   "error": null,
+   "input_sha256": "b45ac56d4af5c8d0ee28eb814f7dc867b0bd82dd653e9f149e7d80225c47b39b"
+  },
+  {
+   "op": "science.plate_buckling",
+   "why": "buckling",
+   "seconds": 0.0,
+   "error": null,
+   "input_sha256": "20e907198b625ffa9e31d73918893ad5265719eefb7f2cf4aeac5af0a3f9ba11"
+  },
+  {
+   "op": "science.plate_buckling",
+   "why": "buckling",
+   "seconds": 0.0,
+   "error": null,
+   "input_sha256": "021da4a4c1b3d4fe1457ec109276f2ca6f589af42ab261474af1747e7d17f2ff"
+  }
+ ],
+ "checks": [
+  {
+   "kind": "independent",
+   "name": "Critical stress",
+   "value": 104.62905406397012,
+   "target": 104.62905406397006,
+   "tol": 1e-06,
+   "unit": "MPa",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Safety against buckling",
+   "value": 1.7438175677328354,
+   "target": 1.5,
+   "rule": "min",
+   "unit": "",
+   "ok": true
+  }
+ ],
+ "changes": [
+  "Safety 0.16 with 3 mm: 4 mm",
+  "Safety 0.28 with 4 mm: 5 mm",
+  "Safety 0.44 with 5 mm: 6 mm",
+  "Safety 0.63 with 6 mm: 7 mm",
+  "Safety 0.85 with 7 mm: 8 mm",
+  "Safety 1.12 with 8 mm: 9 mm",
+  "Safety 1.41 with 9 mm: 10 mm"
+ ],
+ "results": [
+  [
+   "Thickness",
+   10,
+   "mm"
+  ],
+  [
+   "Critical stress",
+   104.629054,
+   "MPa"
+  ],
+  [
+   "Half waves",
+   "[1, 1]",
+   ""
+  ]
+ ],
+ "pictures": [
+  {
+   "kind": "series",
+   "title": "Critical stress against thickness",
+   "x": [
+    4.0,
+    5.0,
+    6.000000000000001,
+    7.000000000000001,
+    8.0,
+    9.0,
+    10.0,
+    11.0,
+    12.000000000000002,
+    13.0,
+    14.0,
+    15.0,
+    16.0
+   ],
+   "y": [
+    16.740648650235208,
+    26.15726351599252,
+    37.66645946302924,
+    51.26823649134535,
+    66.96259460094083,
+    84.74953379181574,
+    104.62905406397007,
+    126.60115541740377,
+    150.66583785211697,
+    176.8231013681094,
+    205.07294596538136,
+    235.41537164393264,
+    267.85037840376333
+   ],
+   "xl": "Thickness, mm",
+   "yl": "Critical stress, MPa"
+  }
+ ],
+ "errors": [],
+ "outcome": "MET AFTER CHANGES",
+ "reference": [
+  {
+   "op": "ai.similar_parts",
+   "ok": true,
+   "fingerprint": "71e3362da4d91891fee15da642d33ab24904bc91be7dd3f30fb5c16bfcdc693b",
+   "same": null
+  },
+  {
+   "op": "ai.propose_mates",
+   "ok": true,
+   "fingerprint": "f3dbef5fdaa513d16d88c72e881cdba5173ef433e6109fec59086a5accf361cf",
+   "same": null
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+  "name": "steam turbine casing and support synthetic fixture",
+  "industry": 25,
+  "features": [
+    {
+      "id": "base",
+      "op": "base",
+      "shape": {
+        "type": "box",
+        "width": 110,
+        "depth": 80,
+        "height": 28
+      }
+    },
+    {
+      "id": "recess",
+      "op": "cut",
+      "shape": {
+        "type": "box",
+        "width": 59.400000000000006,
+        "depth": 38.4,
+        "height": 11.200000000000001,
+        "at": [
+          25.3,
+          20.8,
+          16.799999999999997
+        ]
+      }
+    }
+  ],
+  "pmi": [
+    {
+      "id": "width",
+      "nominal_mm": 110,
+      "lower_mm": 109.9,
+      "upper_mm": 110.1,
+      "datum": "A"
+    }
+  ],
+  "mesh_tolerance": 0.25
+}

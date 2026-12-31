@@ -1,0 +1,40 @@
+{
+  "name": "gearbox and coupling assembly synthetic fixture",
+  "industry": 10,
+  "features": [
+    {
+      "id": "base",
+      "op": "base",
+      "shape": {
+        "type": "box",
+        "width": 70,
+        "depth": 70,
+        "height": 15
+      }
+    },
+    {
+      "id": "bore",
+      "op": "cut",
+      "shape": {
+        "type": "cylinder",
+        "radius": 7.0,
+        "height": 15,
+        "at": [
+          35.0,
+          35.0,
+          0
+        ]
+      }
+    }
+  ],
+  "pmi": [
+    {
+      "id": "width",
+      "nominal_mm": 70,
+      "lower_mm": 69.9,
+      "upper_mm": 70.1,
+      "datum": "A"
+    }
+  ],
+  "mesh_tolerance": 0.25
+}

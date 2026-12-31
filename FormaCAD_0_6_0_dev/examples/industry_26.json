@@ -1,0 +1,76 @@
+{
+  "name": "non-safety service equipment support synthetic fixture",
+  "industry": 26,
+  "features": [
+    {
+      "id": "base",
+      "op": "base",
+      "shape": {
+        "type": "box",
+        "width": 90,
+        "depth": 60,
+        "height": 14
+      }
+    },
+    {
+      "id": "lightening",
+      "op": "cut",
+      "shape": {
+        "type": "extrude",
+        "points": [
+          [
+            31.499999999999996,
+            21.0
+          ],
+          [
+            58.5,
+            21.0
+          ],
+          [
+            45.0,
+            42.0
+          ]
+        ],
+        "height": 14
+      }
+    },
+    {
+      "id": "hole1",
+      "op": "cut",
+      "shape": {
+        "type": "cylinder",
+        "radius": 3.3,
+        "height": 14,
+        "at": [
+          19.8,
+          15.0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "hole2",
+      "op": "cut",
+      "shape": {
+        "type": "cylinder",
+        "radius": 3.3,
+        "height": 14,
+        "at": [
+          70.2,
+          45.0,
+          0
+        ]
+      }
+    }
+  ],
+  "pmi": [
+    {
+      "id": "width",
+      "nominal_mm": 90,
+      "lower_mm": 89.9,
+      "upper_mm": 90.1,
+      "datum": "A"
+    }
+  ],
+  "mesh_tolerance": 0.25
+}

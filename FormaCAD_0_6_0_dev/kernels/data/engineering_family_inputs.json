@@ -1,0 +1,174 @@
+{
+ "Reliability modeling": {
+  "hazard": 0.04,
+  "time": 5,
+  "hazard_trend": 0.001
+ },
+ "Population dynamics": {
+  "growth_rate": 0.2,
+  "capacity": 1000,
+  "initial_population": 100,
+  "time": 5,
+  "capacity_amplitude": 0.1,
+  "capacity_frequency": 0.5
+ },
+ "Reaction kinetics": {
+  "rate": 0.2,
+  "initial_concentration": 1,
+  "time": 5,
+  "activation_energy": 1000,
+  "gas_constant": 8.314,
+  "temperature": 300
+ },
+ "Battery state estimation": {
+  "initial_soc": 0.8,
+  "current_amp": 1,
+  "capacity_ah": 2,
+  "time_seconds": 120,
+  "coulombic_efficiency": 0.98,
+  "temperature_capacity_factor": 0.95
+ },
+ "Photovoltaic device": {
+  "photocurrent": 5,
+  "saturation_current": 1e-09,
+  "series_resistance": 0.01,
+  "thermal_voltage": 0.05,
+  "terminal_voltage": 0.4,
+  "shunt_resistance": 100
+ },
+ "Wireless link budget": {
+  "tx_dbm": 20,
+  "tx_gain_db": 2,
+  "rx_gain_db": 2,
+  "path_loss_db": 80,
+  "shadow_loss_db": 4
+ },
+ "Heat transfer": {
+  "rho": 1000,
+  "heat_capacity": 4200,
+  "conductivity": 0.6,
+  "source": 100,
+  "initial_temperature": 300,
+  "dt": 1,
+  "left_temperature": 310,
+  "right_temperature": 290,
+  "temperature_coefficient": 0.001
+ },
+ "Electrical networks": {
+  "capacitance": 0.01,
+  "conductance": 0.2,
+  "current": 1,
+  "initial_voltage": 0,
+  "dt": 0.01,
+  "nonlinear_coefficient": 0.03
+ },
+ "Constrained optimization": {
+  "target": 5,
+  "upper_bound": 10,
+  "risk_penalty": 0.2,
+  "uncertainty_margin": 0.5
+ },
+ "Control systems": {
+  "a": -0.5,
+  "b": 1,
+  "initial_state": 2,
+  "control": 0,
+  "dt": 0.1,
+  "disturbance": 0.2,
+  "disturbance_gain": 0.1,
+  "state_weight": 2,
+  "control_weight": 1,
+  "target": 0
+ },
+ "Solid mechanics": {
+  "young_modulus": 200000000000.0,
+  "area": 0.01,
+  "length": 1,
+  "force": 1000,
+  "damage": 0.1
+ },
+ "Fluid dynamics": {
+  "density": 1000,
+  "viscosity": 0.001,
+  "pressure_gradient": -0.01,
+  "channel_width": 0.01,
+  "eddy_viscosity": 0.0001
+ },
+ "Statistical learning": {
+  "features": [
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    1,
+    3
+   ]
+  ],
+  "targets": [
+   1,
+   2.1,
+   2.9,
+   4.2
+  ],
+  "weights": [
+   1,
+   1,
+   2,
+   1
+  ],
+  "regularization": 0.1
+ },
+ "Energy balance": {
+  "initial_energy": 100,
+  "power_in": 10,
+  "power_out": 5,
+  "dt": 1,
+  "efficiency": 0.9,
+  "loss_coefficient": 0.001
+ },
+ "Quantum mechanics": {
+  "hamiltonian": [
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    2
+   ]
+  ],
+  "initial_wavefunction": [
+   0.6,
+   0.8
+  ],
+  "dt": 0.1,
+  "hbar": 1,
+  "perturbation": [
+   [
+    0.1,
+    0
+   ],
+   [
+    0,
+    -0.1
+   ]
+  ]
+ },
+ "Semiconductor transport": {
+  "permittivity": 1e-10,
+  "charge_density": 1e-06,
+  "length": 0.001,
+  "left_potential": 0,
+  "right_potential": 1,
+  "field_coefficient": 0.0001
+ }
+}

@@ -1,0 +1,187 @@
+{
+ "number": 40,
+ "product": "cad",
+ "family": "Steel column",
+ "client": "Zenith Equipment 040 (fictional)",
+ "country": "SG",
+ "sector": "Machine building",
+ "seed": 7040,
+ "brief": [
+  [
+   "Part",
+   "Steel column, HEB"
+  ],
+  [
+   "Length",
+   "6.0 m, pinned"
+  ],
+  [
+   "Load",
+   "1500 kN"
+  ],
+  [
+   "Steel",
+   "yield 235 MPa"
+  ],
+  [
+   "Country",
+   "SG"
+  ]
+ ],
+ "runs": [
+  {
+   "op": "cad.section_library",
+   "why": "candidates",
+   "seconds": 0.0005,
+   "error": null,
+   "input_sha256": "f77b0899b9507a7fc2d342a0cc6b63289d61f56203d4d09d5c0b69f799238d94"
+  },
+  {
+   "op": "cad.steel_member_code_check",
+   "why": "member check",
+   "seconds": 1.7897,
+   "error": null,
+   "input_sha256": "1637bc827a836ac7762e4de39afa71c01aaa8e89c38d355cd94ae396892bf6e1"
+  },
+  {
+   "op": "cad.steel_member_code_check",
+   "why": "member check",
+   "seconds": 1.9463,
+   "error": null,
+   "input_sha256": "8af654ef42b6e5a90c372d86cb0ff541adf20a2bab720a07776db02bb171b9cb"
+  }
+ ],
+ "checks": [
+  {
+   "kind": "independent",
+   "name": "Weak-axis strength, EC3 formula",
+   "value": 1551.10975405324,
+   "target": 1551.1075477849588,
+   "tol": 0.02,
+   "unit": "kN",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Utilisation",
+   "value": 0.9670495566676155,
+   "target": 1.0,
+   "rule": "max",
+   "unit": "",
+   "ok": true
+  }
+ ],
+ "changes": [
+  "HEB100 utilisation 18.79: use HEB260"
+ ],
+ "results": [
+  [
+   "Section",
+   "HEB260",
+   ""
+  ],
+  [
+   "Equation set",
+   "EC3",
+   ""
+  ],
+  [
+   "Support of the equations",
+   "national",
+   ""
+  ],
+  [
+   "Weak-axis strength",
+   1551.109754,
+   "kN"
+  ],
+  [
+   "Slenderness",
+   91.138139,
+   ""
+  ],
+  [
+   "Still to confirm",
+   "national annex values",
+   ""
+  ]
+ ],
+ "pictures": [
+  {
+   "kind": "outline",
+   "title": "HEB260, mm",
+   "paths": [
+    [
+     [
+      0,
+      0
+     ],
+     [
+      260.0,
+      0
+     ],
+     [
+      260.0,
+      17.5
+     ],
+     [
+      135.0,
+      17.5
+     ],
+     [
+      135.0,
+      242.5
+     ],
+     [
+      260.0,
+      242.5
+     ],
+     [
+      260.0,
+      260.0
+     ],
+     [
+      0,
+      260.0
+     ],
+     [
+      0,
+      242.5
+     ],
+     [
+      125.0,
+      242.5
+     ],
+     [
+      125.0,
+      17.5
+     ],
+     [
+      0,
+      17.5
+     ],
+     [
+      0,
+      0
+     ]
+    ]
+   ]
+  }
+ ],
+ "errors": [],
+ "outcome": "MET AFTER CHANGES",
+ "reference": [
+  {
+   "op": "science.hertz",
+   "ok": true,
+   "fingerprint": "6fa7656d17b5866b889ec3b6051652500eced6e5574e1d8d27cdcf0fc1e1f3bf",
+   "same": true
+  },
+  {
+   "op": "science.heat_wall",
+   "ok": true,
+   "fingerprint": "47be9ca88c0d02eeeab286f6b043d9c3207b60cef0b6e90ce3403a89437aae94",
+   "same": true
+  }
+ ]
+}

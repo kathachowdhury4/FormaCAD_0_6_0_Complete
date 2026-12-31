@@ -1,0 +1,161 @@
+{
+ "number": 7,
+ "product": "cad",
+ "family": "Pipe network",
+ "client": "Riverton Structures 007 (fictional)",
+ "country": "ID",
+ "sector": "Packaging machines",
+ "seed": 7007,
+ "brief": [
+  [
+   "System",
+   "Branched pipe network"
+  ],
+  [
+   "Outlets",
+   "3 and 2 m³/h"
+  ],
+  [
+   "Pressure",
+   "1 MPa"
+  ],
+  [
+   "Obstacle",
+   "one cabinet, 20 mm clearance"
+  ]
+ ],
+ "runs": [
+  {
+   "op": "cad.pipe_network",
+   "why": "routing",
+   "seconds": 0.0668,
+   "error": null,
+   "input_sha256": "610602da7cd240078f8164fb128f1e4f4189398a7adcfe78168d27d28c9b6bcc"
+  }
+ ],
+ "checks": [
+  {
+   "kind": "requirement",
+   "name": "Every outlet is reached",
+   "text": "yes",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Clearance to the cabinet",
+   "value": 20.214815405943703,
+   "target": 20.0,
+   "rule": "min",
+   "unit": "mm",
+   "ok": true
+  },
+  {
+   "kind": "requirement",
+   "name": "Wall against p·D / 2(S + 0.4p)",
+   "value": 2.9,
+   "target": 0.2749277456647399,
+   "rule": "min",
+   "unit": "mm",
+   "ok": true
+  },
+  {
+   "kind": "independent",
+   "name": "Length along all corner points",
+   "value": 1665.8672215814745,
+   "target": 1666.41799786639,
+   "tol": 0.12,
+   "unit": "mm",
+   "ok": true
+  }
+ ],
+ "changes": [],
+ "results": [
+  [
+   "Runs",
+   2,
+   ""
+  ],
+  [
+   "Straight pipe",
+   1613.623848,
+   "mm"
+  ],
+  [
+   "Needed wall",
+   0.274928,
+   "mm"
+  ]
+ ],
+ "pictures": [
+  {
+   "kind": "iso",
+   "title": "Network, mm",
+   "paths": [
+    [
+     [
+      800.0,
+      500.0,
+      200.0
+     ],
+     [
+      373.40558294840946,
+      252.34970054744548,
+      103.08324742196666
+     ],
+     [
+      0.0,
+      0.0,
+      0.0
+     ]
+    ],
+    [
+     [
+      1200.0,
+      0.0,
+      0.0
+     ],
+     [
+      835.9823324243307,
+      245.8649591445704,
+      98.92007042585512
+     ],
+     [
+      703.1313989663454,
+      443.7649976309151,
+      177.9927025209438
+     ]
+    ]
+   ],
+   "boxes": [
+    [
+     [
+      400,
+      -200,
+      -200
+     ],
+     [
+      500,
+      200,
+      200
+     ]
+    ]
+   ]
+  }
+ ],
+ "errors": [],
+ "outcome": "MET FIRST TIME",
+ "reference": [
+  {
+   "op": "cad.scan_chart",
+   "ok": true,
+   "fingerprint": "b59efc75856ab77dfbac2381c393d477af38942cf5cafb124f8a31c8e90fe62e",
+   "same": true
+  },
+  {
+   "op": "science.nonlinear_plate",
+   "ok": true,
+   "fingerprint": "1c8a7e2bbc2d70063e73df11c0b717f459f274027b0845ef2cb29c6036d129c0",
+   "same": true
+  }
+ ]
+}

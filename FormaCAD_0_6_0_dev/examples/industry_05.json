@@ -1,0 +1,41 @@
+{
+  "name": "battery enclosure and cooling plate synthetic fixture",
+  "industry": 5,
+  "features": [
+    {
+      "id": "base",
+      "op": "base",
+      "shape": {
+        "type": "box",
+        "width": 110,
+        "depth": 75,
+        "height": 12
+      }
+    },
+    {
+      "id": "recess",
+      "op": "cut",
+      "shape": {
+        "type": "box",
+        "width": 59.400000000000006,
+        "depth": 36.0,
+        "height": 4.800000000000001,
+        "at": [
+          25.3,
+          19.5,
+          7.199999999999999
+        ]
+      }
+    }
+  ],
+  "pmi": [
+    {
+      "id": "width",
+      "nominal_mm": 110,
+      "lower_mm": 109.9,
+      "upper_mm": 110.1,
+      "datum": "A"
+    }
+  ],
+  "mesh_tolerance": 0.25
+}
